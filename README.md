@@ -3,7 +3,7 @@
 [![npm version](https://img.shields.io/npm/v/@flitzrrr/frontend-design-skills?style=flat-square&color=cb3837)](https://www.npmjs.com/package/@flitzrrr/frontend-design-skills)
 [![Skills](https://img.shields.io/badge/skills-21-blue?style=flat-square)](skills-src/)
 [![Domains](https://img.shields.io/badge/domains-19-green?style=flat-square)](spec/domains/)
-[![Tools](https://img.shields.io/badge/tools-6-orange?style=flat-square)](tools/adapters/)
+[![Platforms](https://img.shields.io/badge/platforms-9-orange?style=flat-square)](bin/cli.js)
 [![Sources](https://img.shields.io/badge/sources-12-purple?style=flat-square)](scripts/config.yaml)
 [![License: MIT](https://img.shields.io/badge/license-MIT-blue?style=flat-square)](LICENSE)
 
@@ -59,15 +59,15 @@ ln -sf $(pwd)/skills-src/* ~/.config/opencode/skills/   # OpenCode
 
 | Platform | Discovery Mechanism | Install Method |
 | --- | --- | --- |
-| Claude Code | `CLAUDE.md` (project-level) | Clone into project |
-| Cursor | `.cursorrules` (project-level) | Clone into workspace |
-| Windsurf | `.windsurfrules` (project-level) | Clone into workspace |
-| Lovable | `.lovable` (project-level) | Clone into workspace |
-| VS Code (GitHub Copilot) | `.github/copilot-instructions.md` + `~/.copilot/skills/` | `install copilot` |
-| Codex | `AGENTS.md` + `~/.codex/skills/` | `install codex` |
-| Antigravity (Gemini) | `~/.gemini/antigravity/skills/` | `install antigravity` |
-| OpenCode | `~/.config/opencode/skills/` | `install opencode` |
-| Aider | `.aider/conventions.md` | Clone into workspace |
+| Claude Code | `CLAUDE.md` (project-level) | `npx @flitzrrr/frontend-design-skills install claude-code` |
+| Cursor | `.cursorrules` (project-level) | `npx @flitzrrr/frontend-design-skills install cursor` |
+| Windsurf | `.windsurfrules` (project-level) | `npx @flitzrrr/frontend-design-skills install windsurf` |
+| Lovable | `.lovable` (project-level) | `npx @flitzrrr/frontend-design-skills install lovable` |
+| VS Code (GitHub Copilot) | `.github/copilot-instructions.md` + `~/.copilot/skills/` | `npx @flitzrrr/frontend-design-skills install copilot` |
+| Codex | `AGENTS.md` + `~/.codex/skills/` | `npx @flitzrrr/frontend-design-skills install codex` |
+| Antigravity (Gemini) | `~/.gemini/antigravity/skills/` | `npx @flitzrrr/frontend-design-skills install antigravity` |
+| OpenCode | `~/.config/opencode/skills/` | `npx @flitzrrr/frontend-design-skills install opencode` |
+| Aider | `.aider/conventions.md` | `npx @flitzrrr/frontend-design-skills install aider` |
 | Any agent | Read `skills-src/<name>/SKILL.md` directly | Manual |
 
 ---

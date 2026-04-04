@@ -5,7 +5,9 @@
   "scripts": {
     "test": "node bin/test-cli.js",
     "build": "python3 scripts/build-skills.py",
-    "validate": "python3 scripts/validate-skills.py"
+    "validate": "python3 scripts/validate-skills.py",
+    "check-counts": "node scripts/update-counts.js --check",
+    "update-counts": "node scripts/update-counts.js"
   },
   "bin": {
     "frontend-design-skills": "bin/cli.js"
@@ -46,6 +48,7 @@
     ".windsurfrules",
     ".lovable",
     ".github/copilot-instructions.md",
+    ".aider/conventions.md",
     "README.md",
     "LICENSE"
   ]

@@ -8,47 +8,55 @@ const os = require("os");
 const REPO_URL = "https://github.com/flitzrrr/frontend-design-skills.git";
 const SKILL_DIR = path.join(os.homedir(), ".frontend-design-skills");
 
+// Resolve the package root (where skills-src/ and integration files live)
+const PKG_ROOT = path.resolve(__dirname, "..");
+
 const PLATFORMS = {
   "claude-code": {
     name: "Claude Code",
-    dir: null,
-    note: "Clone repo into your project. CLAUDE.md will be auto-discovered.",
+    type: "project",
+    files: ["CLAUDE.md"],
   },
   cursor: {
     name: "Cursor",
-    dir: null,
-    note: "Clone repo into your workspace. .cursorrules will be auto-loaded.",
+    type: "project",
+    files: [".cursorrules"],
   },
   windsurf: {
     name: "Windsurf",
-    dir: null,
-    note: "Clone repo into your workspace. .windsurfrules will be auto-loaded.",
+    type: "project",
+    files: [".windsurfrules"],
   },
   lovable: {
     name: "Lovable",
-    dir: null,
-    note: "Clone repo into your workspace. .lovable will be auto-loaded.",
+    type: "project",
+    files: [".lovable"],
   },
   codex: {
     name: "Codex (OpenAI)",
+    type: "global",
     dir: path.join(os.homedir(), ".codex", "skills"),
+    files: ["AGENTS.md"],
   },
   copilot: {
     name: "VS Code (GitHub Copilot)",
+    type: "global",
     dir: path.join(os.homedir(), ".copilot", "skills"),
   },
   antigravity: {
     name: "Antigravity (Gemini)",
+    type: "global",
     dir: path.join(os.homedir(), ".gemini", "antigravity", "skills"),
   },
   opencode: {
     name: "OpenCode",
+    type: "global",
     dir: path.join(os.homedir(), ".config", "opencode", "skills"),
   },
   aider: {
     name: "Aider",
-    dir: null,
-    note: "Clone repo into your workspace. .aider/conventions.md in output/ can be copied.",
+    type: "project",
+    files: [".aider/conventions.md"],
   },
 };
 
@@ -60,14 +68,14 @@ function header(msg) {
   console.log(`\n> ${msg}\n`);
 }
 
-function cloneRepo() {
+function ensureSkillCache() {
   if (fs.existsSync(SKILL_DIR)) {
-    log("Updating existing installation...");
+    log("Updating skill cache...");
     try {
       execSync("git pull --ff-only", { cwd: SKILL_DIR, stdio: "pipe" });
       log("Updated to latest version.");
     } catch {
-      log("Warning: Could not update. Using existing version.");
+      log("Warning: Could not update. Using existing cache.");
     }
   } else {
     log(`Cloning ${REPO_URL}...`);
@@ -78,31 +86,23 @@ function cloneRepo() {
   }
 }
 
-function installPlatform(platform) {
-  const config = PLATFORMS[platform];
-  if (!config) {
-    console.error(
-      `Unknown platform: ${platform}\nAvailable: ${Object.keys(PLATFORMS).join(", ")}`
-    );
-    process.exit(1);
-  }
+// Resolve skills-src from npm package (preferred) or git cache (fallback)
+function resolveSkillsSrc() {
+  const pkgSkills = path.join(PKG_ROOT, "skills-src");
+  if (fs.existsSync(pkgSkills)) return pkgSkills;
+  const cacheSkills = path.join(SKILL_DIR, "skills-src");
+  if (fs.existsSync(cacheSkills)) return cacheSkills;
+  return null;
+}
 
-  header(`Installing for ${config.name}`);
+function copyFile(src, dst) {
+  const dstDir = path.dirname(dst);
+  fs.mkdirSync(dstDir, { recursive: true });
+  fs.copyFileSync(src, dst);
+}
 
-  if (!config.dir) {
-    log(config.note);
-    return;
-  }
-
-  cloneRepo();
-
-  const skillsSrc = path.join(SKILL_DIR, "skills-src");
-  if (!fs.existsSync(skillsSrc)) {
-    console.error("Error: skills-src/ not found in cloned repo.");
-    process.exit(1);
-  }
-
-  fs.mkdirSync(config.dir, { recursive: true });
+function linkSkillsTo(targetDir, skillsSrc) {
+  fs.mkdirSync(targetDir, { recursive: true });
 
   const skills = fs
     .readdirSync(skillsSrc)
@@ -115,7 +115,7 @@ function installPlatform(platform) {
   let linked = 0;
   for (const skill of skills) {
     const src = path.join(skillsSrc, skill);
-    const dst = path.join(config.dir, skill);
+    const dst = path.join(targetDir, skill);
 
     if (fs.existsSync(dst)) {
       try {
@@ -133,19 +133,88 @@ function installPlatform(platform) {
     }
   }
 
-  log(`Linked ${linked} skills to ${config.dir}`);
+  return linked;
+}
+
+function installPlatform(platform) {
+  const config = PLATFORMS[platform];
+  if (!config) {
+    console.error(
+      `Unknown platform: ${platform}\nAvailable: ${Object.keys(PLATFORMS).join(", ")}`
+    );
+    process.exit(1);
+  }
+
+  header(`Installing for ${config.name}`);
+
+  const skillsSrc = resolveSkillsSrc();
+  if (!skillsSrc) {
+    ensureSkillCache();
+  }
+  const finalSkillsSrc = skillsSrc || path.join(SKILL_DIR, "skills-src");
+
+  if (!fs.existsSync(finalSkillsSrc)) {
+    console.error("Error: skills-src/ not found.");
+    process.exit(1);
+  }
+
+  if (config.type === "project") {
+    // Project-level: copy integration files + symlink skills-src into cwd
+    const cwd = process.cwd();
+
+    // Copy integration files
+    if (config.files) {
+      for (const file of config.files) {
+        const src = path.join(PKG_ROOT, file);
+        const dst = path.join(cwd, file);
+        if (fs.existsSync(src)) {
+          copyFile(src, dst);
+          log(`Copied ${file}`);
+        }
+      }
+    }
+
+    // Symlink skills-src into project
+    const dst = path.join(cwd, "skills-src");
+    if (!fs.existsSync(dst)) {
+      try {
+        fs.symlinkSync(finalSkillsSrc, dst, "junction");
+        log(`Linked skills-src/ → ${finalSkillsSrc}`);
+      } catch {
+        log("Warning: Could not symlink skills-src/. Copy manually if needed.");
+      }
+    } else {
+      log("skills-src/ already exists in project.");
+    }
+  } else {
+    // Global: symlink individual skills into global dir
+    if (!skillsSrc) ensureSkillCache();
+    const linked = linkSkillsTo(config.dir, finalSkillsSrc);
+    log(`Linked ${linked} skills to ${config.dir}`);
+
+    // Copy project-level integration files if specified
+    if (config.files) {
+      const cwd = process.cwd();
+      for (const file of config.files) {
+        const src = path.join(PKG_ROOT, file);
+        const dst = path.join(cwd, file);
+        if (fs.existsSync(src)) {
+          copyFile(src, dst);
+          log(`Copied ${file} to project`);
+        }
+      }
+    }
+  }
 }
 
 function installAll() {
-  header("Frontend Design Skills — Installing for all platforms");
-  cloneRepo();
+  header("Frontend Design Skills — Installing for all detected platforms");
 
-  for (const [platform, config] of Object.entries(PLATFORMS)) {
-    if (config.dir) {
-      installPlatform(platform);
-    } else {
-      log(`[${config.name}] ${config.note}`);
-    }
+  const skillsSrc = resolveSkillsSrc();
+  if (!skillsSrc) ensureSkillCache();
+
+  for (const [platform] of Object.entries(PLATFORMS)) {
+    installPlatform(platform);
   }
 }
 
@@ -195,7 +264,7 @@ function update() {
     log("Not installed yet. Run 'install' first.");
     process.exit(1);
   }
-  cloneRepo();
+  ensureSkillCache();
   log("Done. Run 'install' again to re-link if needed.");
 }
 
