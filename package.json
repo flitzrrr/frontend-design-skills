@@ -1,0 +1,52 @@
+{
+  "name": "@flitzrrr/frontend-design-skills",
+  "version": "1.0.0",
+  "description": "21 opinionated web design skills from 12 curated sources — one install, every major AI coding tool.",
+  "scripts": {
+    "test": "node bin/test-cli.js",
+    "build": "python3 scripts/build-skills.py",
+    "validate": "python3 scripts/validate-skills.py"
+  },
+  "bin": {
+    "frontend-design-skills": "bin/cli.js"
+  },
+  "keywords": [
+    "ai",
+    "agent",
+    "skills",
+    "web-design",
+    "frontend",
+    "ui-design",
+    "ux-design",
+    "typography",
+    "accessibility",
+    "design-system",
+    "claude",
+    "cursor",
+    "windsurf",
+    "gemini",
+    "codex",
+    "aider",
+    "SKILL.md",
+    "AGENTS.md"
+  ],
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/flitzrrr/frontend-design-skills.git"
+  },
+  "author": "flitzrrr",
+  "license": "MIT",
+  "files": [
+    "bin/",
+    "skills-src/",
+    "spec/",
+    "AGENTS.md",
+    "CLAUDE.md",
+    ".cursorrules",
+    ".windsurfrules",
+    ".lovable",
+    ".github/copilot-instructions.md",
+    "README.md",
+    "LICENSE"
+  ]
+}
