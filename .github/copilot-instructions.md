@@ -1,6 +1,6 @@
 # Frontend Design Skills — VS Code / GitHub Copilot
 
-This repository contains 21 opinionated web design skills from 12 sources.
+This repository contains opinionated web design skills from curated sources.
 Each skill is a self-contained folder under `skills-src/` with a `SKILL.md` file.
 
 ## How to Use Skills

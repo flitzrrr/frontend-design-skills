@@ -218,8 +218,14 @@ function installAll() {
   }
 }
 
+function countSkills() {
+  const skillsDir = path.join(PKG_ROOT, "skills-src");
+  if (!fs.existsSync(skillsDir)) return 0;
+  return fs.readdirSync(skillsDir).filter(d => !d.startsWith("_") && fs.statSync(path.join(skillsDir, d)).isDirectory()).length;
+}
+
 function listSkills() {
-  header("Frontend Design Skills — 21 Skills");
+  header(`Frontend Design Skills — ${countSkills()} Skills`);
 
   const categories = {
     Meta: ["webdesign-review"],
@@ -255,7 +261,7 @@ function listSkills() {
     }
   }
 
-  log(`\n  Total: 21 skills from 12 sources`);
+  log(`\n  Total: ${countSkills()} skills`);
 }
 
 function update() {
@@ -270,7 +276,7 @@ function update() {
 
 function showUsage() {
   console.log(`
-  Frontend Design Skills — 21 web design skills for AI coding tools
+  Frontend Design Skills — web design skills for AI coding tools
 
   Usage:
     npx @flitzrrr/frontend-design-skills <command> [platform]
