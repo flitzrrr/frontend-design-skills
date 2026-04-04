@@ -1,0 +1,102 @@
+# Scraping configuration for webdesign-skills-platform
+# Sources organized by tier (depth of scraping)
+
+schedule:
+  cron: "0 3 * * 0"  # Sundays at 3am
+
+sources:
+  # --- Tier 1: Deep scrape (primary knowledge sources) ---
+  - name: webdesign-journal
+    url: https://www.webdesign-journal.de
+    tier: 1
+    category: knowledge
+    sitemap: https://www.webdesign-journal.de/sitemap.xml
+    max_pages: null  # all pages
+    rate_limit_seconds: 1
+
+  - name: 21st-dev
+    url: https://21st.dev
+    tier: 1
+    category: components
+    paths:
+      - /docs
+      - /components
+      - /agents
+    max_pages: null
+    rate_limit_seconds: 1
+
+  # --- Tier 2: Award sites (follow awarded sites for two-level scraping) ---
+  - name: awwwards
+    url: https://www.awwwards.com
+    tier: 2
+    category: awards
+    max_pages: 200
+    rate_limit_seconds: 2
+    follow_awarded: true
+
+  - name: cssda
+    url: https://www.cssdesignawards.com
+    tier: 2
+    category: awards
+    max_pages: 100
+    rate_limit_seconds: 2
+    follow_awarded: true
+
+  - name: csswinner
+    url: https://www.csswinner.com
+    tier: 2
+    category: awards
+    max_pages: 80
+    rate_limit_seconds: 2
+    follow_awarded: true
+
+  # --- Tier 3: Gallery sites ---
+  - name: godly
+    url: https://godly.website
+    tier: 3
+    category: gallery
+    max_pages: 100
+    rate_limit_seconds: 2
+
+  - name: siteinspire
+    url: https://www.siteinspire.com
+    tier: 3
+    category: gallery
+    max_pages: 100
+    rate_limit_seconds: 2
+
+  - name: lapa-ninja
+    url: https://www.lapa.ninja
+    tier: 3
+    category: gallery
+    max_pages: 100
+    rate_limit_seconds: 2
+
+  - name: land-book
+    url: https://land-book.com
+    tier: 3
+    category: gallery
+    max_pages: 50
+    rate_limit_seconds: 2
+
+  # --- Tier 4: Community (public/trending only) ---
+  - name: dribbble
+    url: https://dribbble.com
+    tier: 4
+    category: community
+    max_pages: 30
+    rate_limit_seconds: 3
+
+  - name: behance
+    url: https://www.behance.net
+    tier: 4
+    category: community
+    max_pages: 25
+    rate_limit_seconds: 3
+
+  - name: mobbin
+    url: https://mobbin.com
+    tier: 4
+    category: community
+    max_pages: 10
+    rate_limit_seconds: 3

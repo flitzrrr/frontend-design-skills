@@ -1,0 +1,6 @@
+- **Claude Code**: `.claude/skills/<name>/SKILL.md` — direct copy, native format. References copied as `references/` dir.
+- **Gemini CLI**: `GEMINI.md` at project root — all skills concatenated with `---` separators, `## <name>` headings, references inlined.
+- **Cursor**: `.cursor/rules/<name>.mdc` — MDC format with YAML frontmatter (`description`, `globs: `, `alwaysApply: true`). Body is skill content. References inlined.
+- **Windsurf**: `.windsurfrules` — single file, all skills concatenated with `---` separators and `## <name>` headings. References inlined.
+- **Codex CLI**: `AGENTS.md` — single file, each skill as `## <name>` section. References inlined.
+- **Aider**: `.aider/conventions.md` — single file, each skill as `## <name>` section. References inlined.
