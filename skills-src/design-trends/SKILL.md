@@ -5,122 +5,122 @@ description: Current award-winning design patterns and emerging techniques in we
 
 # Design-Trends
 
-> Aktuelle, preisgekroente Muster und aufkommende Techniken im Webdesign (Stand Q1/Q2 2026). Dieser Skill ist fuer periodische Aktualisierungen strukturiert -- jede Sektion kann einzeln aktualisiert werden.
+> Current award-winning patterns and emerging techniques in web design (as of Q1/Q2 2026). This skill is structured for periodic updates -- each section can be updated independently.
 
-## Anwendungsbereich
+## Scope
 
-Verwende diesen Skill wenn:
-- Du ein neues Webdesign-Projekt startest und aktuelle Trends kennen musst
-- Du ein bestehendes Design auf Zeitgemaessheit pruefen willst
-- Du Hero-Bereiche, Animationen oder Layouts nach aktuellem Standard gestaltest
-- Du Award-wuerdige Qualitaet anstrebst (Awwwards, CSSDA, Godly)
+Use this skill when:
+- You are starting a new web design project and need to know current trends
+- You want to assess an existing design for contemporary relevance
+- You are designing hero sections, animations, or layouts to current standards
+- You are aiming for award-worthy quality (Awwwards, CSSDA, Godly)
 
-## Prinzipien
+## Principles
 
-### 1. Bewegung als Bedeutungstraeger
-Animation ist kein Dekor. Sie vermittelt Hierarchie, Zustand und Narration. Preisgekroente Sites (CSSDA JPANEL 8.0+) setzen durchgehend auf scroll-getriebene und zustandsbasierte Motion.
+### 1. Motion as Meaning
+Animation is not decoration. It conveys hierarchy, state, and narrative. Award-winning sites (CSSDA JPANEL 8.0+) consistently rely on scroll-driven and state-based motion.
 
-### 2. Typografie als Held
-Uebergrosse, expressive Typografie dominiert Hero-Bereiche. Schrift IST das Layout, nicht nur Inhalt darin.
+### 2. Typography as Hero
+Oversized, expressive typography dominates hero sections. Type IS the layout, not merely content within it.
 
-### 3. Reduktion mit Tiefe
-Minimalismus bleibt, aber mit subtiler Tiefe durch Schatten, Blur-Ebenen und Mikro-Texturen. Flat Design ist tot, Minimalismus lebt weiter.
+### 3. Reduction with Depth
+Minimalism persists, but with subtle depth through shadows, blur layers, and micro-textures. Flat design is dead; minimalism lives on.
 
-### 4. Dunkle Interfaces als Standard
-Dark Mode ist nicht Option, sondern primaerer Designpfad. Helle Varianten sind Derivate.
+### 4. Dark Interfaces as Default
+Dark mode is not an option but the primary design path. Light variants are derivatives.
 
-### 5. Scroll als Erzaehlform
-Vertikales Scrollen ist die primaere Interaktion. Jeder Scroll-Abschnitt ist ein narrativer Beat.
+### 5. Scroll as Narrative
+Vertical scrolling is the primary interaction. Each scroll section is a narrative beat.
 
-### 6. Performance als Feature
-60fps-Animationen und schnelle Ladezeiten sind Voraussetzung fuer Awards, nicht Bonus.
+### 6. Performance as Feature
+60fps animations and fast load times are prerequisites for awards, not bonuses.
 
-## Regeln
+## Rules
 
-### Motion und Animation
-- **DO**: Scroll-getriggerte Animationen mit IntersectionObserver oder ScrollTimeline API einsetzen.
-- **DO**: Uebergaenge zwischen Seitenzustaenden mit View Transitions API oder FLIP-Animationen umsetzen.
-- **DO**: Ladeanimationen markenspezifisch gestalten -- keine generischen Spinner.
-- **DON'T**: Animation ohne Zweck einsetzen. Jede Bewegung muss Aufmerksamkeit lenken, Zustand zeigen oder Hierarchie verdeutlichen.
-- **DON'T**: Animationen laenger als 400ms (Ausnahme: narrative Scroll-Sequenzen).
-- **DON'T**: Parallax uebertreiben. Subtile Parallaxe funktioniert, exzessive Ebenenverschiebung irritiert.
+### Motion and Animation
+- **DO**: Use scroll-triggered animations with IntersectionObserver or ScrollTimeline API.
+- **DO**: Implement transitions between page states with View Transitions API or FLIP animations.
+- **DO**: Design brand-specific loading animations -- no generic spinners.
+- **DON'T**: Use animation without purpose. Every motion must direct attention, indicate state, or clarify hierarchy.
+- **DON'T**: Animations longer than 400ms (exception: narrative scroll sequences).
+- **DON'T**: Overdo parallax. Subtle parallax works; excessive layer shifting disorients.
 
-### Typografie-Trends
-- **DO**: Variable Fonts fuer fliessende Gewichtsuebergaenge und responsive Typografie einsetzen.
-- **DO**: Display-Schriften in Hero-Bereichen gross (80px+) und kontrastreich.
-- **DO**: Eine expressive Display-Schrift + eine neutrale Textschrift. Maximal 2 Familien.
-- **DON'T**: Mehr als 3 Schriftschnitte pro Seite laden.
-- **DON'T**: Systemschriften in Hero-Bereichen -- sie signalisieren mangelnde Gestaltungsabsicht.
+### Typography Trends
+- **DO**: Use variable fonts for fluid weight transitions and responsive typography.
+- **DO**: Display typefaces in hero sections large (80px+) and high-contrast.
+- **DO**: One expressive display typeface + one neutral text typeface. Maximum 2 families.
+- **DON'T**: Load more than 3 font weights per page.
+- **DON'T**: System fonts in hero sections -- they signal a lack of design intent.
 
-### Farbe und Aesthetik
-- **DO**: Monochrome oder stark reduzierte Paletten mit gezieltem Akzent (2-3 Farben).
-- **DO**: Dunkle Hintergruende mit hohem Kontrast als primaeres Theme.
-- **DO**: Farbe als funktionales Signal -- Akzentfarbe = primaere Aktion.
-- **DON'T**: Mehr als 4 chromatische Farben in einer Palette.
-- **DON'T**: Rein weisse Hintergruende ohne Textur oder Tiefe. Off-White oder subtile Gradienten bevorzugen.
+### Color and Aesthetics
+- **DO**: Monochrome or highly reduced palettes with targeted accent (2-3 colors).
+- **DO**: Dark backgrounds with high contrast as the primary theme.
+- **DO**: Color as functional signal -- accent color = primary action.
+- **DON'T**: More than 4 chromatic colors in a palette.
+- **DON'T**: Pure white backgrounds without texture or depth. Prefer off-white or subtle gradients.
 
-### Layout-Innovationen
-- **DO**: Asymmetrische Grid-Layouts -- bewusst das 12-Spalten-Raster brechen.
-- **DO**: Bento-Grid-Layouts fuer Feature-Praesentationen (Apple-Muster).
-- **DO**: Full-Bleed-Sektionen im Wechsel mit eingeengten Inhalten fuer Rhythmus.
-- **DON'T**: Starre Bootstrap-Grids ohne visuelle Spannung.
-- **DON'T**: Horizontales Scrollen als primaere Navigation (Ausnahme: Galerie-Kontexte).
+### Layout Innovations
+- **DO**: Asymmetric grid layouts -- deliberately break the 12-column grid.
+- **DO**: Bento grid layouts for feature presentations (Apple pattern).
+- **DO**: Alternate full-bleed sections with constrained content for rhythm.
+- **DON'T**: Rigid Bootstrap grids without visual tension.
+- **DON'T**: Horizontal scrolling as primary navigation (exception: gallery contexts).
 
-### Interaktionsmuster
-- **DO**: Cursor-Interaktionen: Custom Cursor, Hover-Reveals, magnetische Buttons.
-- **DO**: Mikro-Interaktionen auf jedem interaktiven Element (Hover/Focus/Active-States).
-- **DO**: Smooth-Scroll mit Lenis oder nativem CSS scroll-behavior.
-- **DON'T**: Natuerliches Scroll-Verhalten hijacken ohne klaren Mehrwert.
-- **DON'T**: Click-Targets unter 44x44px.
+### Interaction Patterns
+- **DO**: Cursor interactions: custom cursor, hover reveals, magnetic buttons.
+- **DO**: Micro-interactions on every interactive element (hover/focus/active states).
+- **DO**: Smooth scroll with Lenis or native CSS scroll-behavior.
+- **DON'T**: Hijack natural scroll behavior without clear added value.
+- **DON'T**: Click targets smaller than 44x44px.
 
 ## Patterns
 
-Detaillierte Pattern-Beschreibungen: siehe `references/patterns.md`
+Detailed pattern descriptions: see `references/patterns.md`
 
-| Pattern | Einsatz | Referenz |
+| Pattern | Usage | Reference |
 |---|---|---|
-| Immersive Hero | Landing Pages, Portfolios, Brand Sites | SOM CSSDA 8.56, Detroit Paris 8.41 |
-| Scroll-Storytelling | Produkt-Launches, Case Studies | Scroll-Position-gebundene Animationen |
-| Bento-Grid Dashboard | Feature-Uebersichten, SaaS-Landing-Pages | Vercel Ship, Notion |
-| Dark Canvas | Tech-Produkte, Developer Tools | #0a0a0a bis #1a1a1a Hintergrund |
-| Kinetic Typography | Brand-Sites, Event-Pages | Darknode CSSDA 8.38 |
-| AI-Native Interface | SaaS mit KI, Agent-Anwendungen | Cmd+K als KI-Zugang |
-| Micro-Animation System | Jede professionelle Web-App | Motion-Token-System |
+| Immersive Hero | Landing pages, portfolios, brand sites | SOM CSSDA 8.56, Detroit Paris 8.41 |
+| Scroll Storytelling | Product launches, case studies | Scroll-position-driven animations |
+| Bento Grid Dashboard | Feature overviews, SaaS landing pages | Vercel Ship, Notion |
+| Dark Canvas | Tech products, developer tools | #0a0a0a to #1a1a1a background |
+| Kinetic Typography | Brand sites, event pages | Darknode CSSDA 8.38 |
+| AI-Native Interface | SaaS with AI, agent applications | Cmd+K as AI entry point |
+| Micro-Animation System | Every professional web app | Motion token system |
 
 ## Anti-Patterns
 
-1. **Ueberladene Animationen** -- Wenn alles animiert ist, ist nichts hervorgehoben. Priorisiere: Hero-Eintritt > Scroll-Reveals > Hover-States > Dekorative Motion.
-2. **Generischer Gradient-Hintergrund** -- Der lila-blau-Gradient ist ausgereizt. Markenspezifische Farbgebung statt Trend-Kopie.
-3. **Fake-3D ohne Zweck** -- WebGL-Szenen ohne inhaltlichen Mehrwert verschwenden Ladezeit und Batterie.
-4. **Copy-Paste von Awwwards-Gewinnern** -- Trends adaptieren, nicht kopieren.
-5. **Barrierefreiheit ignorieren** -- Kein Award-Gewinner ohne Tastatur-Navigation und Screen-Reader-Kompatibilitaet.
-6. **Mobile als Nachgedanke** -- Responsive ist Pflicht. Sites, die nur auf Desktop beeindrucken, scheitern bei UX-Bewertung.
-7. **Autoplay-Video mit Ton** -- Stummgeschaltetes Hintergrundvideo oder nutzerinitiiertes Playback.
-8. **Uebermaessige Scroll-Entfuehrung** -- Natuerliches Scroll-Verhalten komplett ueberschreiben kostet Orientierung und Kontrolle.
+1. **Overloaded animations** -- When everything is animated, nothing stands out. Prioritize: hero entrance > scroll reveals > hover states > decorative motion.
+2. **Generic gradient background** -- The purple-blue gradient is overused. Brand-specific color treatment instead of trend copying.
+3. **Fake 3D without purpose** -- WebGL scenes without substantive value waste load time and battery.
+4. **Copy-paste from Awwwards winners** -- Adapt trends, don't copy them.
+5. **Ignoring accessibility** -- No award winner without keyboard navigation and screen reader compatibility.
+6. **Mobile as afterthought** -- Responsive is mandatory. Sites that only impress on desktop fail UX evaluation.
+7. **Autoplay video with sound** -- Muted background video or user-initiated playback.
+8. **Excessive scroll hijacking** -- Completely overriding natural scroll behavior costs users orientation and control.
 
-## Checkliste
+## Checklist
 
-- [ ] Hero-Bereich hat klare Animation mit narrativem Zweck
-- [ ] Typografie: maximal 2 Familien, davon eine expressive Display-Schrift
-- [ ] Farbpalette: maximal 4 chromatische Farben plus Neutraltoene
-- [ ] Dark Mode implementiert oder bewusst als Primaer-Theme gewaehlt
-- [ ] Scroll-Animationen nutzen IntersectionObserver oder ScrollTimeline
-- [ ] Alle interaktiven Elemente haben Hover/Focus/Active-States
-- [ ] Animationen respektieren prefers-reduced-motion
-- [ ] Layout bricht bewusst Raster fuer visuelle Spannung
-- [ ] Mobile-Version eigenstaendig gestaltet, nicht nur responsive geschrumpft
-- [ ] Keine Stock-Fotografie in Hero-Bereichen
-- [ ] Alle Animationen laufen mit 60fps (kein Layout-Thrashing)
-- [ ] Skeleton-Screens fuer asynchrone Ladezustaende
-- [ ] Ladezeit unter 3 Sekunden bei 3G-Simulation
+- [ ] Hero section has a clear animation with narrative purpose
+- [ ] Typography: maximum 2 families, including one expressive display typeface
+- [ ] Color palette: maximum 4 chromatic colors plus neutral tones
+- [ ] Dark mode implemented or deliberately chosen as primary theme
+- [ ] Scroll animations use IntersectionObserver or ScrollTimeline
+- [ ] All interactive elements have hover/focus/active states
+- [ ] Animations respect prefers-reduced-motion
+- [ ] Layout deliberately breaks the grid for visual tension
+- [ ] Mobile version independently designed, not just responsively shrunk
+- [ ] No stock photography in hero sections
+- [ ] All animations run at 60fps (no layout thrashing)
+- [ ] Skeleton screens for asynchronous loading states
+- [ ] Load time under 3 seconds on 3G simulation
 
-## Querverweise
+## Cross-References
 
-- `ui-patterns` -- Konkrete UI-Patterns, die diese Trends umsetzen
-- `visual-direction` -- Farbpaletten, Schriftpaarungen, Kompositionsdetails
-- `component-patterns` -- Technische Komponentenstruktur (21st.dev SDK)
-- `agent-ui-design` -- KI-Interface-Trends und Agent-UX
-- `web-typography` -- Typografie-System und Skalierung
-- `color-theory` -- Farbsystem-Grundlagen und Token-Struktur
-- `accessibility` -- Barrierefreiheit als Voraussetzung fuer Award-Wuerdigkeit
-- `responsive-design` -- Mobile-Strategien und Breakpoint-Systeme
+- `ui-patterns` -- Concrete UI patterns that implement these trends
+- `visual-direction` -- Color palettes, font pairings, composition details
+- `component-patterns` -- Technical component structure (21st.dev SDK)
+- `agent-ui-design` -- AI interface trends and agent UX
+- `web-typography` -- Typography system and scaling
+- `color-theory` -- Color system fundamentals and token structure
+- `accessibility` -- Accessibility as a prerequisite for award worthiness
+- `responsive-design` -- Mobile strategies and breakpoint systems

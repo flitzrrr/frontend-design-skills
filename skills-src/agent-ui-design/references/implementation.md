@@ -1,140 +1,140 @@
-# Agent-UI-Design: Implementierungs-Referenz
+# Agent-UI-Design: Implementation Reference
 
-> Erweiterte Regeln und technische Details fuer Agent-UI-Komponenten.
+> Extended rules and technical details for agent UI components.
 
-## Chat-Architektur nach 21st.dev
+## Chat Architecture per 21st.dev
 
-### Thread-Sidebar (links, 240px)
-- Scrollbare Liste vergangener Konversationen
-- Suchfeld mit Fuzzy-Matching oben
-- "Neue Konversation"-Button prominent
-- Aktiver Thread visuell hervorgehoben
-- Truncated Preview (erste Zeile der letzten Nachricht)
-- Auf Mobil: Drawer von links, nicht permanent sichtbar
+### Thread Sidebar (left, 240px)
+- Scrollable list of past conversations
+- Search field with fuzzy matching at the top
+- Prominent "New Conversation" button
+- Active thread visually highlighted
+- Truncated preview (first line of the last message)
+- On mobile: drawer from the left, not permanently visible
 
-### Chat-Panel (mitte, flex)
-- Nachrichten-Stream mit automatischem Scroll-to-Bottom
-- Eingabefeld am unteren Rand, sticky
-- Eingabefeld: Textarea mit Auto-Resize, Enter sendet, Shift+Enter Zeilenumbruch
-- Optional: Attachment-Button, Slash-Commands, @-Mentions
-- Waehrend Streaming: Stop-Button neben Eingabefeld
+### Chat Panel (center, flex)
+- Message stream with automatic scroll-to-bottom
+- Input field at the bottom edge, sticky
+- Input field: textarea with auto-resize, Enter sends, Shift+Enter line break
+- Optional: attachment button, slash commands, @-mentions
+- During streaming: stop button next to input field
 
-### Kontext-Panel (rechts, 320px)
-- Zeigt erweiterte Tool-Ergebnisse, Previews, Dateien
-- Collapsible (Toggle-Button am Rand)
-- Tab-Interface fuer verschiedene Kontexttypen (Preview, Files, Settings)
-- Auf Mobil: Bottom Sheet oder separater Screen
+### Context Panel (right, 320px)
+- Displays expanded tool results, previews, files
+- Collapsible (toggle button at the edge)
+- Tab interface for different context types (Preview, Files, Settings)
+- On mobile: bottom sheet or separate screen
 
-## Message-Typen im Detail
+## Message Types in Detail
 
 ### User Message
 ```
-[rechtsbuendig, Akzentfarbe als Hintergrund]
+[right-aligned, accent color as background]
 ┌─────────────────────────┐
-│ Nachrichtentext         │
+│ Message text             │
 │ 14:32                   │
 └─────────────────────────┘
 ```
-- Max-Breite: 70% des Chat-Panels
-- Akzentfarbe als Hintergrund, weisser Text
-- Timestamp dezent unter dem Text
+- Max width: 70% of the chat panel
+- Accent color as background, white text
+- Timestamp displayed subtly below the text
 
 ### Assistant Message
 ```
-[linksbuendig, neutrale Hintergrundfarbe]
+[left-aligned, neutral background color]
 ┌─────────────────────────────────────┐
 │ 🤖 Agent Name                       │
-│ Markdown-formatierter Inhalt        │
-│ mit **fett**, Listen, Code-Bloecke  │
+│ Markdown-formatted content          │
+│ with **bold**, lists, code blocks   │
 │ 14:33                               │
 └─────────────────────────────────────┘
 ```
-- Max-Breite: 85% des Chat-Panels (breiter als User, da laengere Antworten)
-- Neutraler Hintergrund (Surface-Farbe)
-- Markdown-Rendering mit Syntax-Highlighting
+- Max width: 85% of the chat panel (wider than user messages, as responses tend to be longer)
+- Neutral background (surface color)
+- Markdown rendering with syntax highlighting
 
 ### Tool Call
 ```
-[linksbuendig, eingebettete Karte]
+[left-aligned, embedded card]
 ┌─────────────────────────────────────┐
-│ 🔧 search_web          ⏳ Laeuft... │
+│ 🔧 search_web        ⏳ Running...  │
 │ ─────────────────────────────────── │
-│ ▸ Parameter anzeigen                │
+│ ▸ Show parameters                   │
 │ ─────────────────────────────────── │
-│ Ergebnis:                           │
-│ [Formatierte Ausgabe]               │
+│ Result:                             │
+│ [Formatted output]                  │
 │                          0.8s  🔄   │
 └─────────────────────────────────────┘
 ```
 
-## Streaming-Rendering Technik
+## Streaming Rendering Technique
 
-### SSE-Stream mit AI SDK
-Der 21st.dev Agent SDK nutzt Server-Sent Events (SSE) mit dem AI SDK `useChat` Hook:
-- Verbindung oeffnen bei User-Message-Submit
-- Text-Chunks werden wort- oder zeichenweise empfangen
-- Markdown wird inkrementell gerendert
-- Bei Stream-Ende: finale Formatierung und Aktions-Buttons
+### SSE Stream with AI SDK
+The 21st.dev Agent SDK uses Server-Sent Events (SSE) with the AI SDK `useChat` hook:
+- Open connection on user message submit
+- Text chunks are received word-by-word or character-by-character
+- Markdown is rendered incrementally
+- On stream end: final formatting and action buttons
 
-### Cursor-Indikator
-- Blinkender Block-Cursor am Ende des gestreamten Texts
+### Cursor Indicator
+- Blinking block cursor at the end of the streamed text
 - CSS: `animation: blink 1s step-end infinite`
-- Verschwindet nach Stream-Ende
-- Signalisiert: "Hier kommt noch mehr Text"
+- Disappears after stream end
+- Signals: "More text is on the way"
 
-### Scroll-Verhalten waehrend Streaming
-- Auto-Scroll wenn Nutzer am Ende ist
-- Scroll-Stop wenn Nutzer manuell hochscrollt
-- "Zum Ende springen"-Button wenn nicht am Ende
-- Smooth-Scroll fuer neue Nachrichten
+### Scroll Behavior During Streaming
+- Auto-scroll when the user is at the bottom
+- Scroll stops when the user manually scrolls up
+- "Jump to bottom" button when not at the end
+- Smooth scroll for new messages
 
-## Tool-Status-Visualisierung
+## Tool Status Visualization
 
-### Status-Maschine
+### State Machine
 ```
 Pending → Running → Success
                   → Error → Retry → Running → ...
 ```
 
-### Visuelle Zuordnung
-| Status | Icon | Farbe | Animation |
+### Visual Mapping
+| Status | Icon | Color | Animation |
 |---|---|---|---|
-| Pending | Uhr | Grau | Keine |
-| Running | Spinner | Blau/Akzent | Rotation |
-| Success | Haekchen | Gruen | Einblenden |
-| Error | Ausrufezeichen | Rot | Shake |
+| Pending | Clock | Gray | None |
+| Running | Spinner | Blue/Accent | Rotation |
+| Success | Checkmark | Green | Fade in |
+| Error | Exclamation mark | Red | Shake |
 
-### Collapsible Parameter
-- Standard: eingeklappt (nur Tool-Name und Status sichtbar)
-- Klick auf "Parameter anzeigen": JSON-formatierte Eingabedaten
-- Klick auf "Ergebnis anzeigen": Formatierte Ausgabe
-- Dreistufig: Zusammenfassung > Formatiert > Raw JSON
+### Collapsible Parameters
+- Default: collapsed (only tool name and status visible)
+- Click "Show parameters": JSON-formatted input data
+- Click "Show result": formatted output
+- Three levels: Summary > Formatted > Raw JSON
 
-## Sandbox-Zustaende
+## Sandbox States
 
-Nach dem 21st.dev Modell durchlaufen Sandboxes diese Zustaende:
+Per the 21st.dev model, sandboxes cycle through these states:
 
-### Erstellt
-- Grauer Badge mit "Bereit"
-- File-Tree ist leer oder zeigt initiale Struktur
+### Created
+- Gray badge with "Ready"
+- File tree is empty or shows initial structure
 
-### Aktiv
-- Gruener Status-Punkt
-- File-Tree ist interaktiv, Dateien koennen geoeffnet werden
+### Active
+- Green status dot
+- File tree is interactive, files can be opened
 
-### Ausfuehrend
-- Pulsierender blauer Indikator
-- Terminal-Output wird gestreamt
-- Fortschrittsbalken wenn moeglich
+### Executing
+- Pulsing blue indicator
+- Terminal output is streamed
+- Progress bar when available
 
-### Beendet
-- Statischer Badge mit Ergebnis-Zusammenfassung
-- Exit-Code sichtbar (0 = gruen, != 0 = rot)
-- Output und Artefakte verfuegbar
+### Completed
+- Static badge with result summary
+- Exit code visible (0 = green, != 0 = red)
+- Output and artifacts available
 
-## Quellen
+## Sources
 
-- **21st.dev Agent SDK** -- 39 Dokumentationsseiten: Quickstart, Core Concepts (Agent, Tool, Skill, Sandbox, Thread, Relay), Chat API (SSE Streaming), Messages & History, Sandboxes & Infrastructure
+- **21st.dev Agent SDK** -- 39 documentation pages: Quickstart, Core Concepts (Agent, Tool, Skill, Sandbox, Thread, Relay), Chat API (SSE Streaming), Messages & History, Sandboxes & Infrastructure
 - **21st.dev Templates** -- Next.js Starter (Chat UI + DuckDuckGo), Note Taker (Three-Panel), Form Autocomplete (React Hook Form + Zod), Slack Monitor (Real-Time), Docs Assistant, BrowserUse Agent
-- **Behance** -- lifeOS AI Agents App UX/UI als Agent-UI-Referenz
-- **Godly** -- Amie, Reflect, Linear als Produktivitaets-App-Referenz
+- **Behance** -- lifeOS AI Agents App UX/UI as agent UI reference
+- **Godly** -- Amie, Reflect, Linear as productivity app reference

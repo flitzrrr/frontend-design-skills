@@ -1,201 +1,201 @@
 # Domain: Navigation
 
-> Menuemuster, Breadcrumbs, Suchfunktion, Informationsarchitektur und Nutzerfluss als Rueckgrat jeder Website.
+> Menu patterns, breadcrumbs, search functionality, information architecture, and user flow as the backbone of every website.
 
-## Prinzipien
+## Principles
 
-1. **Navigation ist Orientierung**: Die Navigation ist das Inhaltsverzeichnis der Website. Sie muss dem Nutzer jederzeit zeigen, wo er ist, wohin er kann und wie er zurueckkommt.
-2. **Informationsarchitektur vor Navigation**: Erst die Inhalte strukturieren, dann die Navigation daraus ableiten. Nie umgekehrt.
-3. **Verstaendlichkeit vor Kreativitaet**: Bei der Benennung von Navigationspunkten geht Klarheit vor Originalitaet. Nutzer muessen vorhersagen koennen, was hinter einem Link liegt.
-4. **Sichtbarkeit auf grossen Screens**: Auf Desktop die Navigation niemals verstecken. Das Hamburger-Menue ist ein Mobile-Pattern, kein Universal-Pattern.
-5. **3-Klick-Regel als Richtlinie**: Nutzer sollten jede wichtige Information in maximal 3 Klicks erreichen. Nicht als Dogma, aber als Gestaltungsmassstab.
-6. **Die Navigation fuehrt zum Ziel**: Jede gute Navigation steigert die Conversion Rate, senkt die Absprungrate und verbessert das Suchmaschinen-Ranking.
+1. **Navigation Is Orientation**: Navigation is the table of contents for the website. It must always show users where they are, where they can go, and how to get back.
+2. **Information Architecture Before Navigation**: Structure the content first, then derive the navigation from it. Never the reverse.
+3. **Clarity Over Creativity**: When labeling navigation items, clarity takes precedence over originality. Users must be able to predict what lies behind a link.
+4. **Visibility on Large Screens**: On desktop, never hide the navigation. The hamburger menu is a mobile pattern, not a universal pattern.
+5. **3-Click Rule as a Guideline**: Users should be able to reach any important information in a maximum of 3 clicks. Not as dogma, but as a design benchmark.
+6. **Navigation Drives Conversions**: Good navigation increases the conversion rate, reduces the bounce rate, and improves search engine rankings.
 
-## Regeln
+## Rules
 
-### DO: Hauptnavigation klar strukturieren
-- BESCHRAENKE die Hauptnavigation auf 5-7 Punkte.
-- PLATZIERE die wichtigsten Links am Anfang und Ende der Navigationsliste (Serial Position Effect).
-- BEGINNE mit dem Kernangebot ("Leistungen", "Produkte") und ende mit dem primaeren CTA ("Kontakt", "Demo buchen").
-- VERWENDE eine horizontale Hauptnavigation im Header als Standard fuer Corporate Sites.
-- **Rationale**: Nutzer scannen den Anfang und das Ende einer Liste intensiver als die Mitte.
+### DO: Structure the Main Navigation Clearly
+- LIMIT the main navigation to 5-7 items.
+- PLACE the most important links at the beginning and end of the navigation list (Serial Position Effect).
+- BEGIN with the core offering ("Services," "Products") and end with the primary CTA ("Contact," "Book a Demo").
+- USE a horizontal main navigation in the header as the standard for corporate sites.
+- **Rationale**: Users scan the beginning and end of a list more intensely than the middle.
 
-### DO: Beschreibende Menuepunkte verwenden
-- BENENNE Menuepunkte praezise und beschreibend statt generisch (z.B. "WordPress Tutorials" statt nur "Tutorials").
-- VERWENDE die Sprache der Zielgruppe, nicht interne Fachbegriffe.
-- ANALYSIERE Suchfeld-Eingaben, Support-Anfragen und Usability-Tests fuer die richtige Wortwahl.
-- INTEGRIERE relevante Keywords in Menuepunkte und URLs fuer SEO.
-- **Rationale**: Nutzer muessen vorhersagen koennen, wohin ein Link fuehrt, bevor sie klicken.
+### DO: Use Descriptive Menu Labels
+- LABEL menu items precisely and descriptively rather than generically (e.g., "WordPress Tutorials" instead of just "Tutorials").
+- USE the language of the target audience, not internal jargon.
+- ANALYZE search field inputs, support inquiries, and usability tests for the right wording.
+- INTEGRATE relevant keywords into menu items and URLs for SEO.
+- **Rationale**: Users must be able to predict where a link leads before clicking.
 
-### DO: Mehrere Navigationswege anbieten
-- KOMBINIERE Hauptnavigation, Metanavigation, Footer-Navigation und Breadcrumbs.
-- BIETE eine Suchfunktion an ab ca. 100 Unterseiten (oft schon frueher sinnvoll).
-- NUTZE seiteninterne Verlinkungen im Inhaltsbereich.
-- SETZE einen "Zurueck-nach-oben"-Button bei langen Seiten.
-- **Rationale**: Verschiedene Nutzer haben verschiedene Navigationsstrategien. Biete Alternativen.
+### DO: Provide Multiple Navigation Paths
+- COMBINE main navigation, meta navigation, footer navigation, and breadcrumbs.
+- OFFER a search function from approximately 100 subpages onward (often useful even sooner).
+- USE in-page links within the content area.
+- INCLUDE a "Back to top" button on long pages.
+- **Rationale**: Different users have different navigation strategies. Provide alternatives.
 
-### DO: Metanavigation einsetzen
-- PLATZIERE die Metanavigation oben rechts im Header (dezenter als Hauptnavigation).
-- INKLUDIERE: Suchfunktion, Sprachauswahl, Login, Kontakt, Impressum.
-- HALTE die Metanavigation auf allen Seiten identisch.
-- **Rationale**: Orientierungslinks muessen global und konstant verfuegbar sein.
+### DO: Use Meta Navigation
+- PLACE the meta navigation in the top-right of the header (more understated than the main navigation).
+- INCLUDE: search function, language selector, login, contact, legal notice.
+- KEEP the meta navigation identical across all pages.
+- **Rationale**: Orientation links must be globally and consistently available.
 
-### DO: Footer als Zusatznavigation nutzen
-- WIEDERHOLE die wichtigsten Links im Footer.
-- ERGAENZE mit Sekundaerlinks (AGB, Datenschutz, Sitemap, Social Media).
-- GRUPPIERE Footer-Links thematisch mit klaren Ueberschriften.
-- **Rationale**: Nutzer, die bis zum Footer scrollen, suchen gezielt weiter. Biete ihnen Wege an.
+### DO: Use the Footer as Supplementary Navigation
+- REPEAT the most important links in the footer.
+- SUPPLEMENT with secondary links (terms, privacy policy, sitemap, social media).
+- GROUP footer links thematically with clear headings.
+- **Rationale**: Users who scroll to the footer are actively looking for more. Give them pathways.
 
-### DO: Barrierefreie Navigation umsetzen
-- STELLE vollstaendige Keyboard-Bedienbarkeit sicher.
-- IMPLEMENTIERE sichtbare Fokus-Indikatoren.
-- VERWENDE eine logische Tab-Reihenfolge.
-- BIETE Skip-Links fuer Screenreader ("Zum Inhalt springen").
-- DIMENSIONIERE Touch-Targets auf mindestens 44x44px.
-- HALTE Mindestkontrast: 4.5:1 fuer normalen Text, 3:1 fuer grosse Texte und Icons.
-- STELLE Schriftgroesse fuer Menuepunkte auf mindestens 16px.
-- **Rationale**: Navigation ist das meistgenutzte interaktive Element. Barrieren hier betreffen jeden Seitenbesuch.
+### DO: Implement Accessible Navigation
+- ENSURE complete keyboard operability.
+- IMPLEMENT visible focus indicators.
+- USE a logical tab order.
+- PROVIDE skip links for screen readers ("Skip to content").
+- SIZE touch targets to at least 44x44px.
+- MAINTAIN minimum contrast: 4.5:1 for normal text, 3:1 for large text and icons.
+- SET font size for menu items to at least 16px.
+- **Rationale**: Navigation is the most frequently used interactive element. Barriers here affect every page visit.
 
-### DO: Breadcrumbs richtig einsetzen
-- SETZE Breadcrumbs bei Websites mit mehr als 2 Hierarchieebenen ein.
-- BEGINNE mit einem Link zur Startseite.
-- DIE aktuelle Seite ist das letzte Element und kein Link.
-- ZEIGE die hierarchische Position, nicht den Sitzungsverlauf.
-- PLATZIERE Breadcrumbs direkt unter der globalen Navigation.
-- **Rationale**: Breadcrumbs brauchen wenig Platz, sind allgemein bekannt und helfen bei tiefen Strukturen enorm.
+### DO: Use Breadcrumbs Correctly
+- USE breadcrumbs on websites with more than 2 hierarchy levels.
+- BEGIN with a link to the home page.
+- THE current page is the last element and not a link.
+- SHOW the hierarchical position, not the session history.
+- PLACE breadcrumbs directly below the global navigation.
+- **Rationale**: Breadcrumbs require little space, are universally recognized, and are enormously helpful for deep structures.
 
-### DON'T: Hamburger-Menu auf Desktop verwenden
-- ZEIGE auf grossen Bildschirmen immer die vollstaendige Hauptnavigation.
-- VERSTECKE keine Navigation hinter Icons, wenn genug Platz vorhanden ist.
-- **Rationale**: Versteckte Navigation senkt die Nutzung messbar. Sichtbare Links werden oefter geklickt.
+### DON'T: Use Hamburger Menu on Desktop
+- ALWAYS show the full main navigation on large screens.
+- DO NOT hide navigation behind icons when sufficient space is available.
+- **Rationale**: Hidden navigation measurably reduces usage. Visible links are clicked more often.
 
-### DON'T: Zu tiefe Hierarchien bauen
-- VERMEIDE mehr als 3 Navigationsebenen.
-- BEGRENZE Drop-Down-Menues auf 2-3 Ebenen.
-- **Rationale**: Tiefe Hierarchien erfordern viele Klicks und erschweren die Orientierung.
+### DON'T: Build Excessively Deep Hierarchies
+- AVOID more than 3 navigation levels.
+- LIMIT dropdown menus to 2-3 levels.
+- **Rationale**: Deep hierarchies require many clicks and impede orientation.
 
-### DON'T: Navigation kreativ verstecken
-- VERMEIDE unkonventionelle Navigationspositionen (z.B. unten rechts, mitten im Content).
-- VERWENDE keine Icons ohne Textlabel fuer primaere Navigationspunkte.
-- **Rationale**: Nutzer suchen Navigation dort, wo sie sie erwarten: oben, links oder als Hamburger auf Mobile.
+### DON'T: Creatively Hide Navigation
+- AVOID unconventional navigation positions (e.g., bottom-right, within the content).
+- DO NOT use icons without text labels for primary navigation items.
+- **Rationale**: Users look for navigation where they expect it: top, left, or as a hamburger on mobile.
 
 ## Patterns
 
-### Pattern: Horizontale Hauptnavigation
-**Wann**: Standard fuer Corporate Sites, Portfolio-Sites, Blogs.
-**Was**: Navigation im Header, horizontal angeordnet. Logo links, Menuepunkte mittig oder rechts, CTA-Button als letztes Element rechts. Aktiver Menuepunkt visuell hervorgehoben.
+### Pattern: Horizontal Main Navigation
+**When**: Standard for corporate sites, portfolio sites, blogs.
+**What**: Navigation in the header, horizontally arranged. Logo on the left, menu items center or right, CTA button as the last element on the right. Active menu item visually highlighted.
 
-### Pattern: Mega-Menu
-**Wann**: Bei E-Commerce und grossen Content-Portalen mit vielen Kategorien.
-**Was**: Vollbreites Drop-Down mit Multi-Spalten-Layout. Maximal 2-3 Hierarchieebenen. Visuelle Vorschauen (Bilder) fuer Kategorien. Wichtigste Kategorien links platzieren (Eye-Tracking). Whitespace fuer Scannbarkeit. Lazy-Loading fuer Bilder im Menu.
+### Pattern: Mega Menu
+**When**: For e-commerce and large content portals with many categories.
+**What**: Full-width dropdown with multi-column layout. Maximum 2-3 hierarchy levels. Visual previews (images) for categories. Most important categories placed on the left (eye tracking). Whitespace for scannability. Lazy loading for images in the menu.
 
-### Pattern: Sidebar-Navigation
-**Wann**: Bei komplexen Webanwendungen, Dashboards, Dokumentationen.
-**Was**: Vertikale Navigation links. Im eingeklappten Zustand nur Icons, bei Hover oder Klick vollstaendige Labels. Kontextsensitive Menuepunkte je nach Seitenbereich.
+### Pattern: Sidebar Navigation
+**When**: For complex web applications, dashboards, documentation.
+**What**: Vertical navigation on the left. In collapsed state, icons only; on hover or click, full labels. Context-sensitive menu items depending on the page section.
 
-### Pattern: Scroll-Navigation (One-Page)
-**Wann**: Portfolio-Sites, Event-Landing-Pages, Produkt-Microsites, SaaS-Praesentationen.
-**Was**: Navigationspunkte scrollen zum jeweiligen Seitenabschnitt statt zu separaten Seiten. Aktiver Punkt hebt sich beim Scrollen automatisch hervor. Ergaenze "Nach oben"-Button ab definierter Scrolltiefe. Auf Mobile: kompaktes Hamburger-Menu.
+### Pattern: Scroll Navigation (One-Page)
+**When**: Portfolio sites, event landing pages, product microsites, SaaS presentations.
+**What**: Navigation items scroll to the respective page section rather than separate pages. Active item highlights automatically on scroll. Include a "Back to top" button from a defined scroll depth. On mobile: compact hamburger menu.
 
-### Pattern: Hybridnavigation
-**Wann**: Bei komplexen Websites mit verschiedenen Nutzergruppen.
-**Was**: Sichtbare Hauptlinks in der Menuleiste plus zusaetzlicher Menu-Button fuer vollstaendige Linkliste. Footer mit eigener, ergaenzender Navigation fuer Sekundaerlinks.
+### Pattern: Hybrid Navigation
+**When**: For complex websites with different user groups.
+**What**: Visible main links in the menu bar plus an additional menu button for the complete link list. Footer with its own supplementary navigation for secondary links.
 
-### Pattern: Website-Suche
-**Wann**: Ab ca. 100 Unterseiten (oft schon frueher sinnvoll).
-**Was**: Suchfeld im Header, gut sichtbar. Ergebnisse muessen relevant und sinnvoll sortiert sein. Autocomplete und Suchvorschlaege bei grossen Websites. Null-Ergebnis-Seite mit Alternativvorschlaegen.
+### Pattern: Website Search
+**When**: From approximately 100 subpages onward (often useful even sooner).
+**What**: Search field in the header, clearly visible. Results must be relevant and sensibly sorted. Autocomplete and search suggestions for large websites. Zero-results page with alternative suggestions.
 
-### Pattern: Navigationskonzept nach Website-Typ
+### Pattern: Navigation Concept by Website Type
 
-| Website-Typ | Empfohlene Navigation |
+| Website Type | Recommended Navigation |
 |---|---|
-| Corporate | Horizontale Hauptnav + Footer + Breadcrumbs |
-| E-Commerce | Mega-Menu + Suche mit Filtern + Breadcrumbs |
-| Blog | Hauptnav + Kategorie-/Tag-Navigation + Pagination |
-| Portfolio | Minimalistisch, Filter nach Kategorie, dezent |
-| Content-Portal | Mehrstufig + Tags + starke Suche + Breadcrumbs |
-| One-Page | Scroll-Navigation + Nach-oben-Button |
+| Corporate | Horizontal main nav + footer + breadcrumbs |
+| E-Commerce | Mega menu + search with filters + breadcrumbs |
+| Blog | Main nav + category/tag navigation + pagination |
+| Portfolio | Minimalist, filter by category, understated |
+| Content Portal | Multi-level + tags + robust search + breadcrumbs |
+| One-Page | Scroll navigation + back-to-top button |
 
 ## Anti-Patterns
 
-### Anti-Pattern: Generische Menuepunkt-Benennung
-**Problem**: "Services", "Produkte", "Mehr" als Menuepunkte ohne Spezifizierung.
-**Warum schlecht**: Nutzer koennen nicht vorhersagen, was sie hinter dem Klick erwartet.
-**Loesung**: Praezise Labels: "Webdesign-Pakete", "WordPress Themes", "Preise & Beratung".
+### Anti-Pattern: Generic Menu Labels
+**Problem**: "Services," "Products," "More" as menu items without specificity.
+**Why it's bad**: Users cannot predict what to expect behind the click.
+**Solution**: Precise labels: "Web Design Packages," "WordPress Themes," "Pricing & Consultation."
 
-### Anti-Pattern: Zu viele Menuepunkte auf einer Ebene
-**Problem**: 10+ Menuepunkte in der Hauptnavigation.
-**Warum schlecht**: Ueberfordert Nutzer, verlangsamt Entscheidung, sieht unprofessionell aus.
-**Loesung**: Maximal 7 Punkte. Sekundaere Links in Metanavigation oder Footer auslagern.
+### Anti-Pattern: Too Many Menu Items on One Level
+**Problem**: 10+ menu items in the main navigation.
+**Why it's bad**: Overwhelms users, slows decision-making, looks unprofessional.
+**Solution**: Maximum 7 items. Move secondary links to meta navigation or footer.
 
-### Anti-Pattern: Nur-Icon-Navigation ohne Labels
-**Problem**: Navigation besteht nur aus Icons ohne Textbeschriftung.
-**Warum schlecht**: Icons sind mehrdeutig. Nicht alle Nutzer kennen alle Icon-Konventionen.
-**Loesung**: Icons immer mit Textlabel kombinieren, mindestens als Tooltip.
+### Anti-Pattern: Icon-Only Navigation Without Labels
+**Problem**: Navigation consists solely of icons without text labels.
+**Why it's bad**: Icons are ambiguous. Not all users know all icon conventions.
+**Solution**: Always combine icons with text labels, at minimum as a tooltip.
 
-### Anti-Pattern: Defekte Zurueck-Funktion
-**Problem**: Browser-Zurueck-Button funktioniert nicht korrekt (z.B. durch SPA-Routing-Fehler).
-**Warum schlecht**: Die Zurueck-Funktion ist die am haeufigsten genutzte Navigation im Web.
-**Loesung**: History-API korrekt implementieren. Zurueck-Button muss auf jeder Seite funktionieren.
+### Anti-Pattern: Broken Back Function
+**Problem**: The browser back button does not work correctly (e.g., due to SPA routing errors).
+**Why it's bad**: The back function is the most frequently used navigation in the web.
+**Solution**: Implement the History API correctly. The back button must work on every page.
 
-### Anti-Pattern: Drop-Down bei Hover auf Touch
-**Problem**: Drop-Down-Menues oeffnen bei Mouse-Hover, funktionieren nicht auf Touch-Geraeten.
-**Warum schlecht**: Touch-Geraete haben kein Hover. Nutzer koennen die Unterpunkte nicht erreichen.
-**Loesung**: Hover-Menues mit Toggle-Option fuer Touch. Erster Tap oeffnet, zweiter Tap navigiert.
+### Anti-Pattern: Dropdown on Hover for Touch
+**Problem**: Dropdown menus open on mouse hover and do not work on touch devices.
+**Why it's bad**: Touch devices have no hover. Users cannot reach the sub-items.
+**Solution**: Hover menus with a toggle option for touch. First tap opens, second tap navigates.
 
-## Checkliste
+## Checklist
 
-### Struktur
-- [ ] Informationsarchitektur vor Navigation erarbeitet
-- [ ] Maximal 5-7 Hauptnavigationspunkte
-- [ ] Maximal 3 Hierarchieebenen
-- [ ] Wichtigste Links am Anfang und Ende der Navigation
+### Structure
+- [ ] Information architecture developed before navigation
+- [ ] Maximum 5-7 main navigation items
+- [ ] Maximum 3 hierarchy levels
+- [ ] Most important links at the beginning and end of navigation
 
-### Benennung
-- [ ] Menuepunkte beschreibend und in Zielgruppen-Sprache
-- [ ] Keine internen Fachbegriffe
-- [ ] Keywords in Menuepunkte und URLs integriert
-- [ ] Konsistente Benennung auf allen Seiten
+### Labeling
+- [ ] Menu items descriptive and in target audience language
+- [ ] No internal jargon
+- [ ] Keywords integrated into menu items and URLs
+- [ ] Consistent labeling across all pages
 
-### Elemente
-- [ ] Logo mit Startseiten-Verlinkung (oben links)
-- [ ] Sichtbare Hauptnavigation auf Desktop
-- [ ] Hamburger-Icon nur auf Mobile
-- [ ] Metanavigation vorhanden (Suche, Sprache, Kontakt)
-- [ ] Footer-Navigation mit gruppierten Sekundaerlinks
-- [ ] Breadcrumbs bei mehr als 2 Ebenen
-- [ ] Suchfunktion bei mehr als 100 Unterseiten
+### Elements
+- [ ] Logo linked to home page (top-left)
+- [ ] Visible main navigation on desktop
+- [ ] Hamburger icon only on mobile
+- [ ] Meta navigation present (search, language, contact)
+- [ ] Footer navigation with grouped secondary links
+- [ ] Breadcrumbs for more than 2 levels
+- [ ] Search function for more than 100 subpages
 
-### Visuelles Feedback
-- [ ] Aktiver Menuepunkt visuell hervorgehoben
-- [ ] Besuchte Links gekennzeichnet
-- [ ] Links als solche erkennbar (Farbe, Unterstreichung)
-- [ ] Sichtbarer Fokus-Indikator fuer Keyboard-Navigation
+### Visual Feedback
+- [ ] Active menu item visually highlighted
+- [ ] Visited links marked
+- [ ] Links recognizable as such (color, underline)
+- [ ] Visible focus indicator for keyboard navigation
 
 ### Responsive
-- [ ] Navigation auf Mobile getestet und funktional
-- [ ] Touch-Targets mindestens 44x44px
-- [ ] Hover-Menues haben Touch-Alternative
-- [ ] Navigation passt sich an Viewport-Breite an
+- [ ] Navigation tested and functional on mobile
+- [ ] Touch targets at least 44x44px
+- [ ] Hover menus have touch alternative
+- [ ] Navigation adapts to viewport width
 
-### Barrierefreiheit
-- [ ] Vollstaendige Keyboard-Bedienbarkeit
-- [ ] Logische Tab-Reihenfolge
-- [ ] Skip-Links vorhanden
-- [ ] ARIA-Labels fuer Navigationsregionen
-- [ ] Mindestkontrast 4.5:1 eingehalten
+### Accessibility
+- [ ] Full keyboard operability
+- [ ] Logical tab order
+- [ ] Skip links present
+- [ ] ARIA labels for navigation regions
+- [ ] Minimum contrast of 4.5:1 met
 
-## Querverweise
+## Cross-References
 
-- [06-usability.md](06-usability.md) -- Navigation als zentrales Usability-Element
-- [07-responsive-design.md](07-responsive-design.md) -- Responsive Navigation (Hamburger, Breakpoints)
-- [05-accessibility.md](05-accessibility.md) -- Barrierefreie Navigation (WCAG, Keyboard, ARIA)
-- [01-ui-design.md](01-ui-design.md) -- Visuelle Gestaltung der Navigationselemente
-- [10-branding.md](10-branding.md) -- Navigation als Marken-Touchpoint
+- [06-usability.md](06-usability.md) -- Navigation as a central usability element
+- [07-responsive-design.md](07-responsive-design.md) -- Responsive navigation (hamburger, breakpoints)
+- [05-accessibility.md](05-accessibility.md) -- Accessible navigation (WCAG, keyboard, ARIA)
+- [01-ui-design.md](01-ui-design.md) -- Visual design of navigation elements
+- [10-branding.md](10-branding.md) -- Navigation as a brand touchpoint
 
-## Quellen
+## Sources
 
-- webdesign-journal.de: "Website-Navigation optimieren: So fuehrst du deine User intuitiv ans Ziel" (Hauptquelle fuer Patterns, Tipps, Website-Typ-Matrix)
-- webdesign-journal.de: "Usability -- So gestaltest du eine benutzerfreundliche Website" (Informationsarchitektur, Breadcrumbs, Metanavigation, Navigationskonventionen)
-- webdesign-journal.de: "Usability- & UX-Methoden" (Card Sorting, Informationsarchitektur-Methoden)
-- WCAG 2.1 (referenziert in WDJ: Kontraste, Keyboard-Navigation, Touch-Targets)
+- webdesign-journal.de: "Optimizing Website Navigation: How to Guide Your Users Intuitively to Their Goal" (primary source for patterns, tips, website type matrix)
+- webdesign-journal.de: "Usability -- How to Design a User-Friendly Website" (information architecture, breadcrumbs, meta navigation, navigation conventions)
+- webdesign-journal.de: "Usability & UX Methods" (card sorting, information architecture methods)
+- WCAG 2.1 (referenced in WDJ: contrasts, keyboard navigation, touch targets)

@@ -1,79 +1,79 @@
-# Agent-UI-Design: Pattern-Referenz
+# Agent-UI-Design: Pattern Reference
 
-> Detaillierte Agent-UI-Patterns basierend auf 21st.dev SDK und Templates.
+> Detailed agent UI patterns based on the 21st.dev SDK and templates.
 
 ## Streaming Chat Message
 
-**Wann:** Jede KI-gesteuerte Chat-Anwendung.
-**Was:** Nachricht wird zeichenweise gerendert waehrend SSE-Stream. Blinkender Cursor am Ende. Markdown-Rendering fuer formatierte Antworten. Code-Bloecke mit Syntax-Highlighting.
-**Referenz:** 21st.dev AI SDK mit `useChat` Hook.
-**Design-Details:**
-- Text erscheint wortweise (nicht zeichenweise -- wirkt natuerlicher)
-- Cursor: `|` blinkend, 1s Interval
-- Markdown-Elemente rendern sobald vollstaendig (z.B. `**fett**` wird fett sobald schliessende `**` eintreffen)
-- Code-Bloecke: Syntax-Highlighting erst nach schliessendem ` ``` `
+**When:** Any AI-driven chat application.
+**What:** Message is rendered character by character during SSE stream. Blinking cursor at the end. Markdown rendering for formatted responses. Code blocks with syntax highlighting.
+**Reference:** 21st.dev AI SDK with `useChat` hook.
+**Design Details:**
+- Text appears word by word (not character by character -- feels more natural)
+- Cursor: `|` blinking, 1s interval
+- Markdown elements render as soon as they are complete (e.g., `**bold**` becomes bold once the closing `**` arrives)
+- Code blocks: syntax highlighting only after the closing ` ``` `
 
-## Tool-Execution-Card
+## Tool Execution Card
 
-**Wann:** Agent fuehrt eine Aktion aus (Datei lesen, API aufrufen, Berechnung).
-**Was:** Eingebettete Karte im Chat-Stream:
-- **Header**: Tool-Name als Badge + Status-Indikator (Spinner/Haekchen/Fehler)
-- **Body**: Collapsible Input-Parameter (JSON) + formatiertes Ergebnis
-- **Footer**: Ausfuehrungsdauer + optional Retry-Button bei Fehler
-**Design-Details:**
-- Karte hat dezenten Border und leicht abweichende Hintergrundfarbe
-- Tool-Name in Monospace-Schrift
-- Status-Badge mit Farbkodierung: Blau (Running), Gruen (Success), Rot (Error)
-- Ergebnis-Formatierung haengt vom Tool-Typ ab:
-  - Text-Tools: Markdown-gerendert
-  - Daten-Tools: Tabelle
-  - Code-Tools: Syntax-Highlighted Code-Block
-  - Bild-Tools: Inline-Preview
+**When:** Agent performs an action (read file, call API, run computation).
+**What:** Embedded card in the chat stream:
+- **Header**: Tool name as badge + status indicator (spinner/checkmark/error)
+- **Body**: Collapsible input parameters (JSON) + formatted result
+- **Footer**: Execution duration + optional retry button on error
+**Design Details:**
+- Card has a subtle border and slightly different background color
+- Tool name in monospace font
+- Status badge with color coding: blue (running), green (success), red (error)
+- Result formatting depends on the tool type:
+  - Text tools: Markdown-rendered
+  - Data tools: table
+  - Code tools: syntax-highlighted code block
+  - Image tools: inline preview
 
 ## Three-Panel Layout
 
-**Wann:** Agent-Dashboards, Chat-Anwendungen mit Kontext.
-**Was:** Drei Spalten: Navigation/Threads (240px) | Chat (flex) | Kontext/Preview (320px).
-**Referenz:** 21st.dev Note Taker, Next.js Starter.
-**Design-Details:**
+**When:** Agent dashboards, chat applications with context.
+**What:** Three columns: Navigation/Threads (240px) | Chat (flex) | Context/Preview (320px).
+**Reference:** 21st.dev Note Taker, Next.js Starter.
+**Design Details:**
 - CSS Grid: `grid-template-columns: auto 1fr auto`
-- Linke Sidebar: Thread-Liste mit Suchfeld
-- Mittlere Spalte: Chat mit sticky Eingabefeld unten
-- Rechte Sidebar: Kontext-Panel mit Tabs (Preview, Files, Settings)
-- Beide Sidebars collapsible mit Transition
+- Left sidebar: thread list with search field
+- Center column: chat with sticky input field at the bottom
+- Right sidebar: context panel with tabs (Preview, Files, Settings)
+- Both sidebars collapsible with transition
 - Responsive:
-  - Desktop (1024px+): Alle drei Panels
-  - Tablet (768-1023px): Chat + eine Sidebar
-  - Mobil (<768px): Nur Chat, Sidebars als Drawer/Bottom Sheet
+  - Desktop (1024px+): all three panels
+  - Tablet (768-1023px): chat + one sidebar
+  - Mobile (<768px): chat only, sidebars as drawer/bottom sheet
 
 ## Form-Agent Hybrid
 
-**Wann:** Formular-Assistenten, Daten-Eingabe mit KI-Unterstuetzung.
-**Was:** Split-Screen: Formular links, Chat rechts. Agent kann Formularfelder via Tool-Call befuellen.
-**Referenz:** 21st.dev Form Autocomplete Template.
-**Design-Details:**
-- 60/40 Split (Formular bekommt mehr Platz)
-- Agent-befuellte Felder: kurzer Highlight-Effekt (blaue Umrandung, 500ms Fade)
-- Nutzer-Aenderungen ueberschreiben Agent-Werte sofort
-- Chat zeigt: "Ich habe [Feld] mit [Wert] ausgefuellt" als System-Message
-- Zod-Schema als Single Source of Truth
+**When:** Form assistants, data entry with AI support.
+**What:** Split screen: form on the left, chat on the right. Agent can populate form fields via tool call.
+**Reference:** 21st.dev Form Autocomplete Template.
+**Design Details:**
+- 60/40 split (form gets more space)
+- Agent-populated fields: brief highlight effect (blue outline, 500ms fade)
+- User changes override agent values immediately
+- Chat shows: "I have filled [field] with [value]" as system message
+- Zod schema as single source of truth
 
 ## Real-Time Status Dashboard
 
-**Wann:** Monitoring-Agents, DevOps-Tools, Slack-Bots.
-**Was:** Dashboard mit Live-Updates via WebSocket/SSE.
-**Referenz:** 21st.dev Slack Monitor Template.
-**Design-Details:**
-- Status-Kacheln: Gruen (OK), Gelb (Warning), Rot (Critical)
-- Transition bei Farbwechsel (300ms ease)
-- Log-Stream: Scrollbare Liste mit Auto-Scroll
-- Pause-Button: Haelt Auto-Scroll an bei manuellem Scrollen
-- Timestamp fuer jeden Log-Eintrag
-- Filter: Nach Severity (Info, Warning, Error)
+**When:** Monitoring agents, DevOps tools, Slack bots.
+**What:** Dashboard with live updates via WebSocket/SSE.
+**Reference:** 21st.dev Slack Monitor Template.
+**Design Details:**
+- Status tiles: green (OK), yellow (warning), red (critical)
+- Transition on color change (300ms ease)
+- Log stream: scrollable list with auto-scroll
+- Pause button: stops auto-scroll on manual scrolling
+- Timestamp for each log entry
+- Filter: by severity (Info, Warning, Error)
 
-## Quellen
+## Sources
 
-- **21st.dev Agent SDK** -- Vollstaendige Dokumentation (39 Seiten)
-- **21st.dev Templates** -- 11 Templates analysiert
-- **Behance** -- lifeOS AI Agents App als Agent-UI-Referenz
-- **Dribbble** -- Dashboard-Designs fuer Monitoring-UIs
+- **21st.dev Agent SDK** -- Complete documentation (39 pages)
+- **21st.dev Templates** -- 11 templates analyzed
+- **Behance** -- lifeOS AI Agents App as agent UI reference
+- **Dribbble** -- Dashboard designs for monitoring UIs

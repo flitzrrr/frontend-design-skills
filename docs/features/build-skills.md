@@ -9,7 +9,7 @@ version: 1
 
 ## Description
 
-The build-skills feature generates tool-specific skill outputs for 6 AI coding tools (Claude Code, Gemini CLI, Cursor, Windsurf, Codex CLI, Aider) from a single set of 21 canonical skill sources. Each tool gets output in its native format -- directory-based skills, concatenated single files, or per-skill rule files -- while the content remains identical across all tools.
+The build-skills feature generates tool-specific skill outputs for 9 AI coding tools (Claude Code, Cursor, Windsurf, Lovable, Codex, Copilot, Antigravity, OpenCode, Aider) from a single set of 21 canonical skill sources. Each tool gets output in its native format -- directory-based skills, concatenated single files, or per-skill rule files -- while the content remains identical across all tools.
 
 ## User Flow
 

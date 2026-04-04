@@ -1,173 +1,173 @@
 ---
 name: navigation-design
-description: Menuemuster, Breadcrumbs, Suchfunktion, Informationsarchitektur und Nutzerfluss. Navigation als Rueckgrat jeder Website mit barrierefreier Umsetzung.
+description: Menu patterns, breadcrumbs, search functionality, information architecture, and user flow. Navigation as the backbone of every website with accessible implementation.
 ---
 
 # Navigation Design
 
-> Die Navigation ist das Inhaltsverzeichnis der Website. Sie zeigt dem Nutzer jederzeit, wo er ist, wohin er kann und wie er zurueckkommt.
+> Navigation is the table of contents of a website. It shows users at all times where they are, where they can go, and how to get back.
 
-## Anwendungsbereich
+## Scope
 
-Verwende diesen Skill wenn du:
-- Eine Navigationsstruktur entwirfst oder ueberpruefst
-- Menuemuster fuer einen bestimmten Website-Typ auswaehlst
-- Breadcrumbs, Metanavigation oder Footer-Navigation gestaltest
-- Eine Suchfunktion integrierst
-- Die Informationsarchitektur in Navigation uebersetzt
-- Barrierefreie Navigation sicherstellen musst
+Use this skill when you:
+- Design or review a navigation structure
+- Select menu patterns for a specific website type
+- Design breadcrumbs, meta navigation, or footer navigation
+- Integrate a search function
+- Translate information architecture into navigation
+- Need to ensure accessible navigation
 
-## Prinzipien
+## Principles
 
-### 1. Navigation ist Orientierung
-Die Navigation zeigt dem Nutzer jederzeit, wo er ist, wohin er kann und wie er zurueckkommt. Sie ist das Inhaltsverzeichnis der Website.
+### 1. Navigation Is Orientation
+Navigation shows users at all times where they are, where they can go, and how to get back. It is the table of contents of the website.
 
-### 2. Informationsarchitektur vor Navigation
-Erst die Inhalte strukturieren, dann die Navigation daraus ableiten. Nie umgekehrt.
+### 2. Information Architecture Before Navigation
+Structure the content first, then derive the navigation from it. Never the other way around.
 
-### 3. Verstaendlichkeit vor Kreativitaet
-Bei der Benennung von Navigationspunkten geht Klarheit vor Originalitaet. Nutzer muessen vorhersagen koennen, was hinter einem Link liegt.
+### 3. Clarity Over Creativity
+When naming navigation items, clarity takes precedence over originality. Users must be able to predict what lies behind a link.
 
-### 4. Sichtbarkeit auf grossen Screens
-Auf Desktop die Navigation niemals verstecken. Das Hamburger-Menue ist ein Mobile-Pattern, kein Universal-Pattern.
+### 4. Visibility on Large Screens
+Never hide the navigation on desktop. The hamburger menu is a mobile pattern, not a universal pattern.
 
-### 5. 3-Klick-Regel als Richtlinie
-Nutzer sollten jede wichtige Information in maximal 3 Klicks erreichen. Nicht als Dogma, aber als Gestaltungsmassstab.
+### 5. 3-Click Rule as a Guideline
+Users should be able to reach any important information in a maximum of 3 clicks. Not as a dogma, but as a design benchmark.
 
-## Regeln
+## Rules
 
-### DO: Hauptnavigation klar strukturieren
-- BESCHRAENKE die Hauptnavigation auf 5-7 Punkte.
-- PLATZIERE die wichtigsten Links am Anfang und Ende (Serial Position Effect).
-- BEGINNE mit dem Kernangebot, ende mit dem primaeren CTA ("Kontakt", "Demo buchen").
-- VERWENDE eine horizontale Hauptnavigation im Header als Standard.
+### DO: Structure the Main Navigation Clearly
+- LIMIT the main navigation to 5-7 items.
+- PLACE the most important links at the beginning and end (Serial Position Effect).
+- START with the core offering, end with the primary CTA ("Contact", "Book a Demo").
+- USE a horizontal main navigation in the header as the default.
 
-### DO: Beschreibende Menuepunkte verwenden
-- BENENNE Menuepunkte praezise (z.B. "WordPress Tutorials" statt "Tutorials").
-- VERWENDE die Sprache der Zielgruppe, nicht interne Fachbegriffe.
-- INTEGRIERE relevante Keywords fuer SEO.
+### DO: Use Descriptive Menu Items
+- NAME menu items precisely (e.g., "WordPress Tutorials" instead of "Tutorials").
+- USE the language of the target audience, not internal jargon.
+- INTEGRATE relevant keywords for SEO.
 
-### DO: Mehrere Navigationswege anbieten
-- KOMBINIERE Hauptnavigation, Metanavigation, Footer-Navigation und Breadcrumbs.
-- BIETE eine Suchfunktion an ab ca. 100 Unterseiten.
-- NUTZE seiteninterne Verlinkungen im Inhaltsbereich.
-- SETZE einen "Zurueck-nach-oben"-Button bei langen Seiten.
+### DO: Offer Multiple Navigation Paths
+- COMBINE main navigation, meta navigation, footer navigation, and breadcrumbs.
+- PROVIDE a search function starting at approximately 100 subpages.
+- USE in-page links within the content area.
+- ADD a "back to top" button on long pages.
 
-### DO: Metanavigation einsetzen
-- PLATZIERE die Metanavigation oben rechts im Header.
-- INKLUDIERE: Suchfunktion, Sprachauswahl, Login, Kontakt, Impressum.
-- HALTE die Metanavigation auf allen Seiten identisch.
+### DO: Use Meta Navigation
+- PLACE meta navigation in the top-right of the header.
+- INCLUDE: search function, language selector, login, contact, legal notice.
+- KEEP the meta navigation identical across all pages.
 
-### DO: Footer als Zusatznavigation nutzen
-- WIEDERHOLE die wichtigsten Links im Footer.
-- ERGAENZE mit Sekundaerlinks (AGB, Datenschutz, Sitemap, Social Media).
-- GRUPPIERE Footer-Links thematisch mit klaren Ueberschriften.
+### DO: Use the Footer as Supplementary Navigation
+- REPEAT the most important links in the footer.
+- ADD secondary links (terms & conditions, privacy policy, sitemap, social media).
+- GROUP footer links thematically with clear headings.
 
-### DO: Breadcrumbs richtig einsetzen
-- SETZE Breadcrumbs bei mehr als 2 Hierarchieebenen ein.
-- BEGINNE mit Link zur Startseite.
-- Die aktuelle Seite ist das letzte Element und kein Link.
-- PLATZIERE Breadcrumbs direkt unter der globalen Navigation.
+### DO: Use Breadcrumbs Correctly
+- USE breadcrumbs when there are more than 2 hierarchy levels.
+- START with a link to the homepage.
+- The current page is the last element and is not a link.
+- PLACE breadcrumbs directly below the global navigation.
 
-### DO: Barrierefreie Navigation umsetzen
-- STELLE vollstaendige Keyboard-Bedienbarkeit sicher.
-- IMPLEMENTIERE sichtbare Fokus-Indikatoren.
-- VERWENDE logische Tab-Reihenfolge und Skip-Links.
-- DIMENSIONIERE Touch-Targets auf mindestens 44x44px.
-- HALTE Mindestkontrast 4.5:1 fuer Text, 3:1 fuer Icons.
+### DO: Implement Accessible Navigation
+- ENSURE full keyboard operability.
+- IMPLEMENT visible focus indicators.
+- USE a logical tab order and skip links.
+- SIZE touch targets to a minimum of 44x44px.
+- MAINTAIN minimum contrast of 4.5:1 for text, 3:1 for icons.
 
-### DON'T: Hamburger-Menu auf Desktop verwenden
-- ZEIGE auf grossen Bildschirmen immer die vollstaendige Hauptnavigation.
-- VERSTECKE keine Navigation hinter Icons, wenn genug Platz vorhanden ist.
+### DON'T: Use Hamburger Menu on Desktop
+- ALWAYS show the full main navigation on large screens.
+- DO NOT hide navigation behind icons when sufficient space is available.
 
-### DON'T: Zu tiefe Hierarchien bauen
-- VERMEIDE mehr als 3 Navigationsebenen.
-- BEGRENZE Drop-Down-Menues auf 2-3 Ebenen.
+### DON'T: Build Overly Deep Hierarchies
+- AVOID more than 3 navigation levels.
+- LIMIT dropdown menus to 2-3 levels.
 
-### DON'T: Navigation kreativ verstecken
-- VERMEIDE unkonventionelle Navigationspositionen.
-- VERWENDE keine Icons ohne Textlabel fuer primaere Navigationspunkte.
+### DON'T: Hide Navigation Creatively
+- AVOID unconventional navigation positions.
+- DO NOT use icons without text labels for primary navigation items.
 
 ## Patterns
 
-### Navigationskonzept nach Website-Typ
+### Navigation Concept by Website Type
 
-| Website-Typ | Empfohlene Navigation |
+| Website Type | Recommended Navigation |
 |---|---|
-| Corporate | Horizontale Hauptnav + Footer + Breadcrumbs |
-| E-Commerce | Mega-Menu + Suche mit Filtern + Breadcrumbs |
-| Blog | Hauptnav + Kategorie-/Tag-Navigation + Pagination |
-| Portfolio | Minimalistisch, Filter nach Kategorie, dezent |
-| Content-Portal | Mehrstufig + Tags + starke Suche + Breadcrumbs |
-| One-Page | Scroll-Navigation + Nach-oben-Button |
+| Corporate | Horizontal main nav + footer + breadcrumbs |
+| E-Commerce | Mega menu + search with filters + breadcrumbs |
+| Blog | Main nav + category/tag navigation + pagination |
+| Portfolio | Minimalist, category filters, subtle |
+| Content Portal | Multi-level + tags + robust search + breadcrumbs |
+| One-Page | Scroll navigation + back-to-top button |
 
-### Mega-Menu
-Fuer E-Commerce und grosse Content-Portale. Vollbreites Drop-Down mit Multi-Spalten-Layout, maximal 2-3 Ebenen. Visuelle Vorschauen fuer Kategorien, wichtigste Kategorien links (Eye-Tracking). Details siehe `references/navigation-patterns.md`.
+### Mega Menu
+For e-commerce and large content portals. Full-width dropdown with multi-column layout, maximum 2-3 levels. Visual previews for categories, most important categories on the left (eye-tracking). For details, see `references/navigation-patterns.md`.
 
-### Sidebar-Navigation
-Fuer Webanwendungen, Dashboards, Dokumentationen. Vertikale Navigation links, eingeklappt nur Icons, bei Hover/Klick vollstaendige Labels.
+### Sidebar Navigation
+For web applications, dashboards, documentation sites. Vertical navigation on the left, collapsed to icons only, with full labels on hover/click.
 
-### Scroll-Navigation (One-Page)
-Fuer Portfolio-Sites, Event-Landing-Pages. Navigationspunkte scrollen zum Abschnitt, aktiver Punkt hebt sich beim Scrollen hervor. "Nach oben"-Button ab definierter Scrolltiefe.
+### Scroll Navigation (One-Page)
+For portfolio sites, event landing pages. Navigation items scroll to the section, the active item highlights on scroll. "Back to top" button after a defined scroll depth.
 
-### Website-Suche
-Ab ca. 100 Unterseiten. Suchfeld im Header, gut sichtbar. Autocomplete bei grossen Websites. Null-Ergebnis-Seite mit Alternativvorschlaegen.
+### Site Search
+Starting at approximately 100 subpages. Search field in the header, highly visible. Autocomplete for large websites. Zero-results page with alternative suggestions.
 
 ## Anti-Patterns
 
-### Generische Menuepunkt-Benennung
-"Services", "Produkte", "Mehr" ohne Spezifizierung. Nutzer koennen nicht vorhersagen, was sie erwartet. **Loesung:** Praezise Labels: "Webdesign-Pakete", "WordPress Themes".
+### Generic Menu Item Labels
+"Services", "Products", "More" without specification. Users cannot predict what to expect. **Solution:** Precise labels: "Web Design Packages", "WordPress Themes".
 
-### Zu viele Menuepunkte
-10+ Punkte in der Hauptnavigation. Ueberfordert Nutzer, verlangsamt Entscheidung. **Loesung:** Maximal 7 Punkte. Sekundaere Links in Metanavigation oder Footer.
+### Too Many Menu Items
+10+ items in the main navigation. Overwhelms users, slows decision-making. **Solution:** Maximum 7 items. Move secondary links to meta navigation or footer.
 
-### Nur-Icon-Navigation ohne Labels
-Icons sind mehrdeutig. Nicht alle Nutzer kennen Icon-Konventionen. **Loesung:** Icons immer mit Textlabel kombinieren, mindestens als Tooltip.
+### Icon-Only Navigation Without Labels
+Icons are ambiguous. Not all users know icon conventions. **Solution:** Always combine icons with text labels, at minimum as a tooltip.
 
-### Drop-Down bei Hover auf Touch
-Drop-Down-Menues funktionieren nicht auf Touch-Geraeten. **Loesung:** Hover-Menues mit Toggle-Option. Erster Tap oeffnet, zweiter navigiert.
+### Dropdown on Hover for Touch Devices
+Dropdown menus do not work on touch devices. **Solution:** Hover menus with toggle option. First tap opens, second tap navigates.
 
-### Defekte Zurueck-Funktion
-Browser-Zurueck-Button funktioniert nicht korrekt (SPA-Routing-Fehler). **Loesung:** History-API korrekt implementieren.
+### Broken Back Button Behavior
+Browser back button does not function correctly (SPA routing errors). **Solution:** Implement the History API correctly.
 
-## Checkliste
+## Checklist
 
-### Struktur
-- [ ] Informationsarchitektur vor Navigation erarbeitet
-- [ ] Maximal 5-7 Hauptnavigationspunkte
-- [ ] Maximal 3 Hierarchieebenen
-- [ ] Wichtigste Links am Anfang und Ende
+### Structure
+- [ ] Information architecture developed before navigation
+- [ ] Maximum 5-7 main navigation items
+- [ ] Maximum 3 hierarchy levels
+- [ ] Most important links at the beginning and end
 
-### Benennung
-- [ ] Menuepunkte beschreibend und in Zielgruppen-Sprache
-- [ ] Keywords in Menuepunkte und URLs integriert
-- [ ] Konsistente Benennung auf allen Seiten
+### Naming
+- [ ] Menu items descriptive and in target audience language
+- [ ] Keywords integrated into menu items and URLs
+- [ ] Consistent naming across all pages
 
-### Elemente
-- [ ] Logo mit Startseiten-Verlinkung (oben links)
-- [ ] Sichtbare Hauptnavigation auf Desktop
-- [ ] Hamburger-Icon nur auf Mobile
-- [ ] Metanavigation vorhanden
-- [ ] Footer-Navigation mit gruppierten Sekundaerlinks
-- [ ] Breadcrumbs bei mehr als 2 Ebenen
-- [ ] Suchfunktion bei mehr als 100 Unterseiten
+### Elements
+- [ ] Logo linked to homepage (top-left)
+- [ ] Visible main navigation on desktop
+- [ ] Hamburger icon on mobile only
+- [ ] Meta navigation present
+- [ ] Footer navigation with grouped secondary links
+- [ ] Breadcrumbs for more than 2 levels
+- [ ] Search function for more than 100 subpages
 
-### Visuelles Feedback
-- [ ] Aktiver Menuepunkt visuell hervorgehoben
-- [ ] Links als solche erkennbar
-- [ ] Sichtbarer Fokus-Indikator fuer Keyboard-Navigation
+### Visual Feedback
+- [ ] Active menu item visually highlighted
+- [ ] Links recognizable as such
+- [ ] Visible focus indicator for keyboard navigation
 
-### Barrierefreiheit
-- [ ] Vollstaendige Keyboard-Bedienbarkeit
-- [ ] Skip-Links vorhanden
-- [ ] ARIA-Labels fuer Navigationsregionen
-- [ ] Mindestkontrast 4.5:1 eingehalten
-- [ ] Touch-Targets mindestens 44x44px
+### Accessibility
+- [ ] Full keyboard operability
+- [ ] Skip links present
+- [ ] ARIA labels for navigation regions
+- [ ] Minimum contrast of 4.5:1 maintained
+- [ ] Touch targets at least 44x44px
 
-## Querverweise
+## Cross-References
 
-- `usability` -- Navigation als zentrales Usability-Element
-- `responsive-design` -- Responsive Navigation (Hamburger, Breakpoints)
-- `accessibility` -- Barrierefreie Navigation (WCAG, Keyboard, ARIA)
-- `ui-design` -- Visuelle Gestaltung der Navigationselemente
-- `branding-identity` -- Navigation als Marken-Touchpoint
+- `usability` -- Navigation as a core usability element
+- `responsive-design` -- Responsive navigation (hamburger, breakpoints)
+- `accessibility` -- Accessible navigation (WCAG, keyboard, ARIA)
+- `ui-design` -- Visual design of navigation elements
+- `branding-identity` -- Navigation as a brand touchpoint

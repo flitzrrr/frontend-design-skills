@@ -1,31 +1,31 @@
-# UI-Patterns: Erweiterte Regeln
+# UI-Patterns: Extended Rules
 
-> Zusaetzliche Regeln fuer Pricing, Testimonials und Footer.
+> Additional rules for pricing, testimonials, and footer.
 
-## Pricing-Tabellen
+## Pricing Tables
 
-- **DO**: 3 Optionen anbieten: Basic, Pro (hervorgehoben), Enterprise.
-- **DO**: Empfohlene Option visuell hervorheben: erhoehte Karte, Akzentfarbe, "Beliebteste"-Badge.
-- **DO**: Toggle fuer monatlich/jaehrlich mit sichtbarer Ersparnis.
-- **DO**: Feature-Vergleich als expandierbare Tabelle unter den Pricing-Karten.
-- **DON'T**: Mehr als 4 Pricing-Stufen -- Decision Paralysis tritt ein.
-- **DON'T**: Versteckte Kosten. Transparenz baut Vertrauen auf.
+- **DO**: Offer 3 options: Basic, Pro (highlighted), Enterprise.
+- **DO**: Visually emphasize the recommended option: elevated card, accent color, "Most Popular" badge.
+- **DO**: Toggle for monthly/annual with visible savings.
+- **DO**: Feature comparison as an expandable table below the pricing cards.
+- **DON'T**: More than 4 pricing tiers -- decision paralysis sets in.
+- **DON'T**: Hidden costs. Transparency builds trust.
 
-## Testimonials und Social Proof
+## Testimonials and Social Proof
 
-- **DO**: Echte Zitate mit Name, Rolle, Unternehmen und Foto.
-- **DO**: Bewaehrte Formen nutzen:
-  - **Logo-Leiste**: Kundenlogos in horizontaler Reihe. Fuer B2B-Vertrauen.
-  - **Zitat-Karten**: Einzelne Testimonials in Karten. Emotionale Wirkung.
-  - **Scroll-Marquee**: Horizontal scrollende Testimonials. Aktuell beliebt auf Godly.
-- **DO**: Zahlen wo moeglich: "10.000+ Nutzer", "4.8/5 Sterne", "97% Zufriedenheit".
-- **DON'T**: Mehr als 6 Testimonials gleichzeitig sichtbar.
-- **DON'T**: Generische Zitate ohne Spezifik. Konkrete Ergebnisse sind ueberzeugender.
+- **DO**: Real quotes with name, role, company, and photo.
+- **DO**: Use proven formats:
+  - **Logo Bar**: Customer logos in a horizontal row. For B2B trust.
+  - **Quote Cards**: Individual testimonials in cards. Emotional impact.
+  - **Scroll Marquee**: Horizontally scrolling testimonials. Currently popular on Godly.
+- **DO**: Numbers where possible: "10,000+ users", "4.8/5 stars", "97% satisfaction".
+- **DON'T**: More than 6 testimonials visible simultaneously.
+- **DON'T**: Generic quotes lacking specifics. Concrete results are more convincing.
 
 ## Footer
 
-- **DO**: Strukturierte Footer mit klaren Spalten: Produkt, Unternehmen, Ressourcen, Legal.
-- **DO**: Sekundaeren CTA oder Newsletter-Signup im Footer.
-- **DO**: Social-Media-Links als Icon-Reihe, nicht als Text-Links.
-- **DON'T**: Footer ohne Impressum/Datenschutz-Links (rechtlich Pflicht in DE/EU).
-- **DON'T**: Footer laenger als 2 Viewports. Akkordeon auf Mobil.
+- **DO**: Structured footers with clear columns: Product, Company, Resources, Legal.
+- **DO**: Secondary CTA or newsletter signup in the footer.
+- **DO**: Social media links as an icon row, not as text links.
+- **DON'T**: Footer without legal notice/privacy policy links (legally required in DE/EU).
+- **DON'T**: Footer longer than 2 viewports. Accordion on mobile.

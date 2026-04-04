@@ -1,150 +1,150 @@
-# Domain: Design-Trends
+# Domain: Design Trends
 
-> Aktuelle, preisgekroente Muster und aufkommende Techniken im Webdesign (Stand Q1/Q2 2026). Abgeleitet aus Analyse von Awwwards SOTD, CSSDA WOTD, CSS Winner, Godly und SiteInspire.
+> Current, award-winning patterns and emerging techniques in web design (as of Q1/Q2 2026). Derived from analysis of Awwwards SOTD, CSSDA WOTD, CSS Winner, Godly, and SiteInspire.
 
-## Prinzipien
+## Principles
 
-1. **Bewegung als Bedeutungstraeger** -- Animation ist kein Dekor, sondern vermittelt Hierarchie, Zustand und Narration. Preisgekroente Sites (CSSDA JPANEL 8.0+) setzen durchgehend auf scroll-getriebene und zustandsbasierte Motion.
-2. **Typografie als Held** -- Uebergrosse, expressive Typografie dominiert Hero-Bereiche. Schrift IST das Layout, nicht nur Inhalt darin.
-3. **Reduktion mit Tiefe** -- Minimalismus bleibt, aber mit subtiler Tiefe durch Schatten, Blur-Ebenen und Mikro-Texturen. Flat Design ist tot, Minimalismus lebt weiter.
-4. **Dunkle Interfaces als Standard** -- Dark Mode ist nicht Option, sondern primaerer Designpfad. Helle Varianten sind Derivate.
-5. **Scroll als Erzaehlform** -- Vertikales Scrollen ist die primaere Interaktion. Jeder Scroll-Abschnitt ist ein narrativer Beat.
-6. **Authentizitaet ueber Stock** -- Echte Fotografie, handgemachte Elemente und Brand-spezifische Illustrationen ersetzen generische Assets.
-7. **Performance als Feature** -- Schnelle Ladezeiten und fluessige 60fps-Animationen sind Voraussetzung fuer Awards, nicht Bonus.
+1. **Motion as meaning carrier** -- Animation is not decoration; it conveys hierarchy, state, and narrative. Award-winning sites (CSSDA JPANEL 8.0+) consistently employ scroll-driven and state-based motion.
+2. **Typography as hero** -- Oversized, expressive typography dominates hero sections. Type IS the layout, not merely content within it.
+3. **Reduction with depth** -- Minimalism persists, but with subtle depth through shadows, blur layers, and micro-textures. Flat design is dead; minimalism lives on.
+4. **Dark interfaces as default** -- Dark mode is not an option but the primary design path. Light variants are derivatives.
+5. **Scroll as narrative form** -- Vertical scrolling is the primary interaction. Each scroll section is a narrative beat.
+6. **Authenticity over stock** -- Real photography, handcrafted elements, and brand-specific illustrations replace generic assets.
+7. **Performance as feature** -- Fast load times and fluid 60fps animations are prerequisites for awards, not bonuses.
 
-## Regeln
+## Rules
 
-### Motion und Animation
+### Motion and Animation
 
-- **MACHE** scroll-getriggerte Animationen mit IntersectionObserver oder ScrollTimeline API. Awwwards-Gewinner wie SOM (SOTD Apr 2026) und Darknode (CSSDA 8.38) nutzen dies durchgehend.
-- **MACHE** Uebergaenge zwischen Seitenzustaenden mit View Transitions API oder FLIP-Animationen. Kein harter Seitenwechsel.
-- **MACHE** Ladeanimationen, die Markenidentitaet transportieren -- nicht generische Spinner.
-- **VERMEIDE** Animation um der Animation willen. Jede Bewegung muss Zweck haben: Aufmerksamkeit lenken, Zustand zeigen, Hierarchie verdeutlichen.
-- **VERMEIDE** parallax-Overload. Subtile Parallaxe (CSSDA-Tag "parallax") funktioniert, exzessive Ebenenverschiebung irritiert.
-- **VERMEIDE** Animationen, die laenger als 400ms dauern, ausser bei narrativen Scroll-Sequenzen.
+- **DO** use scroll-triggered animations with IntersectionObserver or ScrollTimeline API. Awwwards winners like SOM (SOTD Apr 2026) and Darknode (CSSDA 8.38) employ this throughout.
+- **DO** use transitions between page states with View Transitions API or FLIP animations. No hard page cuts.
+- **DO** create loading animations that convey brand identity -- not generic spinners.
+- **AVOID** animation for animation's sake. Every movement must serve a purpose: direct attention, indicate state, clarify hierarchy.
+- **AVOID** parallax overload. Subtle parallax (CSSDA tag "parallax") works; excessive layer shifting irritates.
+- **AVOID** animations longer than 400ms, except for narrative scroll sequences.
 
-### Typografie-Trends
+### Typography Trends
 
-- **MACHE** Variable Fonts einsetzen fuer fliessende Gewichtsuebergaenge und responsive Typografie. Aktuelle Gewinner nutzen Woff2-Variable-Fonts.
-- **MACHE** Display-Schriften in Hero-Bereichen gross (80px+) und kontrastreich. Portfolios wie Dave Holloway (CSSDA 8.04) und Carles Faus (CSSDA 8.13) zeigen dies.
-- **MACHE** Schriftmischung: eine expressive Display-Schrift + eine neutrale Textschrift. Maximal 2 Familien.
-- **VERMEIDE** mehr als 3 Schriftschnitte pro Seite. Performance und visuelle Kohaerenz leiden.
-- **VERMEIDE** Systemschriften in Hero-Bereichen. Sie signalisieren mangelnde Gestaltungsabsicht.
+- **DO** use variable fonts for fluid weight transitions and responsive typography. Current winners use Woff2 variable fonts.
+- **DO** use display typefaces in hero sections at large sizes (80px+) with strong contrast. Portfolios like Dave Holloway (CSSDA 8.04) and Carles Faus (CSSDA 8.13) demonstrate this.
+- **DO** mix typefaces: one expressive display font + one neutral text font. Maximum 2 families.
+- **AVOID** more than 3 font weights per page. Performance and visual coherence suffer.
+- **AVOID** system fonts in hero sections. They signal a lack of design intent.
 
-### Farbe und Aesthetik
+### Color and Aesthetics
 
-- **MACHE** monochrome oder stark reduzierte Paletten mit einem gezielten Akzent. Godly-Favoriten (Amie, Reflect, Status) arbeiten mit 2-3 Farben.
-- **MACHE** Dunkle Hintergruende mit hohem Kontrast. Die Mehrheit der Godly-Featured-Sites und CSSDA-WOTD nutzt dunkle Themes.
-- **MACHE** Farbe als funktionales Signal, nicht als Dekoration. Akzentfarbe = primaere Aktion.
-- **VERMEIDE** Regenbogen-Paletten. Mehr als 4 chromatische Farben wirken unentschieden.
-- **VERMEIDE** rein weisse Hintergruende ohne jede Textur oder Tiefe. Minimale Off-White-Toene oder subtile Gradienten sind zeitgemaesser.
+- **DO** use monochrome or highly reduced palettes with a targeted accent. Godly favorites (Amie, Reflect, Status) work with 2-3 colors.
+- **DO** use dark backgrounds with high contrast. The majority of Godly-featured sites and CSSDA WOTD use dark themes.
+- **DO** use color as a functional signal, not as decoration. Accent color = primary action.
+- **AVOID** rainbow palettes. More than 4 chromatic colors appears indecisive.
+- **AVOID** pure white backgrounds without any texture or depth. Minimal off-white tones or subtle gradients are more contemporary.
 
-### Layout-Innovationen
+### Layout Innovations
 
-- **MACHE** asymmetrische Grid-Layouts. CSSDA-preisgekroente Sites wie Champion For Good Club (8.57) brechen bewusst das 12-Spalten-Raster.
-- **MACHE** Bento-Grid-Layouts fuer Feature-Praesentationen. Dieses von Apple popularisierte Muster ist auf Godly und Awwwards allgegenwaertig.
-- **MACHE** Full-Bleed-Sektionen im Wechsel mit eingeengten Inhalten fuer Rhythmus.
-- **VERMEIDE** starre Bootstrap-Grids ohne visuelle Spannung. Gleichfoermige Spalten wirken generisch.
-- **VERMEIDE** horizontales Scrollen als primaere Navigation (Ausnahme: Galerie-spezifische Kontexte).
+- **DO** use asymmetric grid layouts. CSSDA award-winning sites like Champion For Good Club (8.57) deliberately break the 12-column grid.
+- **DO** use bento grid layouts for feature presentations. This pattern, popularized by Apple, is ubiquitous on Godly and Awwwards.
+- **DO** alternate full-bleed sections with constrained content for rhythm.
+- **AVOID** rigid Bootstrap grids without visual tension. Uniform columns appear generic.
+- **AVOID** horizontal scrolling as primary navigation (exception: gallery-specific contexts).
 
-### Interaktionsmuster
+### Interaction Patterns
 
-- **MACHE** Cursor-Interaktionen: Custom Cursor, Hover-Reveals, magnetische Buttons. Godly-Featured Sites (Lusion, Phantom, Metalab) setzen dies ein.
-- **MACHE** Mikro-Interaktionen auf jedem interaktiven Element. Buttons, Links, Karten brauchen Hover/Focus/Active-States.
-- **MACHE** Smooth-Scroll mit Lenis oder nativem CSS scroll-behavior.
-- **VERMEIDE** Hijacking des natuerlichen Scroll-Verhaltens ohne klaren Mehrwert.
-- **VERMEIDE** Click-Targets unter 44x44px. Preisgekroente UX (CSSDA UX-Score 8.0+) setzt auf grosszuegige Interaktionsflaechen.
+- **DO** use cursor interactions: custom cursor, hover reveals, magnetic buttons. Godly-featured sites (Lusion, Phantom, Metalab) employ these.
+- **DO** add micro-interactions to every interactive element. Buttons, links, and cards need hover/focus/active states.
+- **DO** use smooth scroll with Lenis or native CSS scroll-behavior.
+- **AVOID** hijacking natural scroll behavior without clear added value.
+- **AVOID** click targets under 44x44px. Award-winning UX (CSSDA UX Score 8.0+) relies on generous interaction areas.
 
 ## Patterns
 
 ### Immersive Hero
-**Wann:** Landing Pages, Portfolios, Brand Sites.
-**Was:** Vollbild-Hero mit grosser Typografie, subtiler Animation und einem einzigen CTA. Kein visuelles Rauschen. Beispiele: SOM Power (CSSDA 8.56), Detroit Paris (8.41).
+**When:** Landing pages, portfolios, brand sites.
+**What:** Full-screen hero with large typography, subtle animation, and a single CTA. No visual noise. Examples: SOM Power (CSSDA 8.56), Detroit Paris (8.41).
 
-### Scroll-Storytelling
-**Wann:** Produkt-Launches, Case Studies, Markenerzaehlungen.
-**Was:** Sequenzielle Abschnitte, die durch Scrollen aktiviert werden. Jeder Abschnitt enthuellt Content progressiv. Animationen sind an Scroll-Position gebunden.
+### Scroll Storytelling
+**When:** Product launches, case studies, brand narratives.
+**What:** Sequential sections activated by scrolling. Each section reveals content progressively. Animations are bound to scroll position.
 
-### Bento-Grid Dashboard
-**Wann:** Feature-Uebersichten, SaaS-Landing-Pages, Produkt-Highlights.
-**Was:** Ungleichmaessig grosse Karten in Grid-Anordnung. Grosse Karte fuer Hauptfeature, kleinere fuer Nebenfeatures. Vercel Ship und Notion nutzen dieses Muster.
+### Bento Grid Dashboard
+**When:** Feature overviews, SaaS landing pages, product highlights.
+**What:** Unevenly sized cards in a grid arrangement. Large card for the main feature, smaller ones for secondary features. Vercel Ship and Notion use this pattern.
 
 ### Dark Canvas
-**Wann:** Tech-Produkte, Developer Tools, Premium Brands.
-**Was:** Dunkler Hintergrund (#0a0a0a bis #1a1a1a), helle Typografie, farbige Akzente nur fuer CTAs und aktive Zustaende. Godly zeigt: Majority der Featured Sites nutzt Dark Canvas.
+**When:** Tech products, developer tools, premium brands.
+**What:** Dark background (#0a0a0a to #1a1a1a), light typography, colored accents only for CTAs and active states. Godly shows: the majority of featured sites use Dark Canvas.
 
 ### Editorial Scroll
-**Wann:** Magazine, Blogs, Content-reiche Sites.
-**Was:** Grosszuegiger Weissraum, typografische Hierarchie, Bild-Text-Wechsel im vertikalen Fluss. SiteInspire-Kategorie "Typographic" (2.052 Sites) zeigt dieses Muster als staerkstes.
+**When:** Magazines, blogs, content-rich sites.
+**What:** Generous whitespace, typographic hierarchy, alternating image-text flow in a vertical rhythm. SiteInspire category "Typographic" (2,052 sites) shows this as the strongest pattern.
 
 ### Magnetic Interaction
-**Wann:** Portfolios, Creative Agencies, Experimental Sites.
-**Was:** Elemente, die auf Mausbewegung reagieren -- magnetische Buttons, Cursor-Following, Parallax auf Hover. Awwwards-Nominees wie Studio X und Ibrahem Ghareib nutzen dies.
+**When:** Portfolios, creative agencies, experimental sites.
+**What:** Elements that respond to mouse movement -- magnetic buttons, cursor following, parallax on hover. Awwwards nominees like Studio X and Ibrahem Ghareib use this.
 
 ### Kinetic Typography
-**Wann:** Brand-Sites, Event-Pages, kreative Portfolios.
-**Was:** Animierte Typografie, die auf Scroll oder Mausbewegung reagiert. Buchstaben, die sich aufloesen, rotieren oder transformieren. CSSDA-Gewinner Darknode (8.38) und The Cosmic Stage (8.11) setzen auf kinetische Typografie als Hauptelement.
+**When:** Brand sites, event pages, creative portfolios.
+**What:** Animated typography that responds to scroll or mouse movement. Letters that dissolve, rotate, or transform. CSSDA winners Darknode (8.38) and The Cosmic Stage (8.11) feature kinetic typography as the primary element.
 
 ### Horizontal Scroll Gallery
-**Wann:** Portfolio-Showcase, Produktgalerien, Case-Study-Praesentationen.
-**Was:** Horizontaler Scroll-Bereich innerhalb vertikaler Seite. Mousewheel mapped auf horizontale Bewegung. Godly Featured Sites wie Christopher Ireland und Pedro Duarte nutzen dieses Pattern fuer Bildergalerien.
+**When:** Portfolio showcases, product galleries, case study presentations.
+**What:** Horizontal scroll area within a vertical page. Mousewheel mapped to horizontal movement. Godly-featured sites like Christopher Ireland and Pedro Duarte use this pattern for image galleries.
 
 ### AI-Native Interface
-**Wann:** SaaS-Produkte mit KI-Features, Agent-Anwendungen, Produktivitaetstools.
-**Was:** Chat-Interface als primaere Interaktion neben oder statt klassischer UI. Behance-Top-Projekte lifeOS AI Agents und Dribbble-Dashboard-Designs zeigen: KI-Interfaces werden zum Standard-Pattern. Command-Palette (Cmd+K) als Zugang zur KI-Funktionalitaet.
+**When:** SaaS products with AI features, agent applications, productivity tools.
+**What:** Chat interface as primary interaction alongside or instead of traditional UI. Behance top projects lifeOS AI Agents and Dribbble dashboard designs show: AI interfaces are becoming a standard pattern. Command palette (Cmd+K) as the gateway to AI functionality.
 
 ### Micro-Animation System
-**Wann:** Jede professionelle Web-Anwendung.
-**Was:** Systematische Mikro-Animationen fuer alle Zustandswechsel. Nicht einzeln gestaltet, sondern als Motion-Token-System: duration.fast (150ms), duration.normal (300ms), duration.slow (500ms). Easing-Kurven als Design-Tokens. CSSDA-Gewinner mit Score 8.0+ setzen alle auf konsistente Mikro-Animationen.
+**When:** Every professional web application.
+**What:** Systematic micro-animations for all state changes. Not designed individually, but as a motion token system: duration.fast (150ms), duration.normal (300ms), duration.slow (500ms). Easing curves as design tokens. CSSDA winners with scores of 8.0+ all rely on consistent micro-animations.
 
 ## Anti-Patterns
 
-1. **Ueberladene Animationen** -- Wenn alles animiert ist, ist nichts hervorgehoben. Priorisiere: Hero-Eintritt > Scroll-Reveals > Hover-States > Dekorative Motion.
-2. **Generischer Gradient-Hintergrund** -- Der lila-blau-Gradient ist ausgereizt. Markenspezifische Farbgebung statt Trend-Kopie.
-3. **Fake-3D ohne Zweck** -- WebGL-Szenen, die keinen inhaltlichen Mehrwert bieten, verschwenden Ladezeit und Batterie. Nur einsetzen, wenn 3D das Produkt erklaert (z.B. Architektur-Visualisierung wie MERSI CSSDA 8.18).
-4. **Copy-Paste von Awwwards-Gewinnern** -- Trends adaptieren, nicht kopieren. Ein Portfolio, das wie Lusion aussieht, wird nicht wie Lusion bewertet. Eigene Interpretation finden.
-5. **Barrierefreiheit ignorieren** -- Kein Award-Gewinner sollte ohne Tastatur-Navigation und Screen-Reader-Kompatibilitaet auskommen. CSSDA bewertet UX separat (Scores bis 8.5+).
-6. **Mobile als Nachgedanke** -- Responsive ist Pflicht. Sites, die nur auf Desktop beeindrucken, scheitern bei CSSDA-UX-Bewertung. CSS Winner bewertet Usability separat.
-7. **Autoplay-Video mit Ton** -- Sofort abschreckend. Stummgeschaltetes Hintergrundvideo oder nutzerinitiiertes Playback.
-8. **Loading ohne Fortschritt** -- Leere Bildschirme waehrend des Ladens. Skeleton-Screens oder animierte Platzhalter zeigen, dass Content kommt.
-9. **Uebermaessige Scroll-Entfuehrung** -- Wenn natuerliches Scroll-Verhalten komplett ueberschrieben wird. Nutzer verlieren Orientierung und Kontrolle. Sanfte Ergaenzung statt Uebernahme.
-10. **Cookie-Banner als Design-Brecher** -- Cookie-Consent muss ins Design-System integriert sein, nicht als generisches Overlay. Farbgebung und Typografie muessen zum Rest passen.
+1. **Overloaded animations** -- When everything is animated, nothing stands out. Prioritize: hero entrance > scroll reveals > hover states > decorative motion.
+2. **Generic gradient background** -- The purple-blue gradient is exhausted. Brand-specific color choices over trend copying.
+3. **Gratuitous 3D** -- WebGL scenes that provide no content value waste load time and battery. Use only when 3D explains the product (e.g., architectural visualization like MERSI CSSDA 8.18).
+4. **Copy-paste from Awwwards winners** -- Adapt trends, do not copy them. A portfolio that looks like Lusion will not be evaluated like Lusion. Find your own interpretation.
+5. **Ignoring accessibility** -- No award winner should ship without keyboard navigation and screen reader compatibility. CSSDA evaluates UX separately (scores up to 8.5+).
+6. **Mobile as afterthought** -- Responsive is mandatory. Sites that only impress on desktop fail the CSSDA UX evaluation. CSS Winner evaluates usability separately.
+7. **Autoplay video with sound** -- Immediately off-putting. Use muted background video or user-initiated playback.
+8. **Loading without progress indication** -- Blank screens during loading. Skeleton screens or animated placeholders show that content is on its way.
+9. **Excessive scroll hijacking** -- When natural scroll behavior is completely overridden. Users lose orientation and control. Gentle augmentation rather than takeover.
+10. **Cookie banner as design breaker** -- Cookie consent must be integrated into the design system, not applied as a generic overlay. Color palette and typography must match the rest of the site.
 
-## Checkliste
+## Checklist
 
-- [ ] Hero-Bereich hat eine klare Animation mit narrativem Zweck
-- [ ] Typografie nutzt maximal 2 Familien, davon eine expressive Display-Schrift
-- [ ] Farbpalette hat maximal 4 chromatische Farben plus Neutraltoene
-- [ ] Dark Mode ist implementiert oder bewusst als Primaer-Theme gewaehlt
-- [ ] Scroll-Animationen nutzen IntersectionObserver oder ScrollTimeline
-- [ ] Alle interaktiven Elemente haben sichtbare Hover/Focus/Active-States
-- [ ] Ladezeit unter 3 Sekunden bei 3G-Simulation
-- [ ] Animationen respektieren prefers-reduced-motion
-- [ ] Layout bricht bewusst Raster fuer visuelle Spannung
-- [ ] Custom Cursor oder Mikro-Interaktionen auf CTAs vorhanden
-- [ ] Mobile-Version ist eigenstaendig gestaltet, nicht nur responsive geschrumpft
-- [ ] Keine Stock-Fotografie in Hero-Bereichen
-- [ ] View Transitions oder FLIP-Animationen fuer Seitenwechsel
-- [ ] Bento-Grid oder asymmetrisches Layout fuer Feature-Sektionen
-- [ ] Cookie-Banner ist ins Design-System integriert
-- [ ] Skeleton-Screens fuer asynchrone Ladezustaende
-- [ ] Kinetische Typografie oder Scroll-getriggerte Textanimation in mindestens einer Sektion
-- [ ] Kein WebGL/3D ohne direkten inhaltlichen Bezug zum Produkt
-- [ ] Alle Animationen laufen mit 60fps (kein Layout-Thrashing)
+- [ ] Hero section has a purposeful animation with narrative intent
+- [ ] Typography uses a maximum of 2 families, including one expressive display typeface
+- [ ] Color palette has a maximum of 4 chromatic colors plus neutrals
+- [ ] Dark mode is implemented or deliberately chosen as the primary theme
+- [ ] Scroll animations use IntersectionObserver or ScrollTimeline
+- [ ] All interactive elements have visible hover/focus/active states
+- [ ] Load time under 3 seconds on 3G simulation
+- [ ] Animations respect prefers-reduced-motion
+- [ ] Layout deliberately breaks the grid for visual tension
+- [ ] Custom cursor or micro-interactions present on CTAs
+- [ ] Mobile version is independently designed, not merely responsively shrunk
+- [ ] No stock photography in hero sections
+- [ ] View Transitions or FLIP animations for page transitions
+- [ ] Bento grid or asymmetric layout for feature sections
+- [ ] Cookie banner is integrated into the design system
+- [ ] Skeleton screens for asynchronous loading states
+- [ ] Kinetic typography or scroll-triggered text animation in at least one section
+- [ ] No WebGL/3D without a direct content connection to the product
+- [ ] All animations run at 60fps (no layout thrashing)
 
-## Querverweise
+## Cross-References
 
-- `17-ui-patterns.md` -- Konkrete UI-Patterns, die diese Trends umsetzen
-- `18-visual-direction.md` -- Farbpaletten, Schriftpaarungen, Kompositionsdetails
-- `05-animation.md` -- Technische Animation-Implementierung (falls vorhanden)
-- `03-typography.md` -- Typografie-System und Skalierung (falls vorhanden)
-- `02-color.md` -- Farbsystem-Grundlagen und Token-Struktur (falls vorhanden)
-- `06-accessibility.md` -- Barrierefreiheit als Voraussetzung fuer Award-Wuerdigkeit (falls vorhanden)
+- `17-ui-patterns.md` -- Concrete UI patterns that implement these trends
+- `18-visual-direction.md` -- Color palettes, font pairings, composition details
+- `05-animation.md` -- Technical animation implementation (if available)
+- `03-typography.md` -- Typography system and scaling (if available)
+- `02-color.md` -- Color system fundamentals and token structure (if available)
+- `06-accessibility.md` -- Accessibility as a prerequisite for award-worthiness (if available)
 
-## Quellen
+## Sources
 
-- **Awwwards** (awwwards.com) -- SOTD Apr 2026, Nominee-Galerie, Kurs-Plattform. 40+ analysierte Seiten.
-- **CSSDA** (cssdesignawards.com) -- WOTD Maerz/April 2026 mit JPANEL-Scores (6.2-8.6). 80+ analysierte Sites inkl. Tags (animated, parallax, colorful, minimal, typographic, scroll, photographic, grid, fullscreen).
-- **CSS Winner** (csswinner.com) -- SOTD mit Design/Functionality/Usability/Content-Scores. Sites wie Workers Harmony (7.6), Marimba Design (7.6), 4WIDE (7.8).
-- **Godly** (godly.website) -- Kuratierte Galerie mit Style-Tags (Motion, Clean, Dark, Minimal, Brutalist, Colorful). 80+ Featured Sites inkl. Lusion, Amie, Vercel Ship, Notion, Metalab.
-- **SiteInspire** (siteinspire.com) -- Kategorien: Agencies (2.185), Typographic (2.052), Design & Art Direction (1.790), Portfolio (1.291).
+- **Awwwards** (awwwards.com) -- SOTD Apr 2026, nominee gallery, course platform. 40+ sites analyzed.
+- **CSSDA** (cssdesignawards.com) -- WOTD March/April 2026 with JPANEL scores (6.2-8.6). 80+ sites analyzed incl. tags (animated, parallax, colorful, minimal, typographic, scroll, photographic, grid, fullscreen).
+- **CSS Winner** (csswinner.com) -- SOTD with Design/Functionality/Usability/Content scores. Sites like Workers Harmony (7.6), Marimba Design (7.6), 4WIDE (7.8).
+- **Godly** (godly.website) -- Curated gallery with style tags (Motion, Clean, Dark, Minimal, Brutalist, Colorful). 80+ featured sites incl. Lusion, Amie, Vercel Ship, Notion, Metalab.
+- **SiteInspire** (siteinspire.com) -- Categories: Agencies (2,185), Typographic (2,052), Design & Art Direction (1,790), Portfolio (1,291).

@@ -1,181 +1,181 @@
 # Domain: Usability
 
-> Heuristische Evaluation, Conversion-Optimierung, Formulardesign, Fehlerbehandlung und Benutzerfreundlichkeit als messbares Qualitätskriterium.
+> Heuristic evaluation, conversion optimization, form design, error handling, and user-friendliness as a measurable quality criterion.
 
-## Prinzipien
+## Principles
 
-1. **Don't Make Me Think**: Jede Interaktion muss ohne kognitive Anstrengung funktionieren. Nutzer lesen nicht, sie ueberfliegen. Nutzer waehlen nicht optimal, sie nehmen den erstbesten Weg.
-2. **Effektivitaet vor Effizienz vor Zufriedenheit**: Diese drei ISO-9241-Kriterien bauen aufeinander auf. Zuerst muss die Aufgabe ueberhaupt loesbar sein, dann mit minimalem Aufwand, dann mit Freude.
-3. **Konventionen schlagen Kreativitaet**: Nutzer haben erlernte Muster (Logo links oben = Startseite, Suche rechts oben, Warenkorb-Icon). Breche diese Konventionen nur mit nachweisbarem Grund.
-4. **Aesthetic-Usability-Effekt**: Aesthetisch ansprechende Interfaces werden als benutzerfreundlicher wahrgenommen. Schoenheit ist kein Luxus, sondern ein Usability-Faktor.
-5. **Fehlertoleranz als Pflicht**: Nutzer machen Fehler. Jede Interaktion muss fehlertolerant sein und klare Rueckmeldungen geben.
-6. **Messbarkeit**: Usability ist kein Bauchgefuehl. Sie wird gemessen durch Aufgabenerfuellung, Fehlerrate, Bearbeitungszeit und Zufriedenheitswerte.
+1. **Don't Make Me Think**: Every interaction must work without cognitive effort. Users do not read -- they scan. Users do not choose optimally -- they take the first available path.
+2. **Effectiveness Before Efficiency Before Satisfaction**: These three ISO 9241 criteria build upon one another. First, the task must be completable at all, then with minimal effort, then with delight.
+3. **Conventions Beat Creativity**: Users have learned patterns (logo top-left = home page, search top-right, cart icon). Break these conventions only with demonstrable justification.
+4. **Aesthetic-Usability Effect**: Aesthetically pleasing interfaces are perceived as more user-friendly. Beauty is not a luxury -- it is a usability factor.
+5. **Error Tolerance Is Mandatory**: Users make mistakes. Every interaction must be error-tolerant and provide clear feedback.
+6. **Measurability**: Usability is not a gut feeling. It is measured through task completion rates, error rates, time on task, and satisfaction scores.
 
-## Regeln
+## Rules
 
-### DO: Konsistenz durchsetzen
-- VERWENDE einheitliche Schriften, Farben, Designelemente und Schreibweisen auf allen Seiten.
-- STELLE SICHER, dass gleichartige Seitentypen identische Layouts haben.
-- NUTZE ein einheitliches Interaktionsmodell (gleiche Button-Styles, gleiche Hover-Effekte, gleiche Formularlogik).
-- **Rationale**: Konsistenz reduziert kognitive Last und erfuellt Nutzererwartungen.
+### DO: Enforce Consistency
+- USE uniform fonts, colors, design elements, and writing conventions across all pages.
+- ENSURE that pages of the same type have identical layouts.
+- USE a unified interaction model (consistent button styles, hover effects, form logic).
+- **Rationale**: Consistency reduces cognitive load and meets user expectations.
 
-### DO: Above the Fold optimieren
-- PLATZIERE die wichtigste Botschaft, den primaeren CTA und eine klare Headline im sichtbaren Bereich ohne Scrollen.
-- VERMEIDE "Herzlich Willkommen" als erste Headline. Nutze stattdessen nutzenorientierte Aussagen.
-- **Rationale**: Der erste Eindruck entscheidet in Sekundenbruchteilen ueber Bleiben oder Abspringen.
+### DO: Optimize Above the Fold
+- PLACE the most important message, the primary CTA, and a clear headline in the visible area without scrolling.
+- AVOID "Welcome" as the first headline. Use benefit-oriented statements instead.
+- **Rationale**: The first impression determines within fractions of a second whether users stay or leave.
 
-### DO: Formulare minimal halten
-- FRAGE nur Pflichtfelder ab. Jedes zusaetzliche Feld senkt die Conversion-Rate.
-- KENNZEICHNE Pflichtfelder eindeutig.
-- VERWENDE klare Feldbezeichnungen, keine Platzhalter als einzige Labels.
-- GEBE eindeutige Fehlerhinweise direkt am betroffenen Feld.
-- SPEICHERE korrekt ausgefuellte Felder bei Fehlern.
-- **Rationale**: Formulare sind Conversion-Tore. Jede Huerde kostet Abschluesse.
+### DO: Keep Forms Minimal
+- ASK only for required fields. Every additional field reduces the conversion rate.
+- MARK required fields clearly.
+- USE clear field labels, not placeholders as the only labels.
+- PROVIDE clear error messages directly at the affected field.
+- PRESERVE correctly filled fields when errors occur.
+- **Rationale**: Forms are conversion gates. Every hurdle costs completions.
 
-### DO: Fehlerzustaende gestalten
-- ERSTELLE individuelle 404-Seiten mit Weiterfuehrung zu nuetzlichen Inhalten.
-- GEBE eindeutige Rueckmeldungen auf jede Nutzeraktion (Erfolg, Fehler, Ladevorgang).
-- VERHINDERE automatisches Abspielen von Videos oder Audio.
-- ZEIGE keine leeren Zustaende ohne Handlungsanweisung.
-- **Rationale**: Fehler sind unvermeidlich, aber Frustration durch schlechte Fehlerbehandlung nicht.
+### DO: Design Error States
+- CREATE custom 404 pages with navigation to useful content.
+- PROVIDE clear feedback on every user action (success, error, loading).
+- PREVENT auto-playing videos or audio.
+- NEVER show empty states without guidance for next steps.
+- **Rationale**: Errors are inevitable, but frustration from poor error handling is not.
 
-### DO: Content scannbar machen
-- STRUKTURIERE Texte mit Zwischenueberschriften, Listen, Tabellen und visuellen Ankerpunkten.
-- BEGRENZE Zeilenlaengen auf 8-10 Woerter pro Zeile.
-- VERWENDE linksbuendigen Text (kein Blocksatz im Web).
-- SETZE Fliesstext-Schriftgroesse auf mindestens 18px.
-- NUTZE Textauszeichnungen (Fettung, Farbe, Groesse) fuer visuelle Hierarchie.
-- **Rationale**: Lesen am Monitor ist 25% langsamer als auf Papier. Nutzer scannen, bevor sie lesen.
+### DO: Make Content Scannable
+- STRUCTURE text with subheadings, lists, tables, and visual anchor points.
+- LIMIT line lengths to 8-10 words per line.
+- USE left-aligned text (no justified text on the web).
+- SET body text font size to at least 18px.
+- USE text formatting (bold, color, size) for visual hierarchy.
+- **Rationale**: Reading on screen is 25% slower than on paper. Users scan before they read.
 
-### DON'T: Unnoetige Komplexitaet einfuehren
-- VERMEIDE unnoetige Animationen, Frames und Pop-Ups.
-- VERMEIDE Unterstreichungen ausser fuer Links.
-- VERMEIDE generische Stockfotos, die keine Information transportieren.
-- VERMEIDE versteckte oder unerwartete Navigation.
-- **Rationale**: Jedes Element, das nicht zur Aufgabenerfuellung beitraegt, ist Rauschen.
+### DON'T: Introduce Unnecessary Complexity
+- AVOID unnecessary animations, frames, and pop-ups.
+- AVOID underlines except for links.
+- AVOID generic stock photos that convey no information.
+- AVOID hidden or unexpected navigation.
+- **Rationale**: Every element that does not contribute to task completion is noise.
 
-### DON'T: Ladezeiten ignorieren
-- HALTE Ladezeiten unter 3 Sekunden. Jede zusaetzliche Sekunde erhoet die Absprungrate.
-- VERWENDE sprechende URLs.
-- OPTIMIERE Bilder und Medien fuer schnelle Auslieferung.
-- **Rationale**: Performance ist die erste Usability-Huerde. Langsame Seiten werden nicht benutzt.
+### DON'T: Ignore Load Times
+- KEEP load times under 3 seconds. Every additional second increases the bounce rate.
+- USE descriptive URLs.
+- OPTIMIZE images and media for fast delivery.
+- **Rationale**: Performance is the first usability hurdle. Slow pages are not used.
 
 ## Patterns
 
-### Pattern: Heuristische Evaluation (nach Nielsen)
-**Wann**: Bei jeder Design-Review oder Qualitaetssicherung.
-**Was**: Pruefe systematisch gegen die 10 Usability-Heuristiken:
-1. Sichtbarkeit des Systemstatus
-2. Uebereinstimmung zwischen System und realer Welt
-3. Nutzerkontrolle und Freiheit
-4. Konsistenz und Standards
-5. Fehlervermeidung
-6. Wiedererkennung statt Erinnerung
-7. Flexibilitaet und Effizienz
-8. Aesthetisches und minimalistisches Design
-9. Fehlerbehebung unterstuetzen
-10. Hilfe und Dokumentation
+### Pattern: Heuristic Evaluation (Nielsen)
+**When**: During every design review or quality assurance pass.
+**What**: Systematically evaluate against the 10 usability heuristics:
+1. Visibility of system status
+2. Match between system and the real world
+3. User control and freedom
+4. Consistency and standards
+5. Error prevention
+6. Recognition rather than recall
+7. Flexibility and efficiency of use
+8. Aesthetic and minimalist design
+9. Help users recognize, diagnose, and recover from errors
+10. Help and documentation
 
 ### Pattern: Progressive Disclosure
-**Wann**: Bei komplexen Inhalten oder vielen Optionen.
-**Was**: Zeige zuerst nur das Wesentliche. Biete "Mehr erfahren"-Optionen fuer Details. Reduziere die initiale kognitive Last.
-**Beispiel**: FAQ-Akkordeons, ausklappbare Produktdetails, mehrstufige Formulare.
+**When**: With complex content or many options.
+**What**: Show only the essentials first. Offer "Learn more" options for details. Reduce initial cognitive load.
+**Example**: FAQ accordions, expandable product details, multi-step forms.
 
-### Pattern: Confirmation-Dialog
-**Wann**: Bei destruktiven oder unwiderruflichen Aktionen.
-**Was**: Fordere explizite Bestaetigung vor Loeschen, Kuendigen, Absenden. Zeige klar, was passieren wird. Biete immer eine Abbruch-Option.
+### Pattern: Confirmation Dialog
+**When**: For destructive or irreversible actions.
+**What**: Require explicit confirmation before deleting, canceling, or submitting. Clearly state what will happen. Always provide a cancel option.
 
-### Pattern: Inline-Validierung
-**Wann**: Bei Formularen mit mehr als 3 Feldern.
-**Was**: Validiere Eingaben sofort beim Verlassen des Feldes. Zeige Erfolg (gruener Haken) und Fehler (roter Hinweis mit Korrekturvorschlag) direkt am Feld.
+### Pattern: Inline Validation
+**When**: For forms with more than 3 fields.
+**What**: Validate input immediately on field blur. Show success (green checkmark) and errors (red hint with correction suggestion) directly at the field.
 
-### Pattern: Breadcrumb-Orientierung
-**Wann**: Bei Websites mit mehr als 2 Hierarchieebenen.
-**Was**: Zeige den aktuellen Pfad relativ zur Gesamtstruktur. Die aktuelle Seite ist das letzte Element und kein Link. Beginne mit der Startseite.
+### Pattern: Breadcrumb Orientation
+**When**: For websites with more than 2 hierarchy levels.
+**What**: Show the current path relative to the overall structure. The current page is the last element and not a link. Begin with the home page.
 
-### Pattern: Social Proof zur Conversion
-**Wann**: Auf Landing Pages, Produktseiten und Kontaktseiten.
-**Was**: Platziere Testimonials, Bewertungen, Kundenzahlen oder Logos nahe am CTA. Nutze echte, verifizierbare Aussagen.
+### Pattern: Social Proof for Conversion
+**When**: On landing pages, product pages, and contact pages.
+**What**: Place testimonials, reviews, customer counts, or logos near the CTA. Use real, verifiable statements.
 
 ## Anti-Patterns
 
 ### Anti-Pattern: Mystery Meat Navigation
-**Problem**: Navigation ohne erkennbare Links oder mit kryptischen Icons ohne Labels.
-**Warum schlecht**: Nutzer muessen raten, wohin ein Klick fuehrt. Erhoehte Absprungrate.
-**Loesung**: Klare, beschreibende Linkbezeichnungen. Icons immer mit Textlabel kombinieren.
+**Problem**: Navigation without recognizable links or with cryptic icons without labels.
+**Why it's bad**: Users must guess where a click leads. Increased bounce rate.
+**Solution**: Clear, descriptive link labels. Always combine icons with text labels.
 
-### Anti-Pattern: Formular-Overkill
-**Problem**: Zu viele Felder, unnoetige Pflichtangaben, mehrseitige Formulare ohne Fortschrittsanzeige.
-**Warum schlecht**: Jedes zusaetzliche Feld senkt die Abschlussrate um ca. 5-10%.
-**Loesung**: Nur notwendige Felder. Bei mehrstufigen Formularen: Fortschrittsbalken anzeigen.
+### Anti-Pattern: Form Overkill
+**Problem**: Too many fields, unnecessary required fields, multi-page forms without a progress indicator.
+**Why it's bad**: Every additional field reduces the completion rate by approximately 5-10%.
+**Solution**: Only necessary fields. For multi-step forms: display a progress bar.
 
 ### Anti-Pattern: Auto-Play Media
-**Problem**: Videos oder Audio starten automatisch beim Seitenbesuch.
-**Warum schlecht**: Stoert Nutzer in oeffentlichen Raeumen, verbraucht Datenvolumen, ist respektlos.
-**Loesung**: Medien immer im pausierten Zustand laden. Play-Button prominent anzeigen.
+**Problem**: Videos or audio start automatically on page visit.
+**Why it's bad**: Disturbs users in public spaces, consumes data, is disrespectful.
+**Solution**: Always load media in a paused state. Display the play button prominently.
 
-### Anti-Pattern: Falsche Affordanz
-**Problem**: Elemente sehen klickbar aus, sind es aber nicht (oder umgekehrt).
-**Warum schlecht**: Untergrabenes Nutzervertrauen, erhoehte Frustration.
-**Loesung**: Buttons sehen aus wie Buttons, Links wie Links. Keine dekorativen Elemente mit Interaktions-Styling.
+### Anti-Pattern: False Affordance
+**Problem**: Elements look clickable but are not (or vice versa).
+**Why it's bad**: Undermined user trust, increased frustration.
+**Solution**: Buttons look like buttons, links look like links. No decorative elements with interaction styling.
 
-### Anti-Pattern: Endlose Scrollseiten ohne Orientierung
-**Problem**: Sehr lange Seiten ohne Sprungmarken, Inhaltsverzeichnis oder Zurueck-nach-oben-Button.
-**Warum schlecht**: Nutzer verlieren die Orientierung und koennen Inhalte nicht wiederfinden.
-**Loesung**: Inhaltsverzeichnis am Seitenanfang, sticky Navigation, Zurueck-nach-oben-Button ab definierter Scrolltiefe.
+### Anti-Pattern: Endless Scroll Pages Without Orientation
+**Problem**: Very long pages without anchor links, table of contents, or back-to-top button.
+**Why it's bad**: Users lose orientation and cannot find content again.
+**Solution**: Table of contents at the top of the page, sticky navigation, back-to-top button from a defined scroll depth.
 
-## Checkliste
+## Checklist
 
-### Technik
-- [ ] Ladezeit unter 3 Sekunden (gemessen mit Lighthouse)
-- [ ] Sprechende URLs ohne kryptische Parameter
-- [ ] Keine unnoetige Animationen oder Pop-Ups
-- [ ] Individuelle 404-Seite mit Weiterfuehrung
-- [ ] Eindeutige Rueckmeldungen auf alle Nutzeraktionen
-- [ ] Responsives Design auf allen Breakpoints getestet
-- [ ] Keine Auto-Play-Medien
+### Technical
+- [ ] Load time under 3 seconds (measured with Lighthouse)
+- [ ] Descriptive URLs without cryptic parameters
+- [ ] No unnecessary animations or pop-ups
+- [ ] Custom 404 page with onward navigation
+- [ ] Clear feedback on all user actions
+- [ ] Responsive design tested on all breakpoints
+- [ ] No auto-play media
 
 ### Content & Design
-- [ ] Gebraeuchliche, eindeutige Bezeichnungen fuer Menuepunkte und Buttons
-- [ ] Schriftgroesse mindestens 18px fuer Fliesstext
-- [ ] Ausreichender Kontrast (mindestens 4.5:1 fuer normalen Text)
-- [ ] Einheitliches Design (Farben, Schriften, Stile) auf allen Seiten
-- [ ] Texte in scannbare Abschnitte mit Zwischenueberschriften gegliedert
-- [ ] Bilder mit Informationswert, keine Dekoration ohne Zweck
+- [ ] Common, unambiguous labels for menu items and buttons
+- [ ] Font size at least 18px for body text
+- [ ] Sufficient contrast (at least 4.5:1 for normal text)
+- [ ] Consistent design (colors, fonts, styles) across all pages
+- [ ] Text broken into scannable sections with subheadings
+- [ ] Images with informational value, no decoration without purpose
 
-### Navigation & Struktur
-- [ ] Funktionierendes, intuitives Hauptmenue
-- [ ] Breadcrumb bei mehr als 2 Ebenen
-- [ ] Links einheitlich gekennzeichnet
-- [ ] Suchfunktion ab ca. 100 Unterseiten
-- [ ] Logo mit Startseiten-Verlinkung
-- [ ] Alle Links erreichbar und funktional
+### Navigation & Structure
+- [ ] Functional, intuitive main menu
+- [ ] Breadcrumbs for more than 2 levels
+- [ ] Links consistently styled
+- [ ] Search function from approximately 100 subpages
+- [ ] Logo linked to home page
+- [ ] All links reachable and functional
 
-### Formulare
-- [ ] Nur notwendige Felder vorhanden
-- [ ] Pflichtfelder eindeutig gekennzeichnet
-- [ ] Klare Feldbezeichnungen (nicht nur Platzhalter)
-- [ ] Inline-Fehlerhinweise direkt am Feld
-- [ ] Korrekte Eingaben bleiben bei Fehler erhalten
-- [ ] Erfolgsbestaetigung nach Absenden
+### Forms
+- [ ] Only necessary fields present
+- [ ] Required fields clearly marked
+- [ ] Clear field labels (not just placeholders)
+- [ ] Inline error messages directly at the field
+- [ ] Correct inputs preserved on error
+- [ ] Success confirmation after submission
 
 ### Testing
-- [ ] Heuristische Evaluation gegen Nielsen-Heuristiken durchgefuehrt
-- [ ] Test auf verschiedenen Endgeraeten und Browsern
-- [ ] A/B-Test fuer wichtige Conversion-Elemente geplant
-- [ ] Heatmap-Analyse fuer Hauptseiten eingerichtet
+- [ ] Heuristic evaluation against Nielsen heuristics completed
+- [ ] Tested on different devices and browsers
+- [ ] A/B test planned for key conversion elements
+- [ ] Heatmap analysis set up for main pages
 
-## Querverweise
+## Cross-References
 
-- [02-ux-design.md](02-ux-design.md) -- UX-Design als uebergeordnete Disziplin, die Usability einschliesst
-- [05-accessibility.md](05-accessibility.md) -- Barrierefreiheit als Teilaspekt der Usability
-- [07-responsive-design.md](07-responsive-design.md) -- Responsive Design als technische Voraussetzung fuer geraeteuebergreifende Usability
-- [08-navigation.md](08-navigation.md) -- Navigation als zentrales Usability-Element
-- [03-typography.md](03-typography.md) -- Typografie-Regeln fuer Lesbarkeit und Content-Usability
+- [02-ux-design.md](02-ux-design.md) -- UX design as the overarching discipline that encompasses usability
+- [05-accessibility.md](05-accessibility.md) -- Accessibility as a component of usability
+- [07-responsive-design.md](07-responsive-design.md) -- Responsive design as a technical prerequisite for cross-device usability
+- [08-navigation.md](08-navigation.md) -- Navigation as a central usability element
+- [03-typography.md](03-typography.md) -- Typography rules for readability and content usability
 
-## Quellen
+## Sources
 
-- webdesign-journal.de: "Usability -- So gestaltest du eine benutzerfreundliche Website" (Hauptquelle fuer Kriterien, Checklisten, Best Practices)
-- webdesign-journal.de: "Usability- & UX-Methoden" (UX-Prozess, Testmethoden, heuristische Evaluation)
-- DIN EN ISO 9241 (referenziert in WDJ-Artikeln: Effektivitaet, Effizienz, Zufriedenheit)
-- Steve Krug: "Don't Make Me Think" (referenziert als Usability-Grundlagenwerk)
+- webdesign-journal.de: "Usability -- How to Design a User-Friendly Website" (primary source for criteria, checklists, best practices)
+- webdesign-journal.de: "Usability & UX Methods" (UX process, testing methods, heuristic evaluation)
+- DIN EN ISO 9241 (referenced in WDJ articles: effectiveness, efficiency, satisfaction)
+- Steve Krug: "Don't Make Me Think" (referenced as a foundational usability work)

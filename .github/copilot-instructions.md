@@ -32,7 +32,7 @@ skills-src/<skill-name>/SKILL.md
 ### Strategy & Process
 - `skills-src/customer-journey/` — Personas, touchpoints, onboarding
 - `skills-src/design-process/` — Briefing, wireframing, prototyping
-- `skills-src/ai-design-workflow/` — AI/KI integration in design
+- `skills-src/ai-design-workflow/` — AI integration in design
 - `skills-src/landing-pages/` — Conversion structure, CTAs
 - `skills-src/website-audit/` — Site analysis, relaunch planning
 

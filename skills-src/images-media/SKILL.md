@@ -1,161 +1,161 @@
 ---
 name: images-media
-description: Bildstrategie, visuelle Konzepte, technische Optimierung, SVG, Icons, Lazy Loading und der strategische Einsatz von Bildern und Medien im Webdesign.
+description: Image strategy, visual concepts, technical optimization, SVG, icons, lazy loading, and the strategic use of images and media in web design.
 ---
 
-# Bilder und Medien
+# Images and Media
 
-> Jedes Bild muss eine Funktion erfuellen -- Information vermitteln, Emotion wecken, Orientierung bieten oder die Marke staerken. Bilder ohne Zweck sind Ballast.
+> Every image must serve a purpose — convey information, evoke emotion, provide orientation, or strengthen the brand. Images without purpose are dead weight.
 
-## Anwendungsbereich
+## Scope
 
-Verwende diesen Skill wenn du:
-- Eine Bildstrategie fuer eine Website entwickelst
-- Hero-Bereiche oder Bildergalerien gestaltest
-- Bilder technisch optimierst (Formate, Komprimierung, srcset)
-- Icons und SVGs einsetzt oder ein Icon-System aufbaust
-- Alt-Texte schreibst oder pruefst
-- Entscheidungen zwischen Stockfotos und eigenen Bildern triffst
+Use this skill when you:
+- Develop an image strategy for a website
+- Design hero sections or image galleries
+- Optimize images technically (formats, compression, srcset)
+- Use icons and SVGs or build an icon system
+- Write or review alt texts
+- Make decisions between stock photos and custom imagery
 
-## Prinzipien
+## Principles
 
-### 1. Bilder sind Inhalt, nicht Dekoration
-Jedes Bild erfuellt eine Funktion. Bilder ohne Zweck sind Ballast und verlangsamen die Seite.
+### 1. Images Are Content, Not Decoration
+Every image serves a purpose. Images without purpose are dead weight and slow down the page.
 
-### 2. Qualitaet schlaegt Quantitaet
-Wenige hochwertige, authentische Bilder wirken staerker als viele generische Stockfotos.
+### 2. Quality Over Quantity
+A few high-quality, authentic images are more impactful than many generic stock photos.
 
-### 3. Bildstrategie vor Bildauswahl
-Definiere zuerst das visuelle Konzept (Stil, Stimmung, Farbwelt), dann waehle Bilder aus.
+### 3. Image Strategy Before Image Selection
+Define the visual concept first (style, mood, color palette), then select images.
 
-### 4. Performance ist nicht verhandelbar
-Bilder machen 50-70% des Seitengewichts aus. Optimierung hat den groessten Performance-Hebel.
+### 4. Performance Is Non-Negotiable
+Images account for 50-70% of page weight. Optimization delivers the greatest performance gains.
 
-### 5. Authentizitaet ueber Perfektion
-Echte Menschen in echten Situationen ueberzeugen mehr als gestellte Stockfoto-Szenen.
+### 5. Authenticity Over Perfection
+Real people in real situations are more convincing than staged stock photo scenes.
 
-## Regeln
+## Rules
 
-### DO: Bildstrategie entwickeln
-- FORMULIERE ein visuelles Konzept, bevor du Bilder auswaehlst.
-- DEFINIERE Zielgruppe, gewuenschte Emotion und Markenimage als Auswahlkriterien.
-- WAEHLE Bilder mit einheitlichem Stil (Farbwelt, Bildausschnitt, Beleuchtung).
-- STELLE Kontinuitaet sicher: Bildsprache konsistent ueber die gesamte Website.
+### DO: Develop an Image Strategy
+- DEFINE a visual concept before selecting images.
+- ESTABLISH target audience, desired emotion, and brand image as selection criteria.
+- SELECT images with a consistent style (color palette, cropping, lighting).
+- ENSURE continuity: maintain a consistent visual language across the entire website.
 
-### DO: Bilder funktional einsetzen
-Jedes Bild erfuellt mindestens eine dieser vier Funktionen:
-- **Layoutelement:** Header-Bilder, Hintergruende, Pattern fuer Stimmung.
-- **Orientierungselement:** Anker fuer neue Abschnitte, Auflockerung von Textwuesten.
-- **Inhaltselement:** Visualisierung komplexer Sachverhalte, Produktfotos.
-- **Emotionales Element:** Markenbildung, Stimmungserzeugung, Wiedererkennbarkeit.
+### DO: Use Images Functionally
+Every image serves at least one of these four functions:
+- **Layout element:** Header images, backgrounds, patterns for mood.
+- **Orientation element:** Anchors for new sections, breaking up text-heavy areas.
+- **Content element:** Visualization of complex topics, product photos.
+- **Emotional element:** Brand building, mood creation, recognition.
 
-### DO: Menschen zeigen
-- SETZE authentische Menschen in realen Situationen ein.
-- VERMEIDE gestellte, offensichtlich inszenierte Szenen.
-- ZEIGE Diversitaet in Alter, Geschlecht und Ethnizitaet, wo es dem Kontext entspricht.
+### DO: Show People
+- USE authentic people in real situations.
+- AVOID staged, obviously posed scenes.
+- SHOW diversity in age, gender, and ethnicity where contextually appropriate.
 
-### DO: Bilder technisch optimieren
-- KOMPRIMIERE in WebP (Standard) oder AVIF (progressiv).
-- LIEFERE via `srcset` mindestens 3 Varianten (400px, 800px, 1200px).
-- NUTZE `picture` fuer Art-Direction (verschiedene Ausschnitte je Viewport).
-- SETZE `width` und `height` Attribute fuer CLS-Vermeidung.
-- IMPLEMENTIERE `loading="lazy"` unterhalb des Folds.
-- HALTE Dateigroesse unter 200KB (Hero max. 400KB).
+### DO: Optimize Images Technically
+- COMPRESS in WebP (standard) or AVIF (progressive).
+- DELIVER via `srcset` at least 3 variants (400px, 800px, 1200px).
+- USE `picture` for art direction (different crops per viewport).
+- SET `width` and `height` attributes to prevent CLS.
+- IMPLEMENT `loading="lazy"` below the fold.
+- KEEP file sizes under 200KB (hero max. 400KB).
 
-### DO: Alt-Texte sinnvoll schreiben
-- BESCHREIBE den Bildinhalt praezise fuer Screenreader und SEO.
-- VERMEIDE "Bild von..." als Anfang.
-- SETZE `alt=""` nur bei rein dekorativen Bildern.
-- VERWENDE beschreibende Dateinamen (team-meeting-buero.webp statt IMG_4523.webp).
+### DO: Write Meaningful Alt Texts
+- DESCRIBE the image content precisely for screen readers and SEO.
+- AVOID starting with "Image of..."
+- SET `alt=""` only for purely decorative images.
+- USE descriptive file names (team-meeting-office.webp instead of IMG_4523.webp).
 
-### DO: Icons konsistent einsetzen
-- KOMBINIERE Icons immer mit Textlabels.
-- NUTZE ein einheitliches Icon-Set ueber die gesamte Website.
-- BEVORZUGE SVG-Icons fuer Schaerfe und geringe Dateigroesse.
+### DO: Use Icons Consistently
+- ALWAYS combine icons with text labels.
+- USE a consistent icon set across the entire website.
+- PREFER SVG icons for sharpness and small file size.
 
-### DO: SVGs bevorzugen
-- NUTZE SVG fuer Logos, Icons, Illustrationen und einfache Grafiken.
-- INLINE SVGs fuer Interaktivitaet (Hover-Farbaenderung, Animation).
-- VERWENDE SVG-Sprites fuer haeufig genutzte Icons.
+### DO: Prefer SVGs
+- USE SVG for logos, icons, illustrations, and simple graphics.
+- INLINE SVGs for interactivity (hover color changes, animation).
+- USE SVG sprites for frequently used icons.
 
-### DON'T: Generische Stockfotos verwenden
-- VERMEIDE Klischee-Bilder (laechelnde Business-Menschen, Handschlag, Gluehbirne).
-- INVESTIERE in eigene Fotoshootings oder hochwertige individuelle Bildquellen.
+### DON'T: Use Generic Stock Photos
+- AVOID cliche images (smiling business people, handshakes, light bulbs).
+- INVEST in custom photo shoots or curated premium stock sources with consistent editing.
 
-### DON'T: Bilder unoptimiert einbinden
-- LIEFERE keine Bilder in Originalaufloesung aus.
-- VERWENDE kein JPEG/PNG, wenn WebP/AVIF verfuegbar ist.
-- LADE Hero-Bilder und Logos NICHT lazy (muessen sofort laden).
+### DON'T: Embed Unoptimized Images
+- DO NOT serve images at original resolution.
+- DO NOT use JPEG/PNG when WebP/AVIF is available.
+- DO NOT lazy-load hero images and logos (they must load immediately).
 
-### DON'T: Text in Bildern ohne Fallback
-- BETTE keine wichtigen Textinformationen ausschliesslich in Bilder ein.
-- Text in Bildern ist nicht zugaenglich, nicht durchsuchbar, nicht responsiv.
+### DON'T: Place Text in Images Without a Fallback
+- DO NOT embed important text information exclusively in images.
+- Text in images is not accessible, not searchable, and not responsive.
 
 ## Patterns
 
-### Hero-Image mit Overlay
-Auf Startseiten und Landing Pages: Grossflaechiges Bild mit semi-transparentem Overlay fuer Textlesbarkeit. Headline, Subline und CTA darueber. Kein Lazy Loading fuer Hero.
+### Hero Image with Overlay
+On homepages and landing pages: large-scale image with a semi-transparent overlay for text readability. Headline, subline, and CTA on top. No lazy loading for the hero.
 
-### Bildergalerie / Projekt-Showcase
-Gleichmaessiges Grid mit konsistenten Bildverhaeltnissen (16:9 oder 4:3). Hover-Effekt mit Zusatzinfo. Lightbox fuer Detailansicht. Lazy Loading unterhalb des Folds.
+### Image Gallery / Project Showcase
+Uniform grid with consistent aspect ratios (16:9 or 4:3). Hover effect with additional info. Lightbox for detail view. Lazy loading below the fold.
 
-### Bildkarten (Image Cards)
-Karte mit Bild (obere Haelfte), Titel, Kurztext und CTA (untere Haelfte). Einheitliches Seitenverhaeltnis. `object-fit: cover` fuer konsistente Darstellung.
+### Image Cards
+Card with image (upper half), title, excerpt, and CTA (lower half). Consistent aspect ratio. `object-fit: cover` for uniform rendering.
 
-### Responsive Image mit Art-Direction
-`picture`-Element mit verschiedenen `source`-Elementen. Mobile: enger Portraet-Ausschnitt. Desktop: voller Querformat-Ausschnitt. Code-Beispiel siehe `references/responsive-images.md`.
+### Responsive Image with Art Direction
+`picture` element with different `source` elements. Mobile: tight portrait crop. Desktop: full landscape crop. For code examples, see `references/responsive-images.md`.
 
-### Icon-System
-Ab 10+ Icons: Einheitliches Set (Linienstil oder gefuellt, nicht gemischt). SVG-Sprite fuer Performance. Einheitliche Groesse (z.B. 24px Baseline). Icons immer mit Textlabel oder `aria-label`.
+### Icon System
+For 10+ icons: consistent set (line style or filled, not mixed). SVG sprite for performance. Uniform size (e.g., 24px baseline). Icons always with text label or `aria-label`.
 
 ## Anti-Patterns
 
-### Stockfoto-Einheitsbrei
-Alle Bilder von der gleichen Plattform, generisch und austauschbar. Nutzer erkennen Stockfotos sofort. **Loesung:** Eigene Fotos oder kuratierte Premium-Stockfotos mit einheitlicher Bearbeitung.
+### Stock Photo Monotony
+All images from the same platform, generic and interchangeable. Users recognize stock photos immediately. **Solution:** Custom photos or curated premium stock photos with consistent editing.
 
-### Riesige unoptimierte Bilder
-Original-Kamerafotos (3-10MB) direkt eingebunden. **Loesung:** Build-Pipeline mit automatischer Komprimierung, Resize und Format-Konvertierung.
+### Massive Unoptimized Images
+Original camera photos (3-10MB) embedded directly. **Solution:** Build pipeline with automatic compression, resizing, and format conversion.
 
-### Dekorative Bilderfluet
-Zu viele Bilder ohne Informationswert. **Loesung:** Jedes Bild muss den "Wozu?"-Test bestehen. Weissraum ist oft wirkungsvoller.
+### Decorative Image Overload
+Too many images with no informational value. **Solution:** Every image must pass the "What for?" test. White space is often more effective.
 
-### Fehlende Alt-Texte
-Bilder ohne `alt`-Attribut oder mit "image1.jpg". Barrierefreiheit-Verstoss und SEO-Nachteil. **Loesung:** Beschreibende Alt-Texte fuer inhaltliche Bilder, `alt=""` fuer Dekoratives.
+### Missing Alt Texts
+Images without an `alt` attribute or with "image1.jpg". Accessibility violation and SEO disadvantage. **Solution:** Descriptive alt texts for content images, `alt=""` for decorative ones.
 
-### Inkonsistente Bildsprache
-Fotos mit verschiedenen Stilen und Qualitaetsstufen gemischt. **Loesung:** Bildstrategie mit definierter Farbbearbeitung, Stil und Qualitaetsstandard.
+### Inconsistent Visual Language
+Photos with different styles and quality levels mixed together. **Solution:** Image strategy with a defined color treatment, style, and quality standard.
 
-## Checkliste
+## Checklist
 
-### Strategie
-- [ ] Bildstrategie mit Stil, Stimmung und Farbwelt definiert
-- [ ] Bildsprache konsistent ueber alle Seiten
-- [ ] Jedes Bild erfuellt mindestens eine Funktion
-- [ ] Generische Stockfotos vermieden
+### Strategy
+- [ ] Image strategy with style, mood, and color palette defined
+- [ ] Visual language consistent across all pages
+- [ ] Every image serves at least one function
+- [ ] Generic stock photos avoided
 
-### Technische Optimierung
-- [ ] WebP oder AVIF als primaeres Format
-- [ ] srcset mit mindestens 3 Groessen
-- [ ] loading="lazy" unterhalb des Folds
-- [ ] Hero-Bild ohne Lazy Loading
-- [ ] width und height Attribute gesetzt
-- [ ] Dateien unter 200KB (Hero max. 400KB)
-- [ ] SVG fuer Logos, Icons, Illustrationen
+### Technical Optimization
+- [ ] WebP or AVIF as primary format
+- [ ] srcset with at least 3 sizes
+- [ ] loading="lazy" below the fold
+- [ ] Hero image without lazy loading
+- [ ] width and height attributes set
+- [ ] Files under 200KB (hero max. 400KB)
+- [ ] SVG for logos, icons, illustrations
 
-### Barrierefreiheit
-- [ ] Alt-Texte fuer alle inhaltlichen Bilder
-- [ ] alt="" fuer rein dekorative Bilder
-- [ ] Kein wichtiger Text ausschliesslich in Bildern
-- [ ] Ausreichender Kontrast bei Text auf Bildern
+### Accessibility
+- [ ] Alt texts for all content images
+- [ ] alt="" for purely decorative images
+- [ ] No important text exclusively in images
+- [ ] Sufficient contrast for text on images
 
-### Rechtliches
-- [ ] Nutzungsrechte und Lizenzen geprueft
-- [ ] Bildnachweise korrekt angegeben
+### Legal
+- [ ] Usage rights and licenses verified
+- [ ] Image credits properly attributed
 
-## Querverweise
+## Cross-References
 
-- `responsive-design` -- Responsive Images, srcset, picture-Element
-- `ui-design` -- Visuelle Hierarchie und Bildplatzierung
-- `branding-identity` -- Bildsprache als Teil der Markenidentitaet
-- `accessibility` -- Alt-Texte, Kontrast, Text in Bildern
-- `color-theory` -- Farbwelt der Bilder im Kontext des Farbkonzepts
+- `responsive-design` -- Responsive images, srcset, picture element
+- `ui-design` -- Visual hierarchy and image placement
+- `branding-identity` -- Visual language as part of brand identity
+- `accessibility` -- Alt texts, contrast, text in images
+- `color-theory` -- Image color palette in context of the color concept

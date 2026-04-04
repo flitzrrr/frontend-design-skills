@@ -5,41 +5,41 @@ description: Modern UI component selection, composition, and theming patterns fo
 
 # Component-Patterns
 
-> Moderne UI-Komponentenmuster fuer Webapplikationen. Komponenten-Auswahl, Komposition, Theming und Token-Systeme nach aktuellem Standard (21st.dev SDK, Tailwind, Radix UI).
+> Modern UI component patterns for web applications. Component selection, composition, theming, and token systems following current standards (21st.dev SDK, Tailwind, Radix UI).
 
-## Anwendungsbereich
+## Scope
 
-Verwende diesen Skill wenn:
-- Du UI-Komponenten entwirfst oder auswaehlst
-- Du ein Design-Token-System aufbaust
-- Du Theming (Dark/Light/Custom) implementierst
-- Du Compound Components oder Variant-Systeme planst
-- Du Formular-Architekturen entwirfst
-- Du responsive Komponentenstrategien festlegst
+Use this skill when:
+- You are designing or selecting UI components
+- You are building a design token system
+- You are implementing theming (dark/light/custom)
+- You are planning compound components or variant systems
+- You are designing form architectures
+- You are defining responsive component strategies
 
-## Prinzipien
+## Principles
 
-### 1. Komposition ueber Vererbung
-Komponenten durch Zusammenstecken kleiner, spezialisierter Teile bauen. Props fuer Konfiguration, Children fuer Inhalt, Slots fuer Variation.
+### 1. Composition over Inheritance
+Build components by assembling small, specialized parts. Props for configuration, children for content, slots for variation.
 
-### 2. Server-First, Client wo noetig
-Server Components als Standard. Client Components nur fuer Interaktivitaet (State, Event Handlers, Browser APIs).
+### 2. Server-First, Client Where Needed
+Server Components as the default. Client Components only for interactivity (state, event handlers, browser APIs).
 
-### 3. Token-basiertes Theming
-Design Tokens (CSS Custom Properties) steuern alle visuellen Aspekte. Kein Hardcoding von Farben, Abstaenden oder Schriftgroessen.
+### 3. Token-Based Theming
+Design tokens (CSS Custom Properties) control all visual aspects. No hardcoding of colors, spacing, or font sizes.
 
-### 4. Barrierefreiheit als Architektur
-ARIA-Rollen, Keyboard-Navigation und Focus-Management sind Teil der Komponentendefinition, nicht nachtraegliche Ergaenzung.
+### 4. Accessibility as Architecture
+ARIA roles, keyboard navigation, and focus management are part of the component definition, not an afterthought.
 
 ### 5. Composable Primitives
-Basis-Primitiven (Button, Input, Text, Box) sind unstyled und maximal flexibel. Design-System-Komponenten bauen darauf auf.
+Base primitives (Button, Input, Text, Box) are unstyled and maximally flexible. Design system components build on top of them.
 
-## Regeln
+## Rules
 
-### Komponentenstruktur
-- **DO**: Jede Komponente als einzelne Datei mit klarem Export. Eine Komponente = eine Verantwortung.
-- **DO**: Props-Interface explizit typisieren (TypeScript). Zod-Schemas fuer validierte Inputs.
-- **DO**: Compound Components fuer komplexe UI-Elemente:
+### Component Structure
+- **DO**: Each component as a single file with a clear export. One component = one responsibility.
+- **DO**: Explicitly type the props interface (TypeScript). Zod schemas for validated inputs.
+- **DO**: Compound components for complex UI elements:
   ```
   <Card>
     <Card.Header />
@@ -47,81 +47,81 @@ Basis-Primitiven (Button, Input, Text, Box) sind unstyled und maximal flexibel. 
     <Card.Footer />
   </Card>
   ```
-- **DO**: Variants mit class-variance-authority (cva) statt bedingter Klassen.
-- **DON'T**: Komponenten mit mehr als 10 Props. Aufteilen bei zu vielen Verantwortungen.
-- **DON'T**: CSS-in-JS zur Laufzeit. Tailwind CSS oder CSS Modules fuer statische Styles.
-- **DON'T**: div-Suppe. Semantische HTML-Elemente (section, article, nav, header, footer, main).
+- **DO**: Variants with class-variance-authority (cva) instead of conditional classes.
+- **DON'T**: Components with more than 10 props. Split when responsibilities grow too many.
+- **DON'T**: Runtime CSS-in-JS. Tailwind CSS or CSS Modules for static styles.
+- **DON'T**: Div soup. Use semantic HTML elements (section, article, nav, header, footer, main).
 
-### Theming und Design Tokens
-- **DO**: Dreistufiges Token-System:
-  - **Globale Tokens**: Roh-Werte (`colors.blue.500`, `spacing.4`, `radius.md`)
-  - **Semantische Tokens**: Zweckgebunden (`color.primary`, `color.surface`, `spacing.section`)
-  - **Komponenten-Tokens**: Spezifisch (`button.bg`, `card.padding`, `input.border`)
-- **DO**: Theme-Switching ueber CSS Custom Properties mit `data`-Attribut oder Klasse auf `html`/`body`.
-- **DO**: Dark/Light als Minimum. Optional: High Contrast, Markenspezifische Themes.
-- **DON'T**: Inline-Styles fuer thembare Werte. Immer Tokens referenzieren.
-- **DON'T**: Token-Namen, die Farben beschreiben (`--blue-500`). Semantische Namen (`--color-primary`).
+### Theming and Design Tokens
+- **DO**: Three-tier token system:
+  - **Global Tokens**: Raw values (`colors.blue.500`, `spacing.4`, `radius.md`)
+  - **Semantic Tokens**: Purpose-bound (`color.primary`, `color.surface`, `spacing.section`)
+  - **Component Tokens**: Specific (`button.bg`, `card.padding`, `input.border`)
+- **DO**: Theme switching via CSS Custom Properties with a `data` attribute or class on `html`/`body`.
+- **DO**: Dark/light as minimum. Optionally: high contrast, brand-specific themes.
+- **DON'T**: Inline styles for themeable values. Always reference tokens.
+- **DON'T**: Token names that describe colors (`--blue-500`). Use semantic names (`--color-primary`).
 
-### Formular-Komponenten
-- **DO**: Schema-getriebene Formulare: Zod-Schemas definieren Felder und Validierung.
-- **DO**: React Hook Form oder aehnlich fuer Performance (uncontrolled Components).
-- **DO**: Konsistente Feld-Anatomie: Label > Input > Helper Text > Error Message.
-- **DON'T**: Custom-Selects ohne Keyboard-Support. Native Select oder Radix UI Select.
-- **DON'T**: Formulare ohne Loading- und Success-States nach Submit.
+### Form Components
+- **DO**: Schema-driven forms: Zod schemas define fields and validation.
+- **DO**: React Hook Form or similar for performance (uncontrolled components).
+- **DO**: Consistent field anatomy: Label > Input > Helper Text > Error Message.
+- **DON'T**: Custom selects without keyboard support. Use native Select or Radix UI Select.
+- **DON'T**: Forms without loading and success states after submit.
 
-### Responsive Komponenten
-- **DO**: Container Queries fuer komponentenbasierte Responsiveness.
-- **DO**: Mobile-Varianten als eigene Zustaende (Chat-Panel wird Vollbild, Sidebar wird Drawer).
-- **DO**: Touch-Targets mindestens 44x44px auf Mobil.
-- **DON'T**: Hover-abhaengige Interaktionen ohne Touch-Alternative.
-- **DON'T**: Horizontales Scrollen in Komponenten auf Mobil (Ausnahme: Karussells).
+### Responsive Components
+- **DO**: Container queries for component-based responsiveness.
+- **DO**: Mobile variants as dedicated states (chat panel becomes fullscreen, sidebar becomes drawer).
+- **DO**: Touch targets at least 44x44px on mobile.
+- **DON'T**: Hover-dependent interactions without a touch alternative.
+- **DON'T**: Horizontal scrolling in components on mobile (exception: carousels).
 
-Erweiterte Regeln und Code-Beispiele: siehe `references/implementation.md`
+Extended rules and code examples: see `references/implementation.md`
 
 ## Patterns
 
-| Pattern | Einsatz | Kern-Idee |
+| Pattern | Usage | Core Idea |
 |---|---|---|
-| Three-Panel Layout | Dashboards, Chat-Apps | Navigation (240px) + Content (flex) + Kontext (320px) |
-| Progressive Disclosure Card | Komplexe Daten, API-Responses | Summary > Details > Raw Data |
-| Form-Agent Hybrid | Formular-Assistenten | Formular links, Chat rechts, Agent befuellt Felder |
-| Real-Time Status Dashboard | Monitoring, DevOps | Live-Updates via WebSocket/SSE, farbkodierte Kacheln |
-| Skill-Configuration Panel | Agent-Setup | System Prompt + Skill-Bibliothek + Deploy-Button |
+| Three-Panel Layout | Dashboards, chat apps | Navigation (240px) + Content (flex) + Context (320px) |
+| Progressive Disclosure Card | Complex data, API responses | Summary > Details > Raw Data |
+| Form-Agent Hybrid | Form assistants | Form left, chat right, agent populates fields |
+| Real-Time Status Dashboard | Monitoring, DevOps | Live updates via WebSocket/SSE, color-coded tiles |
+| Skill Configuration Panel | Agent setup | System prompt + skill library + deploy button |
 
-Detaillierte Pattern-Beschreibungen: siehe `references/patterns.md`
+Detailed pattern descriptions: see `references/patterns.md`
 
 ## Anti-Patterns
 
-1. **God Component** -- Eine Komponente fuer Chat, Tools, Formular und Navigation gleichzeitig. Aufteilen.
-2. **Prop Drilling fuer Theme** -- Theme-Werte durch 5+ Ebenen. Context oder CSS Custom Properties nutzen.
-3. **Client-Side Everything** -- Alles als Client Component. Server Components fuer statische Inhalte.
-4. **Inline Styles fuer Layout** -- `style={{ marginTop: 20 }}` statt Token-basierter Utilities.
-5. **Modal fuer Alles** -- Inline-Expansion, Drawers oder Panels bevorzugen.
-6. **Unkontrollierte State-Explosion** -- Zentralen State-Store oder Server-State (React Query/SWR) nutzen.
-7. **Hardcoded Breakpoints** -- Breakpoint-Tokens in der Theme-Konfiguration definieren.
-8. **Fehlende Error Boundaries** -- React Error Boundaries um kritische Bereiche setzen.
+1. **God Component** -- One component for chat, tools, form, and navigation simultaneously. Split it up.
+2. **Prop drilling for theme** -- Theme values passed through 5+ levels. Use context or CSS Custom Properties.
+3. **Client-side everything** -- Everything as a Client Component. Use Server Components for static content.
+4. **Inline styles for layout** -- `style={{ marginTop: 20 }}` instead of token-based utilities.
+5. **Modal for everything** -- Prefer inline expansion, drawers, or panels.
+6. **Uncontrolled state explosion** -- Use a central state store or server state (React Query/SWR).
+7. **Hardcoded breakpoints** -- Define breakpoint tokens in the theme configuration.
+8. **Missing error boundaries** -- Place React Error Boundaries around critical sections.
 
-## Checkliste
+## Checklist
 
-- [ ] Jede Komponente hat typisiertes Props-Interface (TypeScript)
-- [ ] Compound Components fuer komplexe Elemente (Card, Dialog, Tabs)
-- [ ] Variants mit cva oder aehnlichem System
-- [ ] Design Tokens in drei Stufen: Global, Semantisch, Komponenten
-- [ ] Theme-Switch ueber CSS Custom Properties, nicht JS-Runtime
-- [ ] Formulare nutzen Zod-Schemas fuer Validierung
-- [ ] Server Components als Standard, Client nur bei Bedarf
-- [ ] Container Queries fuer komponentenbasierte Responsiveness
-- [ ] Error Boundaries um kritische UI-Bereiche
-- [ ] Mobile Touch-Targets mindestens 44x44px
-- [ ] Keyboard-Navigation fuer alle interaktiven Elemente
-- [ ] ARIA-Rollen und -Labels fuer Screen Reader
-- [ ] Semantische HTML-Elemente statt div-Suppe
+- [ ] Every component has a typed props interface (TypeScript)
+- [ ] Compound components for complex elements (Card, Dialog, Tabs)
+- [ ] Variants with cva or similar system
+- [ ] Design tokens in three tiers: global, semantic, component
+- [ ] Theme switch via CSS Custom Properties, not JS runtime
+- [ ] Forms use Zod schemas for validation
+- [ ] Server Components as default, client only when needed
+- [ ] Container queries for component-based responsiveness
+- [ ] Error boundaries around critical UI sections
+- [ ] Mobile touch targets at least 44x44px
+- [ ] Keyboard navigation for all interactive elements
+- [ ] ARIA roles and labels for screen readers
+- [ ] Semantic HTML elements instead of div soup
 
-## Querverweise
+## Cross-References
 
-- `design-trends` -- Trends, die Komponentendesign beeinflussen (Motion, Dark Mode)
-- `ui-patterns` -- UI-Patterns, die als Komponenten implementiert werden
-- `visual-direction` -- Visuelle Tokens (Farben, Typo, Spacing) fuer das Token-System
-- `agent-ui-design` -- Agent-spezifische Komponenten (Chat, Tools, Streaming)
-- `accessibility` -- Barrierefreiheits-Anforderungen
-- `responsive-design` -- Breakpoint-Strategien und Container Queries
+- `design-trends` -- Trends influencing component design (motion, dark mode)
+- `ui-patterns` -- UI patterns implemented as components
+- `visual-direction` -- Visual tokens (colors, typography, spacing) for the token system
+- `agent-ui-design` -- Agent-specific components (chat, tools, streaming)
+- `accessibility` -- Accessibility requirements
+- `responsive-design` -- Breakpoint strategies and container queries

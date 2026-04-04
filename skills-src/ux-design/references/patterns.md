@@ -1,98 +1,98 @@
-# UX Design -- Patterns (Referenz)
+# UX Design -- Patterns (Reference)
 
 ## Progressive Disclosure
 
-**Wann**: Komplexe Inhalte, lange Formulare, umfangreiche Einstellungen.
+**When**: Complex content, long forms, extensive settings.
 
-**Umsetzung**:
-- Zeige nur das Wesentliche auf der ersten Ebene
-- Biete "Mehr erfahren"-Optionen fuer Details
-- Mehrstufige Formulare statt einem langen Formular
-- Akkordeons fuer optionale Zusatzinformationen
+**Implementation**:
+- Show only the essentials at the first level
+- Offer "Learn more" options for details
+- Multi-step forms instead of one long form
+- Accordions for optional supplementary information
 
-**Vorteil**: Reduziert kognitive Ueberlastung und senkt die Einstiegshuerde.
+**Benefit**: Reduces cognitive overload and lowers the entry barrier.
 
-**Beispiel**: Checkout in 3 Schritten (Adresse > Versand > Zahlung) statt einem langen Formular.
+**Example**: Checkout in 3 steps (Address > Shipping > Payment) instead of one long form.
 
-## Onboarding-Flow
+## Onboarding Flow
 
-**Wann**: Neue Nutzer, komplexe Anwendungen, SaaS-Produkte.
+**When**: New users, complex applications, SaaS products.
 
-**Umsetzung**:
-- Maximal 3-5 Schritte
-- Fortschrittsanzeige sichtbar
-- Jeder Schritt hat eine klare Aktion
-- Ueberspringen-Option anbieten
-- Nach Abschluss: direkter Zugang zum Kernwert des Produkts
+**Implementation**:
+- Maximum 3-5 steps
+- Progress indicator visible
+- Each step has a clear action
+- Offer a skip option
+- After completion: direct access to the product's core value
 
-**Regeln**:
-- Kein Onboarding ohne Fortschrittsanzeige
-- Nie mehr als eine Entscheidung pro Schritt
-- "Spaeter einrichten"-Option fuer optionale Schritte
+**Rules**:
+- No onboarding without a progress indicator
+- Never more than one decision per step
+- "Set up later" option for optional steps
 
-## Suchzentriertes Design
+## Search-Centric Design
 
-**Wann**: Content-lastige Websites, E-Commerce, Wissensdatenbanken.
+**When**: Content-heavy websites, e-commerce, knowledge bases.
 
-**Umsetzung**:
-- Prominente Suchleiste (kein verstecktes Lupen-Icon)
-- Autocomplete mit Sofortergebnissen
-- Filteroptionen nach Kategorien
-- Null-Ergebnis-Seite mit alternativen Vorschlaegen
+**Implementation**:
+- Prominent search bar (no hidden magnifying glass icon)
+- Autocomplete with instant results
+- Filter options by category
+- Zero-results page with alternative suggestions
 
-**Regeln**:
-- Suchfeld mindestens 30 Zeichen breit
-- Ergebnisse nach Relevanz sortiert
-- Tippfehler-Toleranz implementieren
-- Letzte Suchen merken und vorschlagen
+**Rules**:
+- Search field at least 30 characters wide
+- Results sorted by relevance
+- Implement typo tolerance
+- Remember and suggest recent searches
 
-## Feedback-Loop
+## Feedback Loop
 
-**Wann**: Jede Nutzerinteraktion.
+**When**: Every user interaction.
 
-**Umsetzung**:
-- Visuelles Feedback: Hover-State, Active-State, Animationen
-- System-Feedback: Ladeanzeige, Fortschrittsbalken
-- Ergebnis-Feedback: Erfolgsmeldung, Bestaetigung
-- Taktiles Feedback auf Mobile: Vibration bei kritischen Aktionen
+**Implementation**:
+- Visual feedback: hover state, active state, animations
+- System feedback: loading indicator, progress bar
+- Result feedback: success message, confirmation
+- Tactile feedback on mobile: vibration for critical actions
 
-**Zeitrahmen**:
-- 0-100ms: Sofort (Hover, Tap-Feedback)
-- 100-400ms: Uebergang/Animation
-- 400ms+: Ladeindikator erforderlich (Doherty-Schwelle)
+**Timeframes**:
+- 0-100ms: Instant (hover, tap feedback)
+- 100-400ms: Transition/animation
+- 400ms+: Loading indicator required (Doherty Threshold)
 
 ## Empty States
 
-**Wann**: Leere Listen, neue Accounts, keine Suchergebnisse.
+**When**: Empty lists, new accounts, no search results.
 
-**Umsetzung**:
-- Niemals leere Flaechen zeigen
-- Immer: Erklaerung + Handlungsaufforderung
-- Beispiel: "Du hast noch keine Projekte. Erstelle dein erstes Projekt."
-- Passendes Illustration/Icon hinzufuegen
+**Implementation**:
+- Never show blank areas
+- Always: explanation + call to action
+- Example: "You don't have any projects yet. Create your first project."
+- Add an appropriate illustration/icon
 
-**Varianten**:
-- Erster Besuch: Willkommen + Einstiegshandlung
-- Leere Suche: Alternative Vorschlaege + breitere Suche
-- Geloeschte Inhalte: Bestaetigung + Undo-Option
+**Variants**:
+- First visit: Welcome + entry action
+- Empty search: Alternative suggestions + broader search
+- Deleted content: Confirmation + undo option
 
-## Das 5-Ebenen-Modell (Garrett)
+## The 5 Planes Model (Garrett)
 
-1. **Strategie**: Nutzerziele + Geschaeftsziele definieren
-2. **Umfang**: Funktionen und Inhalte nach Nutzerbedarf priorisieren
-3. **Struktur**: Informationsarchitektur und Interaktionsdesign
-4. **Raster**: Wireframes, Layouts, Interface-Design
-5. **Oberflaeche**: Visual Design, Farben, Typografie
+1. **Strategy**: Define user goals + business objectives
+2. **Scope**: Prioritize features and content by user need
+3. **Structure**: Information architecture and interaction design
+4. **Skeleton**: Wireframes, layouts, interface design
+5. **Surface**: Visual design, colors, typography
 
-Regel: Immer von unten nach oben arbeiten. Nie die Oberflaeche gestalten, bevor Strategie und Struktur stehen.
+Rule: Always work from bottom to top. Never design the surface before strategy and structure are in place.
 
-## UX-Gesetze -- Kurzreferenz
+## UX Laws -- Quick Reference
 
-| Gesetz | Kernaussage | Anwendung |
-|--------|------------|-----------|
-| Fitts' Law | Groesse + Naehe = schnellere Interaktion | Touch-Targets min. 44x44px |
-| Hick's Law | Mehr Optionen = langsamere Entscheidung | Max. 7 Optionen pro Gruppe |
-| Miller's Law | 7 +/- 2 Informationseinheiten | Chunking, Navigationsgruppen |
-| Jakob's Law | Nutzer erwarten bekannte Muster | Konventionen einhalten |
-| Doherty-Schwelle | < 400ms fuehlt sich sofortig an | Ladeindikator ab 400ms |
-| Postel-Gesetz | Grosszuegig akzeptieren, streng ausgeben | Flexible Input-Validierung |
+| Law | Core Insight | Application |
+|-----|-------------|-------------|
+| Fitts' Law | Size + proximity = faster interaction | Touch targets min. 44x44px |
+| Hick's Law | More options = slower decisions | Max. 7 options per group |
+| Miller's Law | 7 +/- 2 information units | Chunking, navigation groups |
+| Jakob's Law | Users expect familiar patterns | Follow conventions |
+| Doherty Threshold | < 400ms feels instantaneous | Loading indicator from 400ms |
+| Postel's Law | Be liberal in accepting, strict in producing | Flexible input validation |

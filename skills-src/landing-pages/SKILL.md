@@ -1,153 +1,153 @@
 ---
 name: landing-pages
-description: Conversion-orientierte Seitenstruktur, CTA-Design, Above-the-Fold-Optimierung, Seitentypen und A/B-Testing fuer maximale Conversion-Raten.
+description: Conversion-oriented page structure, CTA design, above-the-fold optimization, page types, and A/B testing for maximum conversion rates.
 ---
 
 # Landing Pages
 
-> Jede Landingpage verfolgt genau ein primaeres Conversion-Ziel. Mehrere konkurrierende Ziele reduzieren die Conversion-Rate. Ein Ziel, eine Seite.
+> Every landing page pursues exactly one primary conversion goal. Multiple competing goals reduce the conversion rate. One goal, one page.
 
-## Anwendungsbereich
+## Scope
 
-Verwende diesen Skill wenn du:
-- Eine Landingpage fuer Leadgenerierung oder Verkauf erstellst
-- CTA-Buttons und Conversion-Elemente gestaltest
-- Den Above-the-Fold-Bereich optimierst
-- Social Proof strategisch platzierst
-- A/B-Tests fuer Landingpages planst
-- Den richtigen Landingpage-Typ fuer ein Ziel auswaehlst
+Use this skill when you:
+- Create a landing page for lead generation or sales
+- Design CTA buttons and conversion elements
+- Optimize the above-the-fold area
+- Strategically place social proof
+- Plan A/B tests for landing pages
+- Select the right landing page type for a given goal
 
-## Prinzipien
+## Principles
 
-### 1. Ein Ziel, eine Seite
-Jede Landingpage verfolgt genau ein primaeres Conversion-Ziel. Mehrere Ziele reduzieren die Rate.
+### 1. One Goal, One Page
+Every landing page pursues exactly one primary conversion goal. Multiple goals reduce the rate.
 
-### 2. Die Landingpage ist nicht die Startseite
-Startseiten informieren breit. Landingpages verkaufen oder generieren Leads -- gezielt und ablenkungsfrei.
+### 2. The Landing Page Is Not the Homepage
+Homepages inform broadly. Landing pages sell or generate leads — targeted and distraction-free.
 
-### 3. Der Besucher ist vorqualifiziert
-Wer auf einer Landingpage landet, hat bereits eine Anzeige gesehen oder ein Keyword gesucht. Die Seite muss das gegebene Versprechen einloesen.
+### 3. The Visitor Is Pre-Qualified
+Anyone who lands on a landing page has already seen an ad or searched for a keyword. The page must deliver on the promise made.
 
-### 4. Vertrauen vor Transaktion
-Kein Nutzer konvertiert ohne Vertrauen. Social Proof, Transparenz und professionelles Design sind Pflicht.
+### 4. Trust Before Transaction
+No user converts without trust. Social proof, transparency, and professional design are mandatory.
 
-### 5. Mobile-First ist Pflicht
-Ueber die Haelfte aller Besucher kommen mobil. Eine Seite, die auf dem Smartphone nicht funktioniert, verschenkt die Haelfte ihres Potenzials.
+### 5. Mobile-First Is Mandatory
+Over half of all visitors arrive on mobile. A page that does not work on a smartphone wastes half its potential.
 
-### 6. Testen schlaegt Meinen
-Ob ein CTA-Button rot oder gruen sein soll, entscheiden A/B-Testdaten, kein Designer.
+### 6. Testing Beats Opinions
+Whether a CTA button should be red or green is decided by A/B test data, not by a designer.
 
-## Regeln
+## Rules
 
-### DO: Den richtigen Landingpage-Typ waehlen
+### DO: Choose the Right Landing Page Type
 
-| Typ | Ziel | Laenge | Besonderheit |
+| Type | Goal | Length | Distinguishing Feature |
 |---|---|---|---|
-| Opt-in-Page | Leads generieren | Kurz-mittel | Freebie oder Gegenleistung |
-| Sales Page | Produkt/Dienstleistung verkaufen | Lang | Alle Einwaende adressieren |
-| Click-Through-Page | Zum naechsten Funnel-Schritt | Kurz | Interesse wecken, nicht verkaufen |
-| Squeeze Page | Minimaldaten erfassen | Minimal | Nur E-Mail-Feld und CTA |
-| Webinar/Event-Page | Anmeldungen generieren | Mittel | Datum, Sprecher, Countdown |
+| Opt-in Page | Generate leads | Short–medium | Freebie or value exchange |
+| Sales Page | Sell product/service | Long | Address all objections |
+| Click-Through Page | Advance to next funnel step | Short | Build interest, don't sell |
+| Squeeze Page | Capture minimal data | Minimal | Only email field and CTA |
+| Webinar/Event Page | Generate registrations | Medium | Date, speaker, countdown |
 
-### DO: Above-the-Fold die Kernbotschaft liefern
-Der sichtbare Bereich ohne Scrollen muss enthalten:
-1. **Headline:** Klarer Nutzen in einem Satz. Kein Wortspiel, kein Raetsel.
-2. **Subheadline:** Konkretisierung oder Einwandbehandlung.
-3. **Hero-Visual:** Bild oder Video, das den Nutzen visualisiert.
-4. **CTA-Button:** Sichtbar, kontrastreich, handlungsorientiert.
-5. **Vertrauenselement:** Mindestens ein Social-Proof-Element.
+### DO: Deliver the Core Message Above the Fold
+The visible area without scrolling must contain:
+1. **Headline:** Clear benefit in one sentence. No wordplay, no riddles.
+2. **Subheadline:** Elaboration or objection handling.
+3. **Hero Visual:** Image or video that visualizes the benefit.
+4. **CTA Button:** Visible, high-contrast, action-oriented.
+5. **Trust Element:** At least one social proof element.
 
-### DO: CTA-Buttons handlungsorientiert gestalten
-- FORMULIERE als Handlung mit Nutzen: "Jetzt kostenlos testen", "Angebot anfordern".
-- NICHT: "Absenden", "Weiter", "Klick hier".
-- FARBLICH deutlich vom Rest abheben (Kontrastfarbe).
-- Auf langen Seiten den CTA nach jedem Abschnitt wiederholen.
-- Maximal 1 primaerer CTA-Typ pro Seite.
+### DO: Design Action-Oriented CTA Buttons
+- PHRASE as action with benefit: "Start your free trial," "Request a quote."
+- NOT: "Submit," "Continue," "Click here."
+- VISUALLY stand out from the rest (contrast color).
+- On long pages, repeat the CTA after each section.
+- Maximum 1 primary CTA type per page.
 
-### DO: Die Conversion-Struktur einhalten (Long-Form)
-1. **Problem benennen** -- Zeige Verstaendnis fuer den Schmerzpunkt.
-2. **Loesung praesentieren** -- Dein Angebot als Antwort.
-3. **Nutzen konkretisieren** -- Bullet Points mit Vorteilen (nicht Features).
-4. **Social Proof liefern** -- Testimonials, Fallstudien, Bewertungen.
-5. **Einwaende entkraeften** -- FAQ-Sektion.
-6. **Dringlichkeit erzeugen** -- Nur wenn ehrlich (Limitierung, Countdown).
-7. **CTA wiederholen** -- Finaler, prominenter Call-to-Action.
+### DO: Follow the Conversion Structure (Long-Form)
+1. **Name the problem** — Show understanding of the pain point.
+2. **Present the solution** — Your offer as the answer.
+3. **Specify the benefits** — Bullet points with advantages (not features).
+4. **Provide social proof** — Testimonials, case studies, ratings.
+5. **Address objections** — FAQ section.
+6. **Create urgency** — Only when genuine (limitation, countdown).
+7. **Repeat the CTA** — Final, prominent call to action.
 
-### DO: Formulare minimal halten
-- Nur absolut notwendige Daten. Jedes Feld senkt die Conversion.
-- Opt-in: Idealerweise nur E-Mail.
-- Sales: Name und E-Mail fuer Erstkontakt.
+### DO: Keep Forms Minimal
+- Only absolutely necessary data. Every field lowers conversion.
+- Opt-in: Ideally email only.
+- Sales: Name and email for initial contact.
 
-### DO: Navigation entfernen oder minimieren
-- Landingpages haben KEINE vollstaendige Website-Navigation.
-- Maximal: Logo (verlinkt zur Hauptseite), Impressum/Datenschutz im Footer.
+### DO: Remove or Minimize Navigation
+- Landing pages have NO full website navigation.
+- Maximum: Logo (linked to main site), legal notice/privacy policy in the footer.
 
-### DON'T: Versprechen der Anzeige brechen
-- Wenn die Anzeige "Kostenlose Beratung" verspricht, muss die Seite genau das bieten.
+### DON'T: Break the Ad's Promise
+- If the ad promises "Free consultation," the page must deliver exactly that.
 
-### DON'T: Stockfotos ohne Bezug verwenden
-- Generische Business-Stockfotos schaffen kein Vertrauen.
-- Nutze echte Fotos oder aussagekraeftige Produkt-Visualisierungen.
+### DON'T: Use Unrelated Stock Photos
+- Generic business stock photos do not build trust.
+- Use real photos or meaningful product visualizations.
 
-### DON'T: Mehrere gleichwertige CTAs anbieten
-- Ein Ziel pro Seite. Punkt.
+### DON'T: Offer Multiple Equivalent CTAs
+- One goal per page. Period.
 
-### DON'T: Ohne Testing launchen
-- Eine Landingpage ohne A/B-Test-Plan ist Hoffnungsmarketing.
-- Teste mindestens: Headline-Varianten, CTA-Text, Hero-Bild.
+### DON'T: Launch Without Testing
+- A landing page without an A/B test plan is hope-based marketing.
+- Test at minimum: headline variants, CTA text, hero image.
 
 ## Patterns
 
 ### Problem-Agitation-Solution (PAS)
-Fuer Sales und Lead-Gen: 1. Problem direkt benennen, 2. Verstaerken (was passiert wenn ungeloest), 3. Angebot als Loesung. Details siehe `references/conversion-patterns.md`.
+For sales and lead generation: 1. Name the problem directly, 2. Agitate (what happens if left unsolved), 3. Present your offer as the solution. See `references/conversion-patterns.md` for details.
 
-### Social-Proof-Sandwich
-Social Proof an 3 Stellen: 1. Above the Fold (Logos, Kundenzahl), 2. Nach Nutzen-Sektion (Testimonials mit Foto), 3. Ueber finalem CTA (Bewertungen, Garantie).
+### Social Proof Sandwich
+Social proof in 3 locations: 1. Above the fold (logos, customer count), 2. After the benefits section (testimonials with photo), 3. Above the final CTA (ratings, guarantee).
 
-### Video-Landingpage
-Fuer erklaerungsbeduerftige Produkte: Autostartfreies Video (max. 90 Sek.) als Hero, darunter Text-Zusammenfassung und CTA.
+### Video Landing Page
+For products requiring explanation: Auto-play-disabled video (max. 90 sec.) as hero, followed by text summary and CTA below.
 
-### Countdown-Urgency
-Fuer zeitlich begrenzte Angebote: Countdown-Timer oberhalb des CTA. NUR bei echter Deadline. Fake-Countdowns zerstoeren Vertrauen nachhaltig.
+### Countdown Urgency
+For time-limited offers: Countdown timer above the CTA. ONLY with a real deadline. Fake countdowns permanently destroy trust.
 
 ## Anti-Patterns
 
-### Informations-Ueberflutung
-Zu viel Text, zu viele Abschnitte, zu viele visuelle Elemente. **Loesung:** Jeder Abschnitt muss eine Funktion im Conversion-Flow haben.
+### Information Overload
+Too much text, too many sections, too many visual elements. **Solution:** Every section must serve a function in the conversion flow.
 
-### Der versteckte CTA
-CTA farblich unauffaellig, zu klein oder erst nach langem Scrollen sichtbar. **Loesung:** CTA above the Fold UND nach jedem Abschnitt. Kontrastfarbe, ausreichende Groesse.
+### The Hidden CTA
+CTA visually inconspicuous, too small, or only visible after extensive scrolling. **Solution:** CTA above the fold AND after every section. Contrast color, sufficient size.
 
-### Die generische Headline
-"Willkommen" oder "Wir bieten Loesungen". Kein Nutzer fuehlt sich angesprochen. **Loesung:** Nutzen-orientierte Headline: "In 30 Tagen 50% mehr Leads".
+### The Generic Headline
+"Welcome" or "We offer solutions." No user feels addressed. **Solution:** Benefit-oriented headline: "50% more leads in 30 days."
 
-### Der kaputte Mobile-Funnel
-Desktop gut, Mobile unbenutzbar. 50%+ Traffic kann nicht konvertieren. **Loesung:** Mobile-First gestalten. CTA-Buttons mit Daumen erreichbar.
+### The Broken Mobile Funnel
+Great on desktop, unusable on mobile. 50%+ of traffic cannot convert. **Solution:** Design mobile-first. CTA buttons reachable by thumb.
 
-### A/B-Test ohne Hypothese
-Wahllos Varianten testen. Keine verwertbaren Erkenntnisse. **Loesung:** Jeder Test hat eine Hypothese: "Wenn wir X aendern, erwarten wir Y, weil Z."
+### A/B Test Without a Hypothesis
+Testing random variants. No actionable insights. **Solution:** Every test has a hypothesis: "If we change X, we expect Y, because Z."
 
-## Checkliste
+## Checklist
 
-- [ ] Genau ein Conversion-Ziel pro Seite definiert
-- [ ] Landingpage-Typ gewaehlt (Opt-in, Sales, Click-Through, etc.)
-- [ ] Above-the-Fold: Headline, Subheadline, Hero-Visual, CTA, Trust-Element
-- [ ] CTA-Button handlungsorientiert und kontrastreich
-- [ ] Navigation entfernt oder auf Logo + Legal reduziert
-- [ ] Formularfelder auf Minimum reduziert
-- [ ] Social Proof an mindestens 3 Stellen
-- [ ] FAQ-Sektion mit haeufigsten Einwaenden
-- [ ] Mobile-Version separat geprueft und optimiert
-- [ ] Anzeigen-Versprechen und Landingpage-Inhalt stimmen ueberein
-- [ ] Ladezeit unter 3 Sekunden
-- [ ] A/B-Test-Plan mit mindestens 1 Hypothese
-- [ ] Tracking und Conversion-Messung eingerichtet
+- [ ] Exactly one conversion goal defined per page
+- [ ] Landing page type selected (opt-in, sales, click-through, etc.)
+- [ ] Above the fold: headline, subheadline, hero visual, CTA, trust element
+- [ ] CTA button action-oriented and high-contrast
+- [ ] Navigation removed or reduced to logo + legal
+- [ ] Form fields reduced to minimum
+- [ ] Social proof in at least 3 locations
+- [ ] FAQ section addressing the most common objections
+- [ ] Mobile version separately reviewed and optimized
+- [ ] Ad promise and landing page content are aligned
+- [ ] Load time under 3 seconds
+- [ ] A/B test plan with at least 1 hypothesis
+- [ ] Tracking and conversion measurement configured
 
-## Querverweise
+## Cross-References
 
-- `customer-journey` -- Die Landingpage ist ein zentraler Touchpoint
-- `design-process` -- Landingpage-Erstellung folgt dem gleichen Prozess
-- `ai-design-workflow` -- KI kann Headlines, CTAs und Textvarianten generieren
-- `website-audit` -- Bestehende Landingpages gehoeren zum Audit-Scope
-- `usability` -- Formulare und Conversion-Optimierung
-- `ui-design` -- Visuelle Gestaltung der Conversion-Elemente
+- `customer-journey` — The landing page is a central touchpoint
+- `design-process` — Landing page creation follows the same process
+- `ai-design-workflow` — AI can generate headlines, CTAs, and copy variants
+- `website-audit` — Existing landing pages are part of the audit scope
+- `usability` — Forms and conversion optimization
+- `ui-design` — Visual design of conversion elements

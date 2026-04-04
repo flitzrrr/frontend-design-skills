@@ -1,90 +1,90 @@
-# UI Design -- Patterns (Referenz)
+# UI Design -- Patterns (Reference)
 
-## Hero-Section
+## Hero Section
 
-**Wann**: Startseiten, Landing Pages, Produktseiten.
+**When**: Homepages, landing pages, product pages.
 
-**Aufbau**:
-- Grossflaechiges Visual (Bild/Video/Illustration)
-- Praegnante Headline: maximal 7 Woerter
-- Subline mit Nutzenversprechen
-- Primaerer CTA-Button in Kontrastfarbe
+**Structure**:
+- Large-scale visual (image/video/illustration)
+- Concise headline: maximum 7 words
+- Subline with value proposition
+- Primary CTA button in a contrasting color
 
-**Regeln**:
-- Der Hero muss in unter 3 Sekunden kommunizieren, worum es geht
-- Kein zweiter gleichwertiger CTA im Hero-Bereich
-- Auf Mobile: Visual und Text vertikal stapeln
+**Rules**:
+- The hero must communicate the core message within 3 seconds
+- No second equally weighted CTA in the hero area
+- On mobile: stack visual and text vertically
 
-## Card-Layout (Bento Grid)
+## Card Layout (Bento Grid)
 
-**Wann**: Feature-Uebersichten, Portfolios, Blog-Listen, Dashboards.
+**When**: Feature overviews, portfolios, blog listings, dashboards.
 
-**Aufbau**:
-- Modulare Karten in einem Grid
-- Jede Karte: abgeschlossene Informationseinheit mit optionalem Bild, Titel, Kurztext und CTA
-- Karten koennen unterschiedliche Groessen haben (Bento-Stil) fuer visuelle Dynamik
+**Structure**:
+- Modular cards in a grid
+- Each card: self-contained information unit with optional image, title, short text, and CTA
+- Cards can have different sizes (bento style) for visual dynamism
 
-**Regeln**:
-- Max. 6-9 Karten im initialen Viewport auf Desktop
-- Max. 2-3 Karten auf Mobile
-- Konsistente Innenabstaende und Kartenhoehe innerhalb einer Reihe
+**Rules**:
+- Max. 6-9 cards in the initial viewport on desktop
+- Max. 2-3 cards on mobile
+- Consistent inner padding and card height within a row
 
-## Split-Screen
+## Split Screen
 
-**Wann**: Produkt-Darstellung, Vergleiche, Storytelling.
+**When**: Product showcases, comparisons, storytelling.
 
-**Aufbau**:
-- Zwei gleichwertige Haelften: eine visuell (Bild/Video), eine textlich
-- Auf Mobile untereinander stapeln
-- Abwechselnde Seiten (Bild links/rechts) fuer Rhythmus bei mehreren Sektionen
+**Structure**:
+- Two equally weighted halves: one visual (image/video), one textual
+- Stack vertically on mobile
+- Alternate sides (image left/right) for rhythm across multiple sections
 
-## Sticky-Navigation
+## Sticky Navigation
 
-**Wann**: Lange Seiten mit mehreren Sektionen.
+**When**: Long pages with multiple sections.
 
-**Aufbau**:
-- Header oder Sub-Navigation bleibt beim Scrollen sichtbar
-- Aktiver Bereich wird markiert
-- Max. Hoehe 64px, um Inhaltsflaeche nicht zu beschneiden
-- Auf Mobile: kompakte Version oder Hamburger-Menue
+**Structure**:
+- Header or sub-navigation remains visible on scroll
+- Active section is highlighted
+- Max. height 64px to avoid encroaching on content area
+- On mobile: compact version or hamburger menu
 
-## Modale & Overlays
+## Modals & Overlays
 
-**Wann**: Bestaetigung kritischer Aktionen, Detail-Ansichten, Formulare.
+**When**: Confirming critical actions, detail views, forms.
 
-**Aufbau**:
-- Zentriertes Overlay mit abgedunkeltem Hintergrund
-- Klarer Schliessen-Button (X oben rechts)
-- Fokus-Trap fuer Barrierefreiheit
-- Escape-Taste schliesst das Modal
-- Fokus kehrt nach Schliessen zum Ausloeser-Element zurueck
+**Structure**:
+- Centered overlay with a dimmed background
+- Clear close button (X top right)
+- Focus trap for accessibility
+- Escape key closes the modal
+- Focus returns to the triggering element after closing
 
-## Styleguide-Aufbau
+## Styleguide Structure
 
-Ein UI-Styleguide definiert mindestens:
-- **Farben**: Primaer, Sekundaer, Akzent, Neutrale, Semantische (Erfolg, Warnung, Fehler)
-- **Typografie**: Schriftfamilien, Groessen-Skala, Gewichte, Zeilenhoehen
-- **Icons**: Stil (Outline/Filled/Duotone), Groessen, Konsistenz
-- **Buttons**: Primaer, Sekundaer, Tertiaer, Ghost -- jeweils mit allen Zustaenden
-- **Spacing**: 8px-Grid-Werte als Token-System
-- **Formen**: Border-Radius, Schatten, Trennlinien
+A UI styleguide defines at minimum:
+- **Colors**: Primary, secondary, accent, neutrals, semantic (success, warning, error)
+- **Typography**: Font families, size scale, weights, line heights
+- **Icons**: Style (outline/filled/duotone), sizes, consistency
+- **Buttons**: Primary, secondary, tertiary, ghost -- each with all states
+- **Spacing**: 8px grid values as a token system
+- **Shapes**: Border radius, shadows, dividers
 
 ## Design Tokens
 
-Zwei-Ebenen-System:
+Two-tier system:
 
-**Primitive Tokens** (Rohwerte):
+**Primitive Tokens** (raw values):
 ```
 --blue-500: #3B82F6
 --gray-100: #F3F4F6
 --spacing-4: 32px
 ```
 
-**Semantische Tokens** (Bedeutung):
+**Semantic Tokens** (meaning):
 ```
 --color-primary: var(--blue-500)
 --color-bg-surface: var(--gray-100)
 --spacing-section: var(--spacing-4)
 ```
 
-Regel: In Komponenten-CSS ausschliesslich semantische Tokens verwenden.
+Rule: Use exclusively semantic tokens in component CSS.

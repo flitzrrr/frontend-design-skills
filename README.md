@@ -80,10 +80,10 @@ ln -sf $(pwd)/skills-src/* ~/.config/opencode/skills/   # OpenCode
 | Core Design | `ui-design`, `ux-design` | Layout, grids, visual hierarchy, IA, interaction patterns |
 | Detail | `web-typography`, `color-theory`, `accessibility` | Font pairing, 60-30-10 rule, WCAG, BFSG compliance |
 | Implementation | `responsive-design`, `navigation-design`, `usability`, `images-media`, `branding-identity` | Mobile-first, menu patterns, forms, SVG, brand strategy |
-| Strategy | `customer-journey`, `design-process`, `ai-design-workflow`, `landing-pages`, `website-audit` | Personas, briefing, KI-workflow, conversion, relaunch |
+| Strategy | `customer-journey`, `design-process`, `ai-design-workflow`, `landing-pages`, `website-audit` | Personas, briefing, AI workflow, conversion, relaunch |
 | Trends & Patterns | `design-trends`, `ui-patterns`, `visual-direction`, `component-patterns`, `agent-ui-design` | Award-winning patterns, Mobbin, Dribbble/Behance, 21st.dev |
 
-All skills are written in **German** (matching source material). Frontmatter names and descriptions are in English (per [Agent Skills spec](https://agentskills.io)).
+All skills follow the [Agent Skills spec](https://agentskills.io) format (YAML frontmatter + Markdown body).
 
 ---
 
@@ -91,7 +91,7 @@ All skills are written in **German** (matching source material). Frontmatter nam
 
 | Tier | Source | Pages | Focus |
 | --- | --- | ---: | --- |
-| 1 (deep) | [webdesign-journal.de](https://www.webdesign-journal.de/) | 30 | UI/UX, typography, color, accessibility, branding, KI |
+| 1 (deep) | [webdesign-journal.de](https://www.webdesign-journal.de/) | 30 | UI/UX, typography, color, accessibility, branding, AI |
 | 1 (deep) | [21st.dev](https://21st.dev/) | 39 | Component patterns, Agents SDK, chat UI |
 | 2 (awards) | [Awwwards](https://www.awwwards.com/) | ~200 | Award-winning sites + their content |
 | 2 (awards) | [CSS Design Awards](https://www.cssdesignawards.com/) | 80 | Website of the Day winners |
@@ -104,7 +104,7 @@ All skills are written in **German** (matching source material). Frontmatter nam
 | 4 (community) | [Behance](https://www.behance.net/) | 20 | Trending projects |
 | 4 (community) | [Mobbin](https://mobbin.com/) | 6 | Real app UI patterns (public) |
 
-**809 pages** across 12 sources, synthesized into a **19-domain Enterprise Design Specification** (3,289 lines).
+**809 pages** across 12 sources, synthesized into a **19-domain Enterprise Design Specification** (3,409 lines).
 
 ---
 
@@ -189,6 +189,7 @@ frontend-design-skills/
   scripts/                  Build and automation
     build-skills.py         Canonical -> tool-specific outputs
     validate-skills.py      Agent Skills spec validation
+    update-counts.js        Dynamic README badge management
     scrape.py               Tiered source scraper
     diff-content.py         Content change detection
     evolve.py               Evolution pipeline orchestrator

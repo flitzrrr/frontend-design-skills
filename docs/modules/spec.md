@@ -9,7 +9,7 @@ version: 1
 
 ## Purpose
 
-The `spec/` directory contains the Enterprise Design Specification -- a comprehensive, German-language design knowledge base synthesized from 12 curated web design sources (809 pages, 8.1 MB). It serves as the single source of truth for AI agents building frontends, reviewing designs, or advising on UX/UI decisions. The specification is structured into 19 domains, each covering a distinct aspect of web design.
+The `spec/` directory contains the Enterprise Design Specification -- a comprehensive, English-language design knowledge base synthesized from 12 curated web design sources (809 pages, 8.1 MB). It serves as the single source of truth for AI agents building frontends, reviewing designs, or advising on UX/UI decisions. The specification is structured into 19 domains, each covering a distinct aspect of web design.
 
 ## Key Symbols
 

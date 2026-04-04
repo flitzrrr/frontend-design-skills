@@ -1,52 +1,52 @@
-# UI-Patterns: Pattern-Referenz
+# UI-Patterns: Pattern Reference
 
-> Detaillierte Beschreibungen bewaehrter UI-Patterns.
+> Detailed descriptions of proven UI patterns.
 
-## Feature-Showcase mit Tabs
+## Feature Showcase with Tabs
 
-**Wann:** SaaS-Landing-Pages mit mehreren Kernfeatures.
-**Was:** Horizontale Tab-Leiste, darunter wechselnder Content (Bild + Text). Jeder Tab zeigt ein Feature.
-**Referenz:** Dribbble-Designs, Behance-Projekte -- dominantes SaaS-Pattern.
+**When:** SaaS landing pages with multiple core features.
+**What:** Horizontal tab bar with alternating content below (image + text). Each tab showcases one feature.
+**Reference:** Dribbble designs, Behance projects -- dominant SaaS pattern.
 
-## Sticky-Section mit Scroll-Wechsel
+## Sticky Section with Scroll Swap
 
-**Wann:** Produkt-Erklaerungen mit mehreren Aspekten.
-**Was:** Linke Spalte bleibt sticky, rechte Spalte scrollt und wechselt Inhalte.
-**Referenz:** Apple-inspiriert, auf Godly und Awwwards verbreitet.
+**When:** Product explanations with multiple aspects.
+**What:** Left column remains sticky, right column scrolls and swaps content.
+**Reference:** Apple-inspired, widely seen on Godly and Awwwards.
 
-## Marquee-Social-Proof
+## Marquee Social Proof
 
-**Wann:** B2B-SaaS, Plattformen mit bekannten Kunden.
-**Was:** Horizontal auto-scrollende Logo-Reihe. Endlos-Loop ohne sichtbaren Anfang/Ende.
-**Umsetzung:** CSS-only mit `animation: translateX` oder Framer Motion.
+**When:** B2B SaaS, platforms with well-known customers.
+**What:** Horizontally auto-scrolling logo row. Infinite loop with no visible start/end.
+**Implementation:** CSS-only with `animation: translateX` or Framer Motion.
 
 ## Command Palette
 
-**Wann:** Power-User-Tools, Developer-Produkte, Dashboards.
-**Was:** Cmd+K oeffnet Suchfeld mit Fuzzy-Matching.
-**Referenz:** Reflect, Linear, Notion (alle Godly-featured).
+**When:** Power user tools, developer products, dashboards.
+**What:** Cmd+K opens a search field with fuzzy matching.
+**Reference:** Reflect, Linear, Notion (all Godly-featured).
 
-## Mega-Footer als Conversion-Zone
+## Mega-Footer as Conversion Zone
 
-**Wann:** SaaS-Produkte, letzte Conversion-Chance vor Verlassen.
-**Was:** Footer-Bereich beginnt mit grossem CTA-Block ("Bereit zu starten?"), gefolgt von klassischem Footer mit Links.
+**When:** SaaS products, last conversion opportunity before users leave.
+**What:** Footer area begins with a large CTA block ("Ready to get started?"), followed by a classic footer with links.
 
-## Comparison-Table
+## Comparison Table
 
-**Wann:** Produkte, die sich von Wettbewerbern differenzieren.
-**Was:** Spaltenvergleich mit Haekchen/Kreuzen. Eigenes Produkt hervorgehoben.
-**Referenz:** Lapa Ninja SaaS-Landing-Pages.
+**When:** Products differentiating from competitors.
+**What:** Column comparison with checkmarks/crosses. Own product highlighted.
+**Reference:** Lapa Ninja SaaS landing pages.
 
-## Onboarding-Wizard
+## Onboarding Wizard
 
-**Wann:** Komplexe Produkte mit Setup-Prozess.
-**Was:** Mehrstufiger, gefuehrter Prozess mit Fortschrittsbalken. Maximal 5 Schritte.
-**Referenz:** Dribbble-Dashboard-Designs.
+**When:** Complex products with a setup process.
+**What:** Multi-step guided process with progress bar. Maximum 5 steps.
+**Reference:** Dribbble dashboard designs.
 
-## Quellen
+## Sources
 
-- **SiteInspire** -- Agencies (2.185), Typographic (2.052), Portfolio (1.291)
-- **CSSDA WOTD** -- Maerz/April 2026 mit UI/UX/Innovation-Scores
-- **Godly** -- 80+ Featured Sites mit Style-Tags
-- **Lapa Ninja** -- 7.300+ Landing Pages, 15.000+ Screenshots
-- **CSS Winner** -- Design/Functionality/Usability/Content-Scoring
+- **SiteInspire** -- Agencies (2,185), Typographic (2,052), Portfolio (1,291)
+- **CSSDA WOTD** -- March/April 2026 with UI/UX/Innovation scores
+- **Godly** -- 80+ featured sites with style tags
+- **Lapa Ninja** -- 7,300+ landing pages, 15,000+ screenshots
+- **CSS Winner** -- Design/Functionality/Usability/Content scoring

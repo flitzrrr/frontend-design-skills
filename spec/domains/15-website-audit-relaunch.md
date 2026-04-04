@@ -1,214 +1,214 @@
-# Domain: Website-Audit & Relaunch
+# Domain: Website Audit & Relaunch
 
-> Systematische Analyse bestehender Websites, Relaunch-Planung, Performance-Optimierung und SEO-Grundlagen fuer den Neustart.
+> Systematic analysis of existing websites, relaunch planning, performance optimization, and SEO fundamentals for the relaunch.
 
-## Prinzipien
+## Principles
 
-1. **Analyse vor Aktion.** Kein Relaunch ohne gruendliche Analyse der bestehenden Website. Blinde Neuentwicklung wiederholt alte Fehler.
-2. **Relaunch ist nicht Redesign.** Ein Redesign poliert die Oberflaeche. Ein Relaunch ueberarbeitet Inhalte, Technik, Struktur UND Design ganzheitlich.
-3. **Daten statt Meinungen.** Entscheidungen basieren auf Analytics, Nutzer-Feedback und technischen Messungen -- nicht auf persoenlichen Vorlieben.
-4. **Besucher-Beduerfnisse treffen Unternehmensziele.** Ein erfolgreicher Relaunch schafft eine Synergie: Die neue Website bedient die Besucher besser UND unterstuetzt die Geschaeftsziele effektiver.
-5. **Nichts geht ohne Content-Strategie.** Die besten Layouts nuetzen nichts, wenn die Inhalte veraltet, irrelevant oder aus Unternehmensperspektive statt Nutzerperspektive geschrieben sind.
-6. **SEO-Kontinuitaet sichern.** Ein Relaunch, der bestehende Rankings zerstoert, ist ein teurer Rueckschritt. Weiterleitungen und SEO-Migration sind Pflicht.
-7. **Ein Relaunch ist kein Selbstzweck.** "Wir brauchen mal eine neue Website" ist kein Ziel. Konkrete, messbare Ziele muessen vor dem ersten Wireframe stehen.
+1. **Analysis before action.** No relaunch without a thorough analysis of the existing website. A blind rebuild repeats old mistakes.
+2. **Relaunch is not redesign.** A redesign polishes the surface. A relaunch overhauls content, technology, structure, AND design holistically.
+3. **Data over opinions.** Decisions are based on analytics, user feedback, and technical measurements -- not on personal preferences.
+4. **Visitor needs meet business goals.** A successful relaunch creates synergy: the new website serves visitors better AND supports business objectives more effectively.
+5. **Nothing works without a content strategy.** The best layouts are useless if the content is outdated, irrelevant, or written from a company perspective rather than a user perspective.
+6. **Ensure SEO continuity.** A relaunch that destroys existing rankings is an expensive setback. Redirects and SEO migration are mandatory.
+7. **A relaunch is not an end in itself.** "We need a new website" is not a goal. Concrete, measurable objectives must be established before the first wireframe.
 
-## Regeln
+## Rules
 
-### DO: Die 5 Analyse-Dimensionen systematisch abarbeiten
+### DO: Work through the 5 analysis dimensions systematically
 
-#### 1. Technische Analyse
-- Ladezeiten messen (Google PageSpeed Insights, GTmetrix).
-- Mobile Usability pruefen (verschiedene Geraete und Browser).
-- Broken Links identifizieren.
-- HTTPS, Sicherheitsheader und Datenschutz pruefen.
-- CMS-Version und Plugin-Aktualitaet bewerten.
+#### 1. Technical Analysis
+- Measure load times (Google PageSpeed Insights, GTmetrix).
+- Test mobile usability (various devices and browsers).
+- Identify broken links.
+- Check HTTPS, security headers, and data privacy compliance.
+- Evaluate CMS version and plugin currency.
 
-#### 2. Usability-Analyse
-- Navigationspfade auf Verstaendlichkeit pruefen.
-- Formulare auf allen Geraeten testen.
-- CTA-Sichtbarkeit und -Klarheit bewerten.
-- Suchfunktion (falls vorhanden) evaluieren.
-- Heuristiken nach Nielsen als Checkliste nutzen.
+#### 2. Usability Analysis
+- Review navigation paths for clarity.
+- Test forms on all devices.
+- Evaluate CTA visibility and clarity.
+- Assess search functionality (if present).
+- Use Nielsen's heuristics as a checklist.
 
-#### 3. Content-Analyse
-- Aktualitaet aller Inhalte pruefen.
-- Inhalte auf Nutzerrelevanz bewerten (nicht Unternehmensperspektive).
-- Content-Struktur: Zwischenueberschriften, Absaetze, visuelle Auflockerung.
-- Doppelungen und veraltete Seiten identifizieren.
-- Content-Luecken aufdecken (was suchen Nutzer, was fehlt?).
+#### 3. Content Analysis
+- Review the currency of all content.
+- Evaluate content for user relevance (not company perspective).
+- Content structure: subheadings, paragraphs, visual relief.
+- Identify duplicates and outdated pages.
+- Uncover content gaps (what are users looking for that is missing?).
 
-#### 4. SEO-Analyse
-- Keyword-Rankings fuer wichtige Begriffe dokumentieren.
-- Meta-Titel und Meta-Beschreibungen pruefen (vorhanden, einzigartig, optimiert).
-- Interne Verlinkung bewerten.
-- Crawling-Fehler aus der Google Search Console auswerten.
-- Backlink-Profil sichten.
+#### 4. SEO Analysis
+- Document keyword rankings for important terms.
+- Check meta titles and meta descriptions (present, unique, optimized).
+- Evaluate internal linking.
+- Analyze crawl errors from Google Search Console.
+- Review the backlink profile.
 
-#### 5. Conversion-Analyse
-- Conversion-Ziele definieren und aktuelle Raten messen.
-- Nutzerfluss in Analytics analysieren (wo steigen Nutzer aus?).
-- Warenkorb-Abbruchraten oder Formular-Abbruchraten messen.
-- Heatmaps und Session-Recordings auswerten (falls verfuegbar).
+#### 5. Conversion Analysis
+- Define conversion goals and measure current rates.
+- Analyze user flow in analytics (where do users drop off?).
+- Measure cart abandonment rates or form abandonment rates.
+- Evaluate heatmaps and session recordings (if available).
 
-### DO: Vor dem Relaunch intern klaeren
-- **Zeitrahmen:** Wann soll die neue Website online gehen?
-- **Budget:** Was steht realistisch zur Verfuegung?
-- **Ansprechpartner:** Wer entscheidet, wer liefert Inhalte?
-- **Hosting und Zugaenge:** Wo liegt die aktuelle Website, wer hat die Passwoerter?
-- **Interne Kapazitaeten:** Kann das Team am Relaunch mitarbeiten (Content, Feedback-Runden)?
+### DO: Clarify internally before the relaunch
+- **Timeline:** When should the new website go live?
+- **Budget:** What is realistically available?
+- **Point of Contact:** Who makes decisions, who delivers content?
+- **Hosting and Access:** Where is the current website hosted, who has the credentials?
+- **Internal Capacity:** Can the team actively participate in the relaunch (content, feedback rounds)?
 
-### DO: Content-Audit vor dem Relaunch durchfuehren
-- Inventur aller bestehenden Inhalte (Texte, Bilder, Downloads, Videos).
-- Kategorisierung: Behalten / Ueberarbeiten / Loeschen / Neu erstellen.
-- Kriterien: Aktualitaet, Relevanz fuer Zielgruppe, SEO-Performance, Qualitaet.
-- Vorhandene Inhalte aus anderen Kanaelen (Broschueren, Praesentationen) sichten.
+### DO: Conduct a content audit before the relaunch
+- Inventory of all existing content (text, images, downloads, videos).
+- Categorization: Keep / Revise / Delete / Create new.
+- Criteria: Currency, relevance to target audience, SEO performance, quality.
+- Review existing content from other channels (brochures, presentations).
 
-### DO: Wettbewerbsanalyse durchfuehren
-- Mindestens 3-5 direkte Konkurrenten analysieren.
-- Bewertungskriterien: Design, Inhalte, Funktionen, Seitenstruktur, SEO-Sichtbarkeit.
-- Auch branchenfremde Best-Practice-Websites als Inspiration heranziehen.
-- Dokumentiere: Was machen andere besser? Wo liegen Luecken, die wir besetzen koennen?
+### DO: Conduct a competitive analysis
+- Analyze at least 3-5 direct competitors.
+- Evaluation criteria: design, content, functionality, site structure, SEO visibility.
+- Also draw on cross-industry best-practice websites for inspiration.
+- Document: What do others do better? Where are gaps we can fill?
 
-### DO: SEO-Migration planen
-- Alle bestehenden URLs dokumentieren.
-- 301-Weiterleitungen fuer jede URL erstellen, die sich aendert.
-- Bestehende Rankings und Backlinks schuetzen.
-- Google Search Console nach dem Launch ueberwachen.
-- Sitemap und robots.txt aktualisieren.
+### DO: Plan the SEO migration
+- Document all existing URLs.
+- Create 301 redirects for every URL that changes.
+- Protect existing rankings and backlinks.
+- Monitor Google Search Console after launch.
+- Update sitemap and robots.txt.
 
-### DO: Relaunch-Ziele messbar definieren
-Beispiele fuer messbare Ziele:
-- Ladezeit unter 3 Sekunden auf Mobile.
-- 20% mehr organischer Traffic in 6 Monaten.
-- Verdopplung der Newsletter-Anmeldungen.
-- Reduktion der Bounce-Rate um 15%.
-- Erhoehung der Verweildauer um 30%.
+### DO: Define measurable relaunch goals
+Examples of measurable goals:
+- Load time under 3 seconds on mobile.
+- 20% more organic traffic within 6 months.
+- Double the newsletter signups.
+- Reduce bounce rate by 15%.
+- Increase time on site by 30%.
 
-### DON'T: Alles neu machen wollen
-- Nicht alles an der alten Website ist schlecht. Identifiziere, was funktioniert, und uebernimm es.
-- Seiten mit guten Rankings und hohem Traffic besonders behutsam migrieren.
+### DON'T: Try to rebuild everything from scratch
+- Not everything about the old website is bad. Identify what works and carry it over.
+- Migrate pages with strong rankings and high traffic with particular care.
 
-### DON'T: Den Relaunch ohne Testphase launchen
-- Jede neue Website muss vor dem Go-Live getestet werden: Funktional, visuell, auf verschiedenen Geraeten, SEO-technisch.
-- Einen Soft-Launch mit begrenztem Nutzerkreis erwaegen.
+### DON'T: Launch the relaunch without a testing phase
+- Every new website must be tested before go-live: functional, visual, cross-device, and SEO.
+- Consider a soft launch with a limited user group.
 
-### DON'T: SEO-Weiterleitungen vergessen
-- Jede alte URL, die nicht mehr existiert, braucht eine 301-Weiterleitung.
-- Vergessene Weiterleitungen = verlorene Rankings = verlorener Traffic.
+### DON'T: Forget SEO redirects
+- Every old URL that no longer exists needs a 301 redirect.
+- Forgotten redirects = lost rankings = lost traffic.
 
-### DON'T: Nach dem Launch aufhoeren
-- Der Relaunch ist der Anfang, nicht das Ende. Monitoring, Optimierung und Content-Pflege sind Dauerthemen.
+### DON'T: Stop after launch
+- The relaunch is the beginning, not the end. Monitoring, optimization, and content maintenance are ongoing concerns.
 
 ## Patterns
 
-### Pattern: Relaunch-Ablauf (7 Phasen)
-**Wann:** Fuer jeden umfassenden Website-Relaunch.
-**Phasen:**
-1. **Analyse** -- Bestandsaufnahme der 5 Dimensionen (s.o.).
-2. **Strategie** -- Ziele definieren, Positionierung schaerfen, Content-Strategie entwickeln.
-3. **Konzept** -- Informationsarchitektur, Seitenstruktur, Wireframes.
-4. **Design** -- Visual Design auf Basis des Konzepts (siehe Domain 12).
-5. **Umsetzung** -- Entwicklung, Content-Einpflege, SEO-Setup.
-6. **Testing** -- QA, Cross-Browser, Mobile, Performance, SEO-Check.
-7. **Launch & Monitoring** -- Go-Live, Weiterleitungen pruefen, Analytics ueberwachen.
+### Pattern: Relaunch Process (7 Phases)
+**When:** For every comprehensive website relaunch.
+**Phases:**
+1. **Analysis** -- Assessment across the 5 dimensions (see above).
+2. **Strategy** -- Define goals, sharpen positioning, develop content strategy.
+3. **Concept** -- Information architecture, site structure, wireframes.
+4. **Design** -- Visual design based on the concept (see Domain 12).
+5. **Implementation** -- Development, content integration, SEO setup.
+6. **Testing** -- QA, cross-browser, mobile, performance, SEO check.
+7. **Launch & Monitoring** -- Go-live, verify redirects, monitor analytics.
 
-### Pattern: Quick-Audit (2-Stunden-Version)
-**Wann:** Fuer eine schnelle Ersteinschaetzung vor einem Angebot oder Beratungsgespraech.
-**Aufbau:**
-1. PageSpeed-Test (15 Min).
-2. Mobile-Check auf 3 Geraeten (15 Min).
-3. Navigation und Kernseiten durchklicken (30 Min).
-4. SEO-Schnellcheck: Meta-Daten, Ueberschriften-Hierarchie, Alt-Texte (30 Min).
-5. Conversion-Pfad testen: Vom Einstieg bis zur Kontaktaufnahme (15 Min).
-6. Ergebnis in 5-Punkte-Zusammenfassung dokumentieren (15 Min).
-**Ergebnis:** Fundierte Ersteinschaetzung mit konkreten Handlungsempfehlungen.
+### Pattern: Quick Audit (2-Hour Version)
+**When:** For a rapid initial assessment before a proposal or consultation.
+**Structure:**
+1. PageSpeed test (15 min).
+2. Mobile check on 3 devices (15 min).
+3. Click through navigation and key pages (30 min).
+4. SEO quick check: meta data, heading hierarchy, alt text (30 min).
+5. Test the conversion path: from entry to contact (15 min).
+6. Document results in a 5-point summary (15 min).
+**Result:** Well-founded initial assessment with concrete recommendations.
 
-### Pattern: Content-Migration-Matrix
-**Wann:** Wenn grosse Mengen bestehender Inhalte migriert werden muessen.
-**Aufbau:** Tabelle mit Spalten: Alte URL | Neue URL | Weiterleitung | Status (Behalten/Ueberarbeiten/Loeschen) | Verantwortlich | Deadline.
-**Ergebnis:** Ueberblick ueber den gesamten Content-Bestand und Migrationsstatus.
+### Pattern: Content Migration Matrix
+**When:** When large volumes of existing content must be migrated.
+**Structure:** Table with columns: Old URL | New URL | Redirect | Status (Keep/Revise/Delete) | Owner | Deadline.
+**Result:** Overview of the entire content inventory and migration status.
 
-### Pattern: Post-Launch-Monitoring (30-60-90 Tage)
-**Wann:** Direkt nach jedem Relaunch.
-**Aufbau:**
-- **Tag 1-7:** Taeglich: 404-Fehler, Crawling-Fehler, Weiterleitungen, Uptime.
-- **Tag 8-30:** Woechentlich: Rankings, Traffic, Conversion-Raten, Nutzer-Feedback.
-- **Tag 31-60:** Bi-weekly: Vergleich mit Pre-Launch-Baseline, Content-Performance.
-- **Tag 61-90:** Monatlich: ROI-Bewertung, Optimierungsmassnahmen priorisieren.
-**Ergebnis:** Fruehe Erkennung von Problemen, datenbasierte Optimierung.
+### Pattern: Post-Launch Monitoring (30-60-90 Days)
+**When:** Immediately after every relaunch.
+**Structure:**
+- **Days 1-7:** Daily: 404 errors, crawl errors, redirects, uptime.
+- **Days 8-30:** Weekly: rankings, traffic, conversion rates, user feedback.
+- **Days 31-60:** Biweekly: comparison with pre-launch baseline, content performance.
+- **Days 61-90:** Monthly: ROI assessment, prioritize optimization measures.
+**Result:** Early detection of issues, data-driven optimization.
 
-### Pattern: Stakeholder-Relaunch-Briefing
-**Wann:** Zu Beginn des Relaunch-Projekts.
-**Aufbau:** Ein-Seiter mit: Ist-Zustand (3 Saetze), Gruende fuer den Relaunch, Ziele (messbar), Budget, Zeitplan, Verantwortlichkeiten, Entscheidungsprozess.
-**Ergebnis:** Alle Beteiligten auf dem gleichen Stand, klare Erwartungen.
+### Pattern: Stakeholder Relaunch Briefing
+**When:** At the start of the relaunch project.
+**Structure:** One-pager with: current state (3 sentences), reasons for the relaunch, goals (measurable), budget, timeline, responsibilities, decision-making process.
+**Result:** All stakeholders aligned, clear expectations set.
 
 ## Anti-Patterns
 
-### Anti-Pattern: Der "Wir brauchen was Neues"-Relaunch
-**Problem:** Relaunch wird gestartet, weil die Website "alt aussieht", ohne konkrete Ziele.
-**Folge:** Viel Aufwand, kein messbarer Fortschritt, Frustration.
-**Loesung:** Mindestens 3 messbare Ziele definieren, bevor die erste Zeile Code oder das erste Wireframe entsteht.
+### Anti-Pattern: The "We Need Something New" Relaunch
+**Problem:** Relaunch is initiated because the website "looks outdated", without concrete goals.
+**Consequence:** Significant effort, no measurable progress, frustration.
+**Solution:** Define at least 3 measurable goals before the first line of code or the first wireframe is created.
 
-### Anti-Pattern: Der Tech-First-Relaunch
-**Problem:** Neues CMS wird eingefuehrt, alles andere wird "dann schon passen".
-**Folge:** Neue Technik, alte Inhalte, alte Probleme.
-**Loesung:** Technik ist Mittel zum Zweck. Zuerst Content-Strategie und Konzept, dann Technologieauswahl.
+### Anti-Pattern: The Tech-First Relaunch
+**Problem:** A new CMS is introduced; everything else will "work itself out".
+**Consequence:** New technology, old content, old problems.
+**Solution:** Technology is a means to an end. Content strategy and concept first, then technology selection.
 
-### Anti-Pattern: Die vergessene SEO-Migration
-**Problem:** Neue URL-Struktur, aber keine Weiterleitungen.
-**Folge:** Ranking-Verlust, Traffic-Einbruch, verlorene Backlinks. Erholung dauert Monate.
-**Loesung:** URL-Mapping erstellen, 301-Weiterleitungen konfigurieren, nach Launch pruefen.
+### Anti-Pattern: The Forgotten SEO Migration
+**Problem:** New URL structure but no redirects.
+**Consequence:** Ranking loss, traffic decline, lost backlinks. Recovery takes months.
+**Solution:** Create a URL mapping, configure 301 redirects, verify after launch.
 
-### Anti-Pattern: Der ewige Relaunch
-**Problem:** Projekt zieht sich ueber Monate, Scope waechst staendig, kein Ende in Sicht.
-**Folge:** Veraltete Inhalte gehen mit veralteter Website live, Budget explodiert.
-**Loesung:** Festen Scope und Zeitrahmen definieren. MVP-Ansatz: Erst die Kernseiten, dann iterativ erweitern.
+### Anti-Pattern: The Neverending Relaunch
+**Problem:** Project drags on for months, scope keeps growing, no end in sight.
+**Consequence:** Outdated content goes live with an outdated website, budget spirals.
+**Solution:** Define a fixed scope and timeline. MVP approach: launch the core pages first, then expand iteratively.
 
-### Anti-Pattern: Die Analyse-Paralyse
-**Problem:** Endlose Analyse, ohne jemals in die Umsetzung zu kommen.
-**Folge:** Ergebnisse veralten, Momentum geht verloren.
-**Loesung:** Analyse auf 2-4 Wochen begrenzen. Perfekte Daten gibt es nicht -- "gut genug" reicht fuer fundierte Entscheidungen.
+### Anti-Pattern: Analysis Paralysis
+**Problem:** Endless analysis without ever moving to implementation.
+**Consequence:** Results become stale, momentum is lost.
+**Solution:** Limit the analysis phase to 2-4 weeks. Perfect data does not exist -- "good enough" is sufficient for informed decisions.
 
-## Checkliste
+## Checklist
 
-### Vor dem Relaunch
-- [ ] Technische Analyse abgeschlossen (PageSpeed, Mobile, Security)
-- [ ] Usability-Analyse durchgefuehrt
-- [ ] Content-Audit mit Behalten/Ueberarbeiten/Loeschen-Kategorisierung
-- [ ] SEO-Analyse: Rankings, Meta-Daten, Backlinks dokumentiert
-- [ ] Conversion-Analyse: Aktuelle Raten als Baseline erfasst
-- [ ] Wettbewerbsanalyse mit 3-5 Konkurrenten
-- [ ] Messbare Relaunch-Ziele definiert
-- [ ] Interner Kick-off mit Ansprechpartner, Budget, Zeitplan
-- [ ] URL-Mapping fuer SEO-Migration erstellt
+### Before the Relaunch
+- [ ] Technical analysis completed (PageSpeed, mobile, security)
+- [ ] Usability analysis conducted
+- [ ] Content audit with keep/revise/delete categorization
+- [ ] SEO analysis: rankings, meta data, backlinks documented
+- [ ] Conversion analysis: current rates captured as baseline
+- [ ] Competitive analysis with 3-5 competitors
+- [ ] Measurable relaunch goals defined
+- [ ] Internal kickoff with point of contact, budget, timeline
+- [ ] URL mapping for SEO migration created
 
-### Waehrend des Relaunchs
-- [ ] Content-Strategie steht vor dem Design
-- [ ] Wireframes abgenommen, bevor Visual Design startet
-- [ ] Responsives Verhalten fuer alle Breakpoints definiert
-- [ ] 301-Weiterleitungen konfiguriert und getestet
-- [ ] Sitemap und robots.txt aktualisiert
-- [ ] Cross-Browser- und Cross-Device-Testing durchgefuehrt
-- [ ] Performance-Budget eingehalten (Ladezeit < 3 Sek.)
-- [ ] Accessibility-Grundlagen geprueft
+### During the Relaunch
+- [ ] Content strategy established before design begins
+- [ ] Wireframes approved before visual design starts
+- [ ] Responsive behavior defined for all breakpoints
+- [ ] 301 redirects configured and tested
+- [ ] Sitemap and robots.txt updated
+- [ ] Cross-browser and cross-device testing conducted
+- [ ] Performance budget met (load time < 3 sec.)
+- [ ] Accessibility fundamentals verified
 
-### Nach dem Relaunch
-- [ ] 404-Fehler und Crawling-Probleme taeglich ueberwachen (Woche 1)
-- [ ] Weiterleitungen stichprobenartig pruefen
-- [ ] Google Search Console auf Indexierungsprobleme pruefen
-- [ ] Conversion-Raten gegen Baseline vergleichen (nach 30 Tagen)
-- [ ] Organischen Traffic gegen Baseline vergleichen (nach 60 Tagen)
-- [ ] Nutzer-Feedback sammeln und auswerten
-- [ ] Optimierungsmassnahmen fuer die naechsten 90 Tage priorisieren
+### After the Relaunch
+- [ ] 404 errors and crawl issues monitored daily (week 1)
+- [ ] Redirects spot-checked
+- [ ] Google Search Console reviewed for indexing issues
+- [ ] Conversion rates compared against baseline (after 30 days)
+- [ ] Organic traffic compared against baseline (after 60 days)
+- [ ] User feedback collected and analyzed
+- [ ] Optimization measures prioritized for the next 90 days
 
-## Querverweise
+## Cross-References
 
-- `11-customer-journey.md` -- Die Journey-Analyse ist zentraler Bestandteil des Audits.
-- `12-design-process.md` -- Der Relaunch folgt dem Designprozess ab Phase Konzeption.
-- `13-ai-design-workflow.md` -- KI-Tools koennen Teile der Analyse und Content-Migration beschleunigen.
-- `14-landing-pages.md` -- Bestehende Landingpages gehoeren zum Audit-Scope.
+- `11-customer-journey.md` -- Journey analysis is a central component of the audit.
+- `12-design-process.md` -- The relaunch follows the design process starting from the concept phase.
+- `13-ai-design-workflow.md` -- AI tools can accelerate parts of the analysis and content migration.
+- `14-landing-pages.md` -- Existing landing pages are part of the audit scope.
 
-## Quellen
+## Sources
 
 - WDJ: Website-Relaunch -- Der ultimative Leitfaden (webdesign-journal.de)
 - WDJ: Website-Analyse Schritt fuer Schritt (webdesign-journal.de)

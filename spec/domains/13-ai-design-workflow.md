@@ -1,153 +1,153 @@
-# Domain: KI-Design-Workflow
+# Domain: AI Design Workflow
 
-> Integration von KI-Tools in den Designprozess, Prompting fuer Designer, kreative KI-Nutzung und Grenzen der maschinellen Kreativitaet.
+> Integration of AI tools into the design process, prompting for designers, creative AI usage, and the limits of machine creativity.
 
-## Prinzipien
+## Principles
 
-1. **KI ist Assistent, nicht Autopilot.** Du behaeeltst die Kontrolle ueber Richtung, Entscheidungen und Qualitaet. KI beschleunigt Teilschritte, ersetzt aber weder Strategie noch Urteilsvermoegen.
-2. **Der Workflow entscheidet, nicht das Tool.** Wer KI ohne klaren Prozess einsetzt, bekommt zufaellige Ergebnisse. Definiere vorher, in welcher Phase KI hilft und in welcher nicht.
-3. **Prompting ist Briefing.** Die gleichen Prinzipien, die fuer ein gutes Kunden-Briefing gelten, gelten fuer die Kommunikation mit KI: Kontext, Rolle, Aufgabe, Format, Ton.
-4. **Kombinatorische Staerke, konzeptuelle Schwaeche.** KI interpoliert zwischen bekannten Mustern (kombinatorische Kreativitaet). Den bewussten Bruch mit Konventionen (konzeptuelle Kreativitaet) liefert der Mensch.
-5. **Transparenz gegenueber Kunden.** Kommuniziere offen, wo und wie KI im Projekt eingesetzt wird. Verschleierter KI-Einsatz schadet dem Vertrauen.
-6. **Jedes KI-Ergebnis ist ein Entwurf.** Kein KI-Output geht ungeprueft in die Produktion. Jedes Ergebnis durchlaeuft einen menschlichen Review.
+1. **AI is an assistant, not an autopilot.** You retain control over direction, decisions, and quality. AI accelerates individual steps but replaces neither strategy nor judgment.
+2. **The workflow decides, not the tool.** Those who deploy AI without a clear process get random results. Define in advance which phase AI supports and which it does not.
+3. **Prompting is briefing.** The same principles that apply to a good client briefing apply to communicating with AI: context, role, task, format, tone.
+4. **Combinatorial strength, conceptual weakness.** AI interpolates between known patterns (combinatorial creativity). The deliberate break with conventions (conceptual creativity) comes from humans.
+5. **Transparency toward clients.** Communicate openly where and how AI is used in a project. Concealed AI usage erodes trust.
+6. **Every AI output is a draft.** No AI output goes into production unchecked. Every result goes through a human review.
 
-## Regeln
+## Rules
 
-### DO: KI pro Designphase gezielt einsetzen
+### DO: Deploy AI purposefully per design phase
 
-| Phase | KI-Einsatz | Mensch entscheidet |
+| Phase | AI Application | Human Decides |
 |---|---|---|
-| Briefing | Briefing auf Luecken und Widersprueche analysieren, Fragen generieren | Welche Fragen relevant sind und gestellt werden |
-| Recherche | Branchenmuster beschreiben, Wettbewerbsueberblick liefern | Welche Erkenntnisse relevant sind |
-| Personas | Annahmen schaerfen, Plausibilitaet pruefen | Finale Persona-Definition |
-| Konzept/Ideenfindung | Moodboard-Varianten generieren, Kreativtechniken (SCAMPER) anwenden | Welche Richtung weiterverfolgt wird |
-| Visual Design | Farbpaletten vorschlagen, Schriftkombinationen generieren, Microcopy formulieren | Komposition, Konsistenz, finale Gestaltung |
-| Review | Kritische Einschaetzung einholen, Accessibility pruefen, Texte gegenlesen | Ob Feedback umgesetzt wird |
-| Handoff | Dokumentationsvorlagen generieren, Styleguide-Texte formulieren | Inhaltliche Korrektheit und Vollstaendigkeit |
+| Briefing | Analyze the briefing for gaps and contradictions, generate questions | Which questions are relevant and should be asked |
+| Research | Describe industry patterns, provide competitive overview | Which insights are relevant |
+| Personas | Sharpen assumptions, check plausibility | Final persona definition |
+| Concept/Ideation | Generate moodboard variants, apply creative techniques (SCAMPER) | Which direction to pursue |
+| Visual Design | Suggest color palettes, generate font combinations, draft microcopy | Composition, consistency, final design |
+| Review | Obtain critical assessment, check accessibility, proofread copy | Whether feedback is implemented |
+| Handoff | Generate documentation templates, draft style guide text | Content accuracy and completeness |
 
-### DO: Den Prompt wie ein Briefing strukturieren
-Ein effektiver Prompt enthaelt 5 Elemente:
-1. **Rolle:** Wer soll die KI sein? ("Du bist ein erfahrener UX-Designer...")
-2. **Kontext:** Was ist die Ausgangslage? (Projekt, Branche, Zielgruppe)
-3. **Aufgabe:** Was genau soll getan werden? (praezise, eine Aufgabe pro Prompt)
-4. **Format:** In welcher Form soll das Ergebnis kommen? (Liste, Tabelle, Fliesstext)
-5. **Constraints:** Was soll NICHT passieren? (Einschraenkungen, Stil-Vorgaben)
+### DO: Structure the prompt like a briefing
+An effective prompt contains 5 elements:
+1. **Role:** Who should the AI be? ("You are an experienced UX designer...")
+2. **Context:** What is the situation? (Project, industry, target audience)
+3. **Task:** What exactly should be done? (precise, one task per prompt)
+4. **Format:** In what form should the result be delivered? (list, table, prose)
+5. **Constraints:** What should NOT happen? (restrictions, style guidelines)
 
-### DO: Iterativ prompten statt One-Shot
-- Beginne mit einem groben Prompt, bewerte das Ergebnis, verfeinere.
-- Nutze Follow-up-Prompts: "Mach es formeller", "Reduziere auf 3 Varianten", "Begruende deine Wahl".
-- Kette von Prompts > ein perfekter Prompt.
+### DO: Prompt iteratively instead of one-shot
+- Start with a rough prompt, evaluate the result, refine.
+- Use follow-up prompts: "Make it more formal", "Reduce to 3 variants", "Justify your choice".
+- A chain of prompts > one perfect prompt.
 
-### DO: KI als Sparringspartner im Review nutzen
-- Beschreibe ein fertiges Design in Worten und bitte um kritische Einschaetzung.
-- Frage nach: Missverstaendnissen, unklaren Elementen, Zugangsbarrieren, fehlenden Informationen.
-- Das Formulieren der Beschreibung allein deckt oft Schwaechen auf.
+### DO: Use AI as a sparring partner during review
+- Describe a finished design in words and request a critical assessment.
+- Ask about: misunderstandings, unclear elements, barriers to access, missing information.
+- The act of formulating the description alone often reveals weaknesses.
 
-### DO: KI-generierte Bilder kontextabhaengig bewerten
-- **Geeignet:** Abstrakte Hintergruende, generische Illustrationen, Konzeptvisualisierungen, Praesentationen.
-- **Ungeeignet:** Authentische Unternehmensfotos, Portraets, markenspezifische Bildsprache.
-- Kommuniziere dem Kunden klar, was Platzhalter und was finales Material ist.
+### DO: Evaluate AI-generated images based on context
+- **Suitable:** Abstract backgrounds, generic illustrations, concept visualizations, presentations.
+- **Unsuitable:** Authentic company photography, portraits, brand-specific imagery.
+- Clearly communicate to the client what is placeholder material and what is final.
 
-### DON'T: KI als Notloesung bei Ideenlosigkeit einsetzen
-- Wenn alle KI-generierten Varianten generisch wirken, liegt das Problem nicht an der KI, sondern am fehlenden Konzept.
-- Geh zurueck zur Strategiephase und schaerfe die Richtung, bevor du weiter generierst.
+### DON'T: Use AI as a last resort when out of ideas
+- If all AI-generated variants feel generic, the problem is not the AI but the missing concept.
+- Go back to the strategy phase and sharpen the direction before generating further.
 
-### DON'T: KI-Output ohne Kontextpruefung uebernehmen
-- KI kennt keine Unternehmensgeschichte, keinen Marktkontext und kein gewuenschtes Kundengefuehl.
-- Jedes KI-Ergebnis muss gegen Briefing, Marke und Zielgruppe geprueft werden.
+### DON'T: Adopt AI output without contextual review
+- AI knows no company history, no market context, and no desired customer sentiment.
+- Every AI result must be checked against the briefing, brand, and target audience.
 
-### DON'T: Prompt-Recycling ueber Projekte hinweg
-- Gleiche Prompts in unterschiedlichen Projekten fuehren zu austauschbaren Ergebnissen.
-- Passe Prompts immer an den spezifischen Projektkontext an.
+### DON'T: Recycle prompts across projects
+- Identical prompts in different projects lead to interchangeable results.
+- Always adapt prompts to the specific project context.
 
-### DON'T: KI als Ersatz fuer Nutzertests verwenden
-- KI kann Hypothesen generieren, aber keine echten Nutzerreaktionen simulieren.
-- Usability-Tests mit realen Menschen bleiben Pflicht.
+### DON'T: Use AI as a substitute for user testing
+- AI can generate hypotheses but cannot simulate real user reactions.
+- Usability tests with real people remain mandatory.
 
 ## Patterns
 
-### Pattern: Briefing-Analyse-Prompt
-**Wann:** Zu Projektbeginn, nach Erhalt des Kundenbriefings.
-**Prompt-Struktur:** "Hier ist ein Projektbriefing fuer [Projekttyp]. Identifiziere offene Fragen, unklare Anforderungen und Punkte, die vor dem Start geklaert werden muessen."
-**Ergebnis:** Strukturierte Fragenliste fuer das naechste Kundengespraech.
+### Pattern: Briefing Analysis Prompt
+**When:** At project kickoff, after receiving the client briefing.
+**Prompt Structure:** "Here is a project briefing for [project type]. Identify open questions, unclear requirements, and points that need clarification before work begins."
+**Result:** Structured list of questions for the next client meeting.
 
-### Pattern: Moodboard-Divergenz
-**Wann:** Fruehe Konzeptphase, wenn visuelle Richtungen sondiert werden.
-**Vorgehen:**
-1. Generiere mit Bildgeneratoren (Midjourney, Firefly) 15-20 visuelle Varianten entlang unterschiedlicher Stimmungen.
-2. Kuratiere auf 2-3 Richtungen.
-3. Praesentiere als Entscheidungsgrundlage, nicht als Endergebnis.
-**Ergebnis:** Schnellere Positionierung, breiteres Spektrum an Optionen.
+### Pattern: Moodboard Divergence
+**When:** Early concept phase, when visual directions are being explored.
+**Approach:**
+1. Generate 15-20 visual variants using image generators (Midjourney, Firefly) along different moods.
+2. Curate down to 2-3 directions.
+3. Present as a basis for decision-making, not as a final result.
+**Result:** Faster positioning, broader spectrum of options.
 
-### Pattern: SCAMPER-Prompt-Kette
-**Wann:** Wenn eine bestehende Idee weiterentwickelt werden soll.
-**Vorgehen:** Bitte die KI, eine Idee durch jede SCAMPER-Linse zu betrachten: Substituieren, Kombinieren, Anpassen, Modifizieren, Anders verwenden, Eliminieren, Umkehren.
-**Ergebnis:** Unerwartete Variationen und neue Denkrichtungen.
+### Pattern: SCAMPER Prompt Chain
+**When:** When an existing idea needs to be developed further.
+**Approach:** Ask the AI to examine an idea through each SCAMPER lens: Substitute, Combine, Adapt, Modify, Put to other use, Eliminate, Reverse.
+**Result:** Unexpected variations and new directions of thinking.
 
-### Pattern: Copy-Refinement-Loop
-**Wann:** Fuer Microcopy, Button-Texte, Fehlermeldungen, Ueberschriften.
-**Vorgehen:**
-1. Beschreibe Kontext, Ton und Funktion des Elements.
-2. Lass 5 Varianten generieren.
-3. Waehle die beste, verfeinere in einem Follow-up.
-**Ergebnis:** Konsistente, durchdachte Texte ohne grossen Zeitaufwand.
+### Pattern: Copy Refinement Loop
+**When:** For microcopy, button labels, error messages, headlines.
+**Approach:**
+1. Describe the context, tone, and function of the element.
+2. Have 5 variants generated.
+3. Select the best one and refine in a follow-up.
+**Result:** Consistent, well-crafted copy without significant time investment.
 
-### Pattern: KI-Review-Session
-**Wann:** Nach Abschluss des Visual Designs, vor dem Handoff.
-**Vorgehen:**
-1. Beschreibe das Design detailliert in Worten (Struktur, Farbwahl, Typografie, Nutzerfluss).
-2. Bitte um kritische Einschaetzung bezueglich Klarheit, Zugaenglichkeit und Konsistenz.
-3. Nutze die Antwort als Checkliste fuer finale Anpassungen.
-**Ergebnis:** Frischer Blick auf das eigene Design, Aufdeckung blinder Flecken.
+### Pattern: AI Review Session
+**When:** After completing the visual design, before handoff.
+**Approach:**
+1. Describe the design in detail in words (structure, color choices, typography, user flow).
+2. Request a critical assessment regarding clarity, accessibility, and consistency.
+3. Use the response as a checklist for final adjustments.
+**Result:** Fresh perspective on your own design, uncovering blind spots.
 
-### Pattern: Dokumentations-Beschleuniger
-**Wann:** In der Handoff-Phase.
-**Vorgehen:** Beschreibe die Design-Entscheidungen und lass eine strukturierte Dokumentationsvorlage generieren (Abstaende, Farbsystem, Schrifthierarchie, Komponentenverhalten).
-**Ergebnis:** Grundgeruest der Dokumentation in Minuten statt Stunden.
+### Pattern: Documentation Accelerator
+**When:** During the handoff phase.
+**Approach:** Describe the design decisions and have a structured documentation template generated (spacing, color system, type hierarchy, component behavior).
+**Result:** Documentation framework in minutes instead of hours.
 
 ## Anti-Patterns
 
-### Anti-Pattern: Der KI-Einheitsbrei
-**Problem:** Alle Projekte sehen gleich aus, weil die gleichen KI-Tools mit aehnlichen Prompts genutzt werden.
-**Folge:** Austauschbare Designs ohne Differenzierung.
-**Loesung:** KI-Output immer als Rohstoff behandeln, nie als Endergebnis. Die eigene gestalterische Handschrift muss erkennbar bleiben.
+### Anti-Pattern: The AI Uniformity Trap
+**Problem:** All projects look the same because the same AI tools are used with similar prompts.
+**Consequence:** Interchangeable designs without differentiation.
+**Solution:** Always treat AI output as raw material, never as a final result. Your own design signature must remain recognizable.
 
-### Anti-Pattern: Der Prompt-Perfektionist
-**Problem:** Stundenlang am perfekten Prompt feilen, statt iterativ zu arbeiten.
-**Folge:** Zeitverlust, Frustration, kein besseres Ergebnis.
-**Loesung:** Starte mit einem 80%-Prompt und verfeinere in 2-3 Iterationen.
+### Anti-Pattern: The Prompt Perfectionist
+**Problem:** Spending hours crafting the perfect prompt instead of working iteratively.
+**Consequence:** Time wasted, frustration, no better outcome.
+**Solution:** Start with an 80% prompt and refine in 2-3 iterations.
 
-### Anti-Pattern: KI als Ausrede fuer fehlende Expertise
-**Problem:** "Das hat die KI so gemacht" als Begruendung fuer Designentscheidungen.
-**Folge:** Verlust von Fachkompetenz und Kundenvertrauen.
-**Loesung:** Jede Entscheidung muss vom Designer begruendet werden koennen, unabhaengig davon, ob KI beteiligt war.
+### Anti-Pattern: AI as an Excuse for Lacking Expertise
+**Problem:** "The AI did it that way" as justification for design decisions.
+**Consequence:** Loss of professional credibility and client trust.
+**Solution:** Every decision must be justifiable by the designer, regardless of whether AI was involved.
 
-### Anti-Pattern: Feature-Hype-Getriebener Einsatz
-**Problem:** Jedes neue KI-Feature sofort in den Workflow integrieren, ohne zu pruefen, ob es Mehrwert bringt.
-**Folge:** Unnoetiger Toolwechsel, Ablenkung, inkonsistente Prozesse.
-**Loesung:** Neue Features in einem Testprojekt evaluieren, bevor sie in den Produktionsprozess einfliessen.
+### Anti-Pattern: Feature-Hype-Driven Adoption
+**Problem:** Immediately integrating every new AI feature into the workflow without evaluating whether it adds value.
+**Consequence:** Unnecessary tool switching, distraction, inconsistent processes.
+**Solution:** Evaluate new features in a test project before incorporating them into the production workflow.
 
-## Checkliste
+## Checklist
 
-- [ ] KI-Einsatz pro Designphase explizit geplant (wo JA, wo NEIN)
-- [ ] Prompts enthalten Rolle, Kontext, Aufgabe, Format und Constraints
-- [ ] KI-generierte Inhalte sind als solche intern dokumentiert
-- [ ] Jeder KI-Output wurde gegen Briefing und Markenwerte geprueft
-- [ ] KI-generierte Bilder sind klar als Konzeptmaterial oder final gekennzeichnet
-- [ ] Kunde ist ueber KI-Einsatz informiert
-- [ ] KI-Review-Session vor dem Handoff durchgefuehrt
-- [ ] Usability-Tests mit echten Nutzern geplant (nicht durch KI ersetzt)
-- [ ] Design-Dokumentation mit KI-Unterstuetzung erstellt und manuell geprueft
-- [ ] Eigene gestalterische Handschrift im Endergebnis erkennbar
+- [ ] AI usage explicitly planned per design phase (where YES, where NO)
+- [ ] Prompts contain role, context, task, format, and constraints
+- [ ] AI-generated content is documented as such internally
+- [ ] Every AI output has been checked against the briefing and brand values
+- [ ] AI-generated images are clearly labeled as concept material or final
+- [ ] Client is informed about AI usage
+- [ ] AI review session conducted before handoff
+- [ ] Usability tests with real users planned (not replaced by AI)
+- [ ] Design documentation created with AI support and manually reviewed
+- [ ] Own design signature recognizable in the final result
 
-## Querverweise
+## Cross-References
 
-- `12-design-process.md` -- KI-Workflow ist eine Erweiterung, kein Ersatz fuer den Designprozess.
-- `11-customer-journey.md` -- KI kann Persona-Entwicklung und Touchpoint-Analyse beschleunigen.
-- `14-landing-pages.md` -- KI-generierte Texte und Bilder muessen auf Landing-Page-Standards geprueft werden.
-- `15-website-audit-relaunch.md` -- KI-Tools koennen bei der Analyse bestehender Websites unterstuetzen.
+- `12-design-process.md` -- The AI workflow is an extension, not a replacement for the design process.
+- `11-customer-journey.md` -- AI can accelerate persona development and touchpoint analysis.
+- `14-landing-pages.md` -- AI-generated text and images must be reviewed against landing page standards.
+- `15-website-audit-relaunch.md` -- AI tools can support the analysis of existing websites.
 
-## Quellen
+## Sources
 
 - WDJ: KI-Workflow fuer Designer (webdesign-journal.de)
 - WDJ: Prompting fuer Kreative (webdesign-journal.de)

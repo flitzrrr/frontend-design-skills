@@ -5,131 +5,131 @@ description: Proven, real-world UI interaction patterns from shipped products. C
 
 # UI-Patterns
 
-> Bewaehrte Interaktionsmuster aus ausgelieferten Produkten. Keine Theorie, sondern reale Patterns von preisgekroenten Sites und erfolgreichen Produkten.
+> Proven interaction patterns from shipped products. No theory -- real patterns from award-winning sites and successful products.
 
-## Anwendungsbereich
+## Scope
 
-Verwende diesen Skill wenn:
-- Du konkrete UI-Elemente gestaltest (Hero, Navigation, Karten, Formulare, Footer)
-- Du Landing-Pages strukturierst und Conversion-relevante Patterns brauchst
-- Du Pricing-Tabellen, Testimonials oder CTAs entwirfst
-- Du sicherstellen willst, dass deine Patterns bewaehrten Standards entsprechen
+Use this skill when:
+- You are designing concrete UI elements (hero, navigation, cards, forms, footer)
+- You are structuring landing pages and need conversion-relevant patterns
+- You are designing pricing tables, testimonials, or CTAs
+- You want to ensure your patterns meet established standards
 
-## Prinzipien
+## Principles
 
-### 1. Patterns folgen Erwartungen
-Nutzer haben mentale Modelle. Ein Hamburger-Menue oeffnet eine Navigation, ein Warenkorb-Icon fuehrt zum Checkout. Breche Erwartungen nur mit klarem Mehrwert.
+### 1. Patterns Follow Expectations
+Users have mental models. A hamburger menu opens navigation; a cart icon leads to checkout. Only break expectations with clear added value.
 
-### 2. Progressive Offenlegung
-Zeige nur, was im aktuellen Kontext relevant ist. Details auf Interaktion enthuellen, nicht alles gleichzeitig.
+### 2. Progressive Disclosure
+Show only what is relevant in the current context. Reveal details on interaction, not all at once.
 
-### 3. Ein primaerer CTA pro Viewport
-Jeder sichtbare Bereich hat genau eine Hauptaktion. Alles andere ist sekundaer oder tertiaer.
+### 3. One Primary CTA per Viewport
+Each visible area has exactly one primary action. Everything else is secondary or tertiary.
 
-### 4. Konsistenz ueber Kreativitaet
-Innerhalb eines Produkts muessen gleiche Aktionen gleich aussehen. Kreative Variation zwischen Produkten, Konsistenz innerhalb.
+### 4. Consistency over Creativity
+Within a product, identical actions must look identical. Creative variation between products, consistency within.
 
-### 5. Mobile-First ist Pflicht
-Patterns muessen auf 375px funktionieren, bevor sie auf 1440px erweitert werden.
+### 5. Mobile-First is Mandatory
+Patterns must work at 375px before they are extended to 1440px.
 
-## Regeln
+## Rules
 
-### Hero-Sektionen
-- **DO**: Eine der drei bewaehrten Hero-Varianten waehlen:
-  - **Statement Hero**: Grosse Headline + Subline + CTA. Kein Bild. Fuer SaaS/Tech.
-  - **Split Hero**: Text links, Visual rechts. Fuer Produkte mit visueller Erklaerung.
-  - **Immersive Hero**: Vollbild-Bild/Video mit Overlay-Text. Fuer Brands/Portfolios.
-- **DO**: CTA above-the-fold sichtbar halten.
-- **DO**: Klare visuelle Hierarchie: Headline > Subline > CTA > sekundaere Elemente.
-- **DON'T**: Slider/Karussells im Hero. Nachweislich niedrige Engagement-Raten.
-- **DON'T**: Mehr als 15 Woerter in der Hero-Headline.
-- **DON'T**: Auto-Play-Video mit Ton.
+### Hero Sections
+- **DO**: Choose one of the three proven hero variants:
+  - **Statement Hero**: Large headline + subline + CTA. No image. For SaaS/tech.
+  - **Split Hero**: Text left, visual right. For products with visual explanation.
+  - **Immersive Hero**: Full-screen image/video with overlay text. For brands/portfolios.
+- **DO**: Keep the CTA visible above the fold.
+- **DO**: Clear visual hierarchy: headline > subline > CTA > secondary elements.
+- **DON'T**: Sliders/carousels in the hero. Demonstrably low engagement rates.
+- **DON'T**: More than 15 words in the hero headline.
+- **DON'T**: Auto-play video with sound.
 
 ### Navigation
-- **DO**: Bewaehrte Navigationsform waehlen:
-  - **Sticky Top Bar**: Logo links, Links mitte/rechts, CTA rechts. Standard fuer SaaS.
-  - **Hamburger Overlay**: Vollbild-Navigation hinter Hamburger-Icon. Fuer Kreativ-Sites.
-  - **Minimal Header**: Nur Logo + Hamburger. Fuer immersive Erlebnisse.
-- **DO**: Auto-Hide bei Scroll nach unten, Einblenden bei Scroll nach oben.
-- **DO**: Aktive Seite in der Navigation visuell markieren.
-- **DON'T**: Mehr als 7 Hauptnavigationspunkte.
-- **DON'T**: Mega-Menues auf Mobil. Akkordeons stattdessen.
-- **DON'T**: Navigation ohne Skip-Link fuer Tastaturnutzer.
+- **DO**: Choose a proven navigation pattern:
+  - **Sticky Top Bar**: Logo left, links center/right, CTA right. Standard for SaaS.
+  - **Hamburger Overlay**: Full-screen navigation behind hamburger icon. For creative sites.
+  - **Minimal Header**: Logo + hamburger only. For immersive experiences.
+- **DO**: Auto-hide on scroll down, reveal on scroll up.
+- **DO**: Visually mark the active page in the navigation.
+- **DON'T**: More than 7 main navigation items.
+- **DON'T**: Mega menus on mobile. Use accordions instead.
+- **DON'T**: Navigation without a skip link for keyboard users.
 
-### Karten-Layouts
-- **DO**: Konsistente Kartenstruktur: Bild oben, Titel, Beschreibung, Meta, CTA unten.
-- **DO**: Gesamte Karte klickbar machen, nicht nur den CTA-Text.
-- **DO**: Hover-States: Schatten-Vertiefung, leichter Scale (1.02), Bild-Zoom oder Overlay.
-- **DON'T**: Karten ohne visuelle Grenze (Schatten, Border oder Hintergrundfarbe noetig).
-- **DON'T**: Unterschiedlich hohe Karten in einer Reihe (Ausnahme: bewusstes Masonry).
+### Card Layouts
+- **DO**: Consistent card structure: image top, title, description, meta, CTA bottom.
+- **DO**: Make the entire card clickable, not just the CTA text.
+- **DO**: Hover states: shadow deepening, slight scale (1.02), image zoom or overlay.
+- **DON'T**: Cards without a visual boundary (shadow, border, or background color required).
+- **DON'T**: Cards of varying height in a row (exception: intentional masonry).
 
-### Formulare
-- **DO**: Einspaltiges Layout -- hoehere Completion-Rates.
-- **DO**: Inline-Validierung bei Fokusverlust, nicht erst bei Submit.
-- **DO**: Labels ueber dem Input-Feld, nicht als Placeholder.
-- **DO**: Fehler direkt am betroffenen Feld, nicht in Sammel-Meldung.
-- **DON'T**: Mehr als 5 Felder pro sichtbarem Abschnitt.
-- **DON'T**: Captchas als Standard. Honeypot und Rate-Limiting zuerst.
+### Forms
+- **DO**: Single-column layout -- higher completion rates.
+- **DO**: Inline validation on blur, not only on submit.
+- **DO**: Labels above the input field, not as placeholders.
+- **DO**: Errors directly at the affected field, not in a summary message.
+- **DON'T**: More than 5 fields per visible section.
+- **DON'T**: Captchas by default. Use honeypot and rate limiting first.
 
 ### CTAs
-- **DO**: Gefuellte Buttons mit Kontrastfarbe fuer primaere CTAs.
-- **DO**: Aktionsorientierte Labels: "Jetzt starten", "Kostenlos testen", "Demo buchen".
-- **DO**: Visuelles Feedback: Hover-State, Loading-State, Success-State.
-- **DON'T**: Mehr als 2 CTAs nebeneinander.
-- **DON'T**: "Absenden" oder "Klick hier" als Button-Label.
+- **DO**: Filled buttons with contrasting color for primary CTAs.
+- **DO**: Action-oriented labels: "Get started", "Try for free", "Book a demo".
+- **DO**: Visual feedback: hover state, loading state, success state.
+- **DON'T**: More than 2 CTAs side by side.
+- **DON'T**: "Submit" or "Click here" as button labels.
 
-Weitere Regeln (Pricing, Testimonials, Footer): siehe `references/extended-rules.md`
+Additional rules (pricing, testimonials, footer): see `references/extended-rules.md`
 
 ## Patterns
 
-Detaillierte Pattern-Beschreibungen: siehe `references/patterns.md`
+Detailed pattern descriptions: see `references/patterns.md`
 
-| Pattern | Einsatz | Kern-Idee |
+| Pattern | Usage | Core Idea |
 |---|---|---|
-| Feature-Showcase Tabs | SaaS-Landing-Pages | Horizontale Tabs, wechselnder Content |
-| Sticky-Section Scroll | Produkt-Erklaerungen | Links sticky, rechts scrollt |
-| Marquee-Social-Proof | B2B-SaaS, Plattformen | Auto-scrollende Logo-Reihe |
-| Command Palette | Power-User-Tools, Dashboards | Cmd+K Fuzzy-Matching |
-| Mega-Footer Conversion | SaaS, letzte Conversion-Chance | CTA-Block + klassischer Footer |
-| Comparison-Table | Wettbewerbs-Differenzierung | Spaltenvergleich mit Haekchen/Kreuzen |
-| Onboarding-Wizard | Komplexe Produkte | Mehrstufiger Prozess, max. 5 Schritte |
+| Feature Showcase Tabs | SaaS landing pages | Horizontal tabs, alternating content |
+| Sticky-Section Scroll | Product explanations | Left sticky, right scrolls |
+| Marquee Social Proof | B2B SaaS, platforms | Auto-scrolling logo row |
+| Command Palette | Power user tools, dashboards | Cmd+K fuzzy matching |
+| Mega-Footer Conversion | SaaS, last conversion opportunity | CTA block + classic footer |
+| Comparison Table | Competitive differentiation | Column comparison with checkmarks/crosses |
+| Onboarding Wizard | Complex products | Multi-step process, max 5 steps |
 
 ## Anti-Patterns
 
-1. **Karussell als Hauptnavigation** -- Nutzer interagieren selten mit Slides nach dem ersten.
-2. **Infinite Scroll ohne Orientierung** -- Ohne Seitenende fehlt Abschluss. "Zurueck nach oben" ist Pflicht.
-3. **Modal auf Modal** -- Verschachtelte Modals verwirren. Maximal eine Ebene Overlay.
-4. **Versteckter Primaer-CTA** -- Wenn der wichtigste Button erst nach Scrollen sichtbar wird.
-5. **Toast-Notification-Flut** -- Mehr als eine gleichzeitig ist Rauschen. Queue mit Timeout.
-6. **Tooltip als einzige Erklaerung** -- Mobile hat kein Hover. Tooltips sind Ergaenzung, nicht Ersatz.
-7. **Fake-Chat-Widgets** -- Pop-ups, die Chat simulieren, aber nur Formulare sind.
-8. **Dropdown fuer weniger als 5 Optionen** -- Radio-Buttons oder Segmented-Controls sind schneller.
+1. **Carousel as primary navigation** -- Users rarely interact with slides beyond the first.
+2. **Infinite scroll without orientation** -- Without a page end, there is no closure. "Back to top" is mandatory.
+3. **Modal on modal** -- Nested modals confuse. Maximum one overlay layer.
+4. **Hidden primary CTA** -- When the most important button only becomes visible after scrolling.
+5. **Toast notification flood** -- More than one simultaneously is noise. Queue with timeout.
+6. **Tooltip as sole explanation** -- Mobile has no hover. Tooltips supplement, they do not replace.
+7. **Fake chat widgets** -- Pop-ups that simulate chat but are merely forms.
+8. **Dropdown for fewer than 5 options** -- Radio buttons or segmented controls are faster.
 
-## Checkliste
+## Checklist
 
-- [ ] Hero nutzt eine der drei bewaehrten Varianten (Statement, Split, Immersive)
-- [ ] Genau ein primaerer CTA pro Viewport sichtbar
-- [ ] Navigation hat maximal 7 Hauptpunkte
-- [ ] Aktive Seite in Navigation markiert
-- [ ] Alle Karten vollstaendig klickbar
-- [ ] Formulare einspaltig mit Labels ueber Feldern
-- [ ] Inline-Validierung bei Fokusverlust implementiert
-- [ ] Pricing zeigt 3 Optionen mit hervorgehobener Empfehlung
-- [ ] Testimonials mit echten Namen, Rollen und Fotos
-- [ ] Footer enthaelt Impressum und Datenschutz-Links
-- [ ] Mobile Navigation als eigenstaendiges Pattern
-- [ ] Skip-Link fuer Tastatur-Navigation vorhanden
-- [ ] Loading-States fuer alle asynchronen Aktionen
-- [ ] Error-States fuer Formulare und Datenladungen
-- [ ] Empty-States fuer Listen und Dashboards
+- [ ] Hero uses one of the three proven variants (statement, split, immersive)
+- [ ] Exactly one primary CTA visible per viewport
+- [ ] Navigation has a maximum of 7 main items
+- [ ] Active page marked in navigation
+- [ ] All cards fully clickable
+- [ ] Forms single-column with labels above fields
+- [ ] Inline validation on blur implemented
+- [ ] Pricing shows 3 options with highlighted recommendation
+- [ ] Testimonials with real names, roles, and photos
+- [ ] Footer contains legal notice and privacy policy links
+- [ ] Mobile navigation as an independent pattern
+- [ ] Skip link for keyboard navigation present
+- [ ] Loading states for all asynchronous actions
+- [ ] Error states for forms and data loading
+- [ ] Empty states for lists and dashboards
 
-## Querverweise
+## Cross-References
 
-- `design-trends` -- Uebergeordnete Trends, die diese Patterns praegen
-- `visual-direction` -- Visuelle Ausfuehrung der Patterns (Farben, Typo, Spacing)
-- `component-patterns` -- Technische Komponentenstruktur fuer diese Patterns
-- `agent-ui-design` -- KI-spezifische UI-Patterns
-- `navigation-design` -- Vertiefte Navigations-Patterns
-- `landing-pages` -- Landing-Page-spezifische Pattern-Anwendung
-- `responsive-design` -- Mobile-Varianten der Patterns
-- `accessibility` -- Barrierefreiheits-Anforderungen
+- `design-trends` -- Overarching trends that shape these patterns
+- `visual-direction` -- Visual execution of patterns (colors, typography, spacing)
+- `component-patterns` -- Technical component structure for these patterns
+- `agent-ui-design` -- AI-specific UI patterns
+- `navigation-design` -- In-depth navigation patterns
+- `landing-pages` -- Landing-page-specific pattern application
+- `responsive-design` -- Mobile variants of patterns
+- `accessibility` -- Accessibility requirements

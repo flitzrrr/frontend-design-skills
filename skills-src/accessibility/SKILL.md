@@ -1,186 +1,186 @@
 ---
 name: accessibility
-description: WCAG-Konformitaet, BFSG-Compliance, semantisches HTML, ARIA, Tastaturnavigation, Kontrast, Formulare und assistive Technologien. Definiert verbindliche Regeln fuer barrierefreie Web-Interfaces nach WCAG 2.1 AA.
+description: WCAG conformance, BFSG compliance, semantic HTML, ARIA, keyboard navigation, contrast, forms, and assistive technologies. Defines binding rules for accessible web interfaces per WCAG 2.1 AA.
 ---
 
-# Barrierefreiheit
+# Accessibility
 
-> Barrierefreie Web-Interfaces sind Pflicht -- rechtlich, ethisch und geschaeftlich.
+> Accessible web interfaces are mandatory -- legally, ethically, and commercially.
 
-## Anwendungsbereich
+## Scope
 
-Verwende diesen Skill wenn: Du HTML-Struktur und Semantik pruefst, ARIA-Attribute setzt, Tastaturnavigation implementierst, Kontraste pruefst, Formulare barrierefrei gestaltest, Medien zugaenglich machst, BFSG-Compliance sicherstellst, oder bestehende Interfaces auf Barrierefreiheit auditierst.
+Use this skill when: You are auditing HTML structure and semantics, setting ARIA attributes, implementing keyboard navigation, checking contrasts, designing accessible forms, making media accessible, ensuring BFSG compliance, or auditing existing interfaces for accessibility.
 
-## Prinzipien
+## Principles
 
-### 1. Barrierefreiheit ist Grundvoraussetzung -- keine Sonderfunktion
-Barrierefreies Design kommt ALLEN zugute. Situative Einschraenkungen (Sonnenlicht, laute Umgebung, eine Hand belegt) betreffen jeden.
+### 1. Accessibility Is a Baseline Requirement -- Not a Special Feature
+Accessible design benefits EVERYONE. Situational limitations (sunlight, noisy environments, one hand occupied) affect everyone.
 
-### 2. Von Anfang an -- nicht nachtraeglich
-Nachruesten ist 10x teurer und 10x schlechter. Barrierefreiheit gehoert in jede Phase: Konzept, Design, Entwicklung, Testing.
+### 2. From the Start -- Not Retrofitted
+Retrofitting is 10x more expensive and 10x worse. Accessibility belongs in every phase: concept, design, development, testing.
 
-### 3. Die vier POUR-Prinzipien sind verbindlich
-Wahrnehmbar (Perceivable), Bedienbar (Operable), Verstaendlich (Understandable), Robust (Robust).
+### 3. The Four POUR Principles Are Mandatory
+Perceivable, Operable, Understandable, Robust.
 
-### 4. Technik und Design muessen zusammenarbeiten
-Nicht nur Entwickler-Thema (HTML) und nicht nur Design-Thema (Kontraste). Beide Disziplinen synchron.
+### 4. Technology and Design Must Work Together
+Not just a developer concern (HTML) and not just a design concern (contrast). Both disciplines in sync.
 
-### 5. Rechtliche Pflicht (BFSG ab 28.06.2025)
-Das Barrierefreiheitsstaerkungsgesetz verpflichtet viele Unternehmen zur digitalen Barrierefreiheit. Es ist nicht optional.
+### 5. Legal Obligation (BFSG Effective June 28, 2025)
+The German Accessibility Reinforcement Act (BFSG) requires many companies to provide digital accessibility. It is not optional.
 
-## Regeln
+## Rules
 
-### Semantisches HTML
+### Semantic HTML
 
-- **DO**: Native Elemente fuer ihre Funktion: `<button>` fuer Aktionen, `<a>` fuer Navigation, `<nav>`, `<main>`, `<article>`.
-- **DO**: Logische Heading-Hierarchie: genau ein `<h1>` pro Seite. Keine Ebenen ueberspringen.
-- **DO**: Landmark-Elemente nutzen: `<header>`, `<nav>`, `<main>`, `<aside>`, `<footer>`.
-- **DON'T**: `<div>` oder `<span>` fuer interaktive Elemente. `<div onclick>` ist KEIN Button.
-- **DON'T**: Headings fuer Styling missbrauchen.
+- **DO**: Use native elements for their purpose: `<button>` for actions, `<a>` for navigation, `<nav>`, `<main>`, `<article>`.
+- **DO**: Maintain a logical heading hierarchy: exactly one `<h1>` per page. Do not skip levels.
+- **DO**: Use landmark elements: `<header>`, `<nav>`, `<main>`, `<aside>`, `<footer>`.
+- **DON'T**: Use `<div>` or `<span>` for interactive elements. `<div onclick>` is NOT a button.
+- **DON'T**: Misuse headings for styling.
 
-### ARIA-Attribute
+### ARIA Attributes
 
-- **DO**: ARIA nur wenn kein natives HTML-Element die Aufgabe erfuellt.
-- **DO**: `aria-label` auf interaktive Elemente ohne sichtbaren Text (Icon-Buttons).
-- **DO**: `aria-live="polite"` fuer dynamische Inhalte (Toast-Benachrichtigungen).
-- **DO**: `role="alert"` fuer Fehlermeldungen.
-- **DON'T**: Elemente mit ARIA ueberladen. Ueberfluessiges ARIA schadet.
-- **DON'T**: `aria-hidden="true"` auf sichtbaren, interaktiven Elementen.
+- **DO**: Use ARIA only when no native HTML element fulfills the purpose.
+- **DO**: Add `aria-label` to interactive elements without visible text (icon buttons).
+- **DO**: Use `aria-live="polite"` for dynamic content (toast notifications).
+- **DO**: Use `role="alert"` for error messages.
+- **DON'T**: Overload elements with ARIA. Redundant ARIA does harm.
+- **DON'T**: Set `aria-hidden="true"` on visible, interactive elements.
 
-### Tastaturnavigation
+### Keyboard Navigation
 
-- **DO**: ALLE interaktiven Elemente per Tastatur erreichbar (Tab, Enter, Space, Escape, Pfeiltasten).
-- **DO**: Sichtbare Fokus-Anzeige: min. 3:1 Kontrast, 2-3px Outline.
-- **DO**: Fokus-Trap in Modalen.
-- **DO**: Skip-to-Content-Link als erstes fokussierbares Element.
-- **DO**: Tab-Reihenfolge entspricht visueller Lesereihenfolge. `tabindex` nur 0 oder -1.
-- **DON'T**: `tabindex > 0` (bricht natuerliche Reihenfolge).
-- **DON'T**: `outline: none` ohne adaequaten Ersatz.
+- **DO**: Make ALL interactive elements reachable via keyboard (Tab, Enter, Space, Escape, Arrow keys).
+- **DO**: Provide a visible focus indicator: min. 3:1 contrast, 2-3px outline.
+- **DO**: Implement focus trap in modals.
+- **DO**: Include a skip-to-content link as the first focusable element.
+- **DO**: Ensure tab order matches the visual reading order. Use `tabindex` only with values 0 or -1.
+- **DON'T**: Use `tabindex > 0` (breaks natural order).
+- **DON'T**: Set `outline: none` without an adequate replacement.
 
-### Kontrast & Farben
+### Contrast & Colors
 
-- **DO**: Normaler Text: min. **4.5:1** (WCAG AA).
-- **DO**: Grosser Text (>= 24px / >= 18.66px bold): min. **3:1**.
-- **DO**: UI-Komponenten: min. **3:1**.
-- **DO**: Farbe NIEMALS als einziges Signal. Immer zweites Signal: Text, Icon, Muster.
-- **DO**: Farbfehlsichtigkeit testen (Chrome DevTools > Rendering > Emulate vision deficiencies).
-- **DON'T**: Rot-Gruen-Unterscheidungen fuer kritische Informationen (8% maennlicher Nutzer betroffen).
+- **DO**: Normal text: min. **4.5:1** (WCAG AA).
+- **DO**: Large text (>= 24px / >= 18.66px bold): min. **3:1**.
+- **DO**: UI components: min. **3:1**.
+- **DO**: NEVER use color as the only signal. Always provide a second signal: text, icon, pattern.
+- **DO**: Test for color vision deficiency (Chrome DevTools > Rendering > Emulate vision deficiencies).
+- **DON'T**: Rely on red-green distinctions for critical information (8% of male users affected).
 
-### Bilder & Medien
+### Images & Media
 
-- **DO**: Informative Bilder: beschreibender `alt`-Text (Inhalt, nicht Aussehen).
-- **DO**: Dekorative Bilder: `alt=""` (leerer Alt-Text).
-- **DO**: Videos mit Untertiteln. Audio mit Transkripten.
-- **DO**: Animationen pausierbar. `prefers-reduced-motion` in CSS beachten.
-- **DON'T**: Blinkende Inhalte (> 3 Blitze/Sekunde loesen Anfaelle aus).
+- **DO**: Informative images: descriptive `alt` text (content, not appearance).
+- **DO**: Decorative images: `alt=""` (empty alt text).
+- **DO**: Videos with captions. Audio with transcripts.
+- **DO**: Make animations pausable. Respect `prefers-reduced-motion` in CSS.
+- **DON'T**: Use flashing content (> 3 flashes/second can trigger seizures).
 
-### Formulare
+### Forms
 
-- **DO**: Jedes Feld mit sichtbarem `<label>` ueber `for`/`id` verknuepfen.
-- **DO**: Pflichtfelder: Text + `aria-required="true"`.
-- **DO**: Fehlermeldungen direkt am Feld + `aria-describedby`.
-- **DO**: `autocomplete`-Attribute auf Standardfeldern.
-- **DON'T**: Placeholder als Label-Ersatz.
-- **DON'T**: CAPTCHAs ohne barrierefreie Alternative.
+- **DO**: Associate every field with a visible `<label>` via `for`/`id`.
+- **DO**: Required fields: text + `aria-required="true"`.
+- **DO**: Error messages directly at the field + `aria-describedby`.
+- **DO**: Use `autocomplete` attributes on standard fields.
+- **DON'T**: Use placeholder as a label replacement.
+- **DON'T**: Use CAPTCHAs without an accessible alternative.
 
 ### Responsive & Touch
 
-- **DO**: Touch-Targets min. **44x44px** (WCAG), besser **48x48px**.
-- **DO**: Abstand zwischen Targets min. **8px**.
-- **DO**: Zoom bis 200% ohne Funktionsverlust.
-- **DON'T**: Zoomen blockieren (`user-scalable=no`, `maximum-scale=1`).
+- **DO**: Touch targets min. **44x44px** (WCAG), preferably **48x48px**.
+- **DO**: Spacing between targets min. **8px**.
+- **DO**: Support zoom up to 200% without loss of functionality.
+- **DON'T**: Block zooming (`user-scalable=no`, `maximum-scale=1`).
 
-### Bewegung & Animation
+### Motion & Animation
 
-- **DO**: `prefers-reduced-motion` respektieren. Animationen reduzieren oder entfernen.
-- **DO**: Automatische Bewegung (Karussells, Videos) pausierbar machen.
-- **DON'T**: Parallax oder grosse Bewegungseffekte ohne `prefers-reduced-motion`-Fallback.
+- **DO**: Respect `prefers-reduced-motion`. Reduce or remove animations.
+- **DO**: Make automatic motion (carousels, videos) pausable.
+- **DON'T**: Use parallax or large motion effects without a `prefers-reduced-motion` fallback.
 
-Detaillierte Pattern-Beschreibungen und Code-Beispiele: siehe `references/patterns.md`
+Detailed pattern descriptions and code examples: see `references/patterns.md`
 
 ## Patterns
 
-### Skip-Navigation
-Erster fokussierbarer Link: "Zum Inhalt springen". Visuell versteckt, bei Fokus sichtbar. Verlinkt zu `<main>`.
+### Skip Navigation
+First focusable link: "Skip to content." Visually hidden, visible on focus. Links to `<main>`.
 
 ### Accessible Modal
-`role="dialog"` + `aria-modal="true"` + `aria-labelledby`. Fokus-Trap. Escape schliesst. Fokus kehrt zum Ausloeser zurueck.
+`role="dialog"` + `aria-modal="true"` + `aria-labelledby`. Focus trap. Escape closes. Focus returns to the trigger.
 
 ### Error Summary
-Fehlerzusammenfassung oben im Formular mit Links zu betroffenen Feldern. `role="alert"`. Zusaetzlich Inline-Fehler.
+Error summary at the top of the form with links to affected fields. `role="alert"`. Additionally inline errors.
 
 ### Accessible Accordion
-`<button>` als Trigger mit `aria-expanded`. Content mit `aria-labelledby`. Pfeiltasten fuer Navigation.
+`<button>` as trigger with `aria-expanded`. Content with `aria-labelledby`. Arrow keys for navigation.
 
 ## Anti-Patterns
 
-### Div-Suppe
-Alles aus `<div>` und `<span>`. **Loesung**: Native HTML-Elemente verwenden.
+### Div Soup
+Everything built from `<div>` and `<span>`. **Solution**: Use native HTML elements.
 
-### Unsichtbare Fokus-Anzeige
-`outline: none` ohne Ersatz. **Loesung**: Sichtbare Focus-Styles mit min. 3:1 Kontrast.
+### Invisible Focus Indicator
+`outline: none` without replacement. **Solution**: Visible focus styles with min. 3:1 contrast.
 
-### Placeholder als Label
-Felder ohne `<label>`. **Loesung**: Immer sichtbares Label. Placeholder nur als Ergaenzung.
+### Placeholder as Label
+Fields without `<label>`. **Solution**: Always use a visible label. Placeholder only as supplementary.
 
-### Automatisch startende Medien
-Autoplay mit Ton. **Loesung**: Nur auf Nutzeraktion starten. Autoplay nur stumm mit Pause-Option.
+### Auto-Playing Media
+Autoplay with sound. **Solution**: Start only on user action. Autoplay only muted with pause option.
 
-### ARIA-Ueberladung
-`role="button"` auf einem `<button>`. **Loesung**: Natives HTML bevorzugen. ARIA nur als letzte Option.
+### ARIA Overload
+`role="button"` on a `<button>`. **Solution**: Prefer native HTML. ARIA only as a last resort.
 
-### Zoom-Blockade
-`maximum-scale=1` im Viewport-Meta. **Loesung**: Viewport ohne Zoom-Einschraenkung.
+### Zoom Blocking
+`maximum-scale=1` in the viewport meta tag. **Solution**: Viewport without zoom restrictions.
 
-## Checkliste
+## Checklist
 
-### Struktur & Semantik
-- [ ] Genau ein `<h1>` pro Seite?
-- [ ] Heading-Hierarchie lueckenlos?
-- [ ] Landmark-Elemente vorhanden?
-- [ ] Skip-to-Content-Link vorhanden?
-- [ ] Keine interaktiven `<div>` / `<span>`?
+### Structure & Semantics
+- [ ] Exactly one `<h1>` per page?
+- [ ] Heading hierarchy without gaps?
+- [ ] Landmark elements present?
+- [ ] Skip-to-content link present?
+- [ ] No interactive `<div>` / `<span>` elements?
 
-### Kontrast & Farben
-- [ ] Normaler Text min. 4.5:1?
-- [ ] Grosser Text min. 3:1?
-- [ ] UI-Komponenten min. 3:1?
-- [ ] Farbe nie als einziges Signal?
-- [ ] Farbfehlsichtigkeit getestet?
+### Contrast & Colors
+- [ ] Normal text min. 4.5:1?
+- [ ] Large text min. 3:1?
+- [ ] UI components min. 3:1?
+- [ ] Color never used as the only signal?
+- [ ] Color vision deficiency tested?
 
-### Tastatur & Interaktion
-- [ ] Alles per Tastatur erreichbar?
-- [ ] Sichtbare Fokus-Anzeige?
-- [ ] Focus-Trap in Modalen?
-- [ ] Tab-Reihenfolge = visuelle Reihenfolge?
-- [ ] Kein `tabindex > 0`?
+### Keyboard & Interaction
+- [ ] Everything reachable via keyboard?
+- [ ] Visible focus indicator?
+- [ ] Focus trap in modals?
+- [ ] Tab order = visual order?
+- [ ] No `tabindex > 0`?
 
-### Bilder & Medien
-- [ ] Informative Bilder mit `alt`-Text?
-- [ ] Dekorative Bilder mit `alt=""`?
-- [ ] Videos mit Untertiteln?
-- [ ] `prefers-reduced-motion` beachtet?
+### Images & Media
+- [ ] Informative images with `alt` text?
+- [ ] Decorative images with `alt=""`?
+- [ ] Videos with captions?
+- [ ] `prefers-reduced-motion` respected?
 
-### Formulare
-- [ ] Jedes Feld mit sichtbarem `<label>`?
-- [ ] Pflichtfelder markiert + `aria-required`?
-- [ ] Inline-Fehler mit `aria-describedby`?
-- [ ] Kein Placeholder als Label?
+### Forms
+- [ ] Every field with a visible `<label>`?
+- [ ] Required fields marked + `aria-required`?
+- [ ] Inline errors with `aria-describedby`?
+- [ ] No placeholder as label?
 
 ### Mobile & Responsive
-- [ ] Touch-Targets min. 44x44px?
-- [ ] Zoom bis 200% moeglich?
+- [ ] Touch targets min. 44x44px?
+- [ ] Zoom up to 200% possible?
 
-### Rechtlich
-- [ ] BFSG-Relevanz geprueft?
-- [ ] WCAG 2.1 AA als Mindeststandard?
-- [ ] Accessibility Statement vorhanden?
+### Legal
+- [ ] BFSG relevance assessed?
+- [ ] WCAG 2.1 AA as the minimum standard?
+- [ ] Accessibility statement present?
 
-## Querverweise
+## Cross-References
 
-- `ui-design` -- Barrierefreie UI-Komponenten und Zustaende
-- `web-typography` -- Lesbare Schriftgroessen und Kontrastanforderungen
-- `color-theory` -- WCAG-Kontrastvorgaben, Farbfehlsichtigkeit
-- `usability` -- Ueberschneidung Barrierefreiheit und Benutzerfreundlichkeit
-- `responsive-design` -- Touch-Targets, Zoom, Mobile Screenreader
-- `navigation-design` -- Tastaturnavigation, Skip-Links, Landmarks
+- `ui-design` -- Accessible UI components and states
+- `web-typography` -- Readable font sizes and contrast requirements
+- `color-theory` -- WCAG contrast requirements, color vision deficiency
+- `usability` -- Overlap between accessibility and usability
+- `responsive-design` -- Touch targets, zoom, mobile screen readers
+- `navigation-design` -- Keyboard navigation, skip links, landmarks

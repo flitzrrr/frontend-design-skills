@@ -1,145 +1,145 @@
-# Domain: Farbtheorie
+# Domain: Color Theory
 
-> Farbmodelle, Paletten, Kontrast, Farbwirkung, Farbharmonien, Barrierefreiheit
+> Color models, palettes, contrast, color psychology, color harmonies, accessibility
 
-## Prinzipien
+## Principles
 
-### 1. Farben sind Kommunikation -- nicht Dekoration
-Jede Farbe transportiert eine Botschaft: Vertrauen (Blau), Energie (Rot), Natur (Gruen), Premium (Schwarz/Gold). Farbwahl ist eine strategische Entscheidung, keine aesthetische Praeferenz.
+### 1. Colors Are Communication -- Not Decoration
+Every color conveys a message: trust (blue), energy (red), nature (green), premium (black/gold). Color selection is a strategic decision, not an aesthetic preference.
 
-### 2. Weniger Farben -- staerkere Wirkung
-Ein funktionierendes Farbschema braucht 2-4 Farben, nicht 12. Primaerfarbe + Akzentfarbe + neutrale Toene reichen fuer 95% aller Projekte.
+### 2. Fewer Colors -- Stronger Impact
+A functional color scheme requires 2-4 colors, not 12. Primary color + accent color + neutral tones suffice for 95% of all projects.
 
-### 3. Kontrast ist koenig
-Ohne ausreichenden Kontrast sind Farben wirkungslos. Kontrast bestimmt Lesbarkeit, Hierarchie und Barrierefreiheit. Er ist keine Option sondern Pflicht.
+### 3. Contrast Is King
+Without sufficient contrast, colors are ineffective. Contrast determines readability, hierarchy, and accessibility. It is not optional but mandatory.
 
-### 4. Konsistenz ueber alle Kanaele
-Farben muessen auf allen Kanaelen (Web, App, Print, Social Media) identisch wirken. Das erfordert ein definiertes Farbsystem mit benannten Tokens.
+### 4. Consistency Across All Channels
+Colors must appear identical across all channels (web, app, print, social media). This requires a defined color system with named tokens.
 
-### 5. Farbe fuer Funktion, nicht nur fuer Stimmung
-Neben der emotionalen Wirkung haben Farben funktionale Aufgaben: Status anzeigen (Rot=Fehler, Gruen=Erfolg), Interaktivitaet signalisieren (CTAs), Zusammengehoerigkeit markieren.
+### 5. Color for Function, Not Just Mood
+Beyond emotional impact, colors serve functional purposes: indicating status (red = error, green = success), signaling interactivity (CTAs), marking relatedness.
 
-## Regeln
+## Rules
 
-### Farbschema aufbauen
+### Building a Color Scheme
 
-- **DO**: Definiere ein minimales Farbschema: 1 Primaerfarbe + 1 Akzentfarbe + 3-5 neutrale Toene (Weiss bis Dunkelgrau/Schwarz).
-- **DO**: Erstelle Abstufungen jeder Farbe in 9-11 Stufen (50-950 oder 100-900). Tools: HSL-Anpassung (Helligkeit variieren, Saettigung leicht anpassen).
-- **DO**: Definiere semantische Farben: `success` (Gruen), `warning` (Orange/Gelb), `error` (Rot), `info` (Blau). Diese muessen unabhaengig vom Primaerfarbschema konsistent bleiben.
-- **DO**: Verwende Farbharmonien als Ausgangspunkt: Komplementaer (gegenueeliegend im Farbkreis), Analog (benachbart), Triadisch (gleichmaessig verteilt).
-- **DON'T**: Verwende rein zufaellig gewaeahlte Farben. Jede Farbe braucht eine Begruendung (Marke, Funktion, Emotion).
-- **DON'T**: Setze mehr als 5 chromatische Farben ein (exkl. neutrale Toene). Mehr erzeugt visuelles Rauschen.
+- **DO**: Define a minimal color scheme: 1 primary color + 1 accent color + 3-5 neutral tones (white to dark gray/black).
+- **DO**: Create gradations of each color in 9-11 steps (50-950 or 100-900). Tools: HSL adjustment (vary lightness, slightly adjust saturation).
+- **DO**: Define semantic colors: `success` (green), `warning` (orange/yellow), `error` (red), `info` (blue). These must remain consistent regardless of the primary color scheme.
+- **DO**: Use color harmonies as a starting point: complementary (opposite on the color wheel), analogous (adjacent), triadic (evenly distributed).
+- **DON'T**: Use randomly chosen colors. Every color requires a rationale (brand, function, emotion).
+- **DON'T**: Use more than 5 chromatic colors (excluding neutral tones). More creates visual noise.
 
-### Farbmodelle & Formate
+### Color Models & Formats
 
-- **DO**: Arbeite intern mit HSL (Hue-Saturation-Lightness) -- es ist intuitiver als HEX oder RGB fuer systematische Farbabstufungen.
-- **DO**: Nutze `oklch()` in modernem CSS fuer perceptuell gleichmaessige Farbabstufungen (bessere Gamut-Abdeckung als HSL).
-- **DO**: Konvertiere nach HEX oder RGB nur fuer Ausgabe-Formate und Kommunikation mit Entwicklern.
-- **DON'T**: Verwende CMYK-Werte im Web. CMYK ist fuer Print -- im Web gilt RGB/HSL/OKLCH.
+- **DO**: Work internally with HSL (Hue-Saturation-Lightness) -- it is more intuitive than HEX or RGB for systematic color gradations.
+- **DO**: Use `oklch()` in modern CSS for perceptually uniform color gradations (better gamut coverage than HSL).
+- **DO**: Convert to HEX or RGB only for output formats and communication with developers.
+- **DON'T**: Use CMYK values on the web. CMYK is for print -- the web uses RGB/HSL/OKLCH.
 
-### Kontrast & Lesbarkeit
+### Contrast & Readability
 
-- **DO**: Pruefe ALLE Text-Hintergrund-Kombinationen gegen WCAG-Kontrastanforderungen:
-  - Normaler Text (< 24px): Mindestens **4.5:1** (AA)
-  - Grosser Text (>= 24px oder >= 18.66px bold): Mindestens **3:1** (AA)
-  - Fuer AAA-Konformitaet: 7:1 (normal) bzw. 4.5:1 (gross)
-- **DO**: Pruefe Kontrast fuer UI-Komponenten (Icons, Rahmen, Fokus-Indikatoren): Mindestens **3:1** gegen den Hintergrund.
-- **DO**: Teste Farben mit Simulationswerkzeugen fuer Farbfehlsichtigkeit (Protanopie, Deuteranopie, Tritanopie).
-- **DON'T**: Verwende Farbe als EINZIGES Unterscheidungsmerkmal (z.B. Rot/Gruen fuer Fehler/Erfolg). Immer ein zweites Signal (Icon, Text, Form) hinzufuegen.
-- **DON'T**: Verwende helle Pastell-Toene auf weissem Hintergrund fuer Text oder interaktive Elemente.
+- **DO**: Test ALL text-background combinations against WCAG contrast requirements:
+  - Normal text (< 24px): Minimum **4.5:1** (AA)
+  - Large text (>= 24px or >= 18.66px bold): Minimum **3:1** (AA)
+  - For AAA conformance: 7:1 (normal) or 4.5:1 (large)
+- **DO**: Test contrast for UI components (icons, borders, focus indicators): Minimum **3:1** against the background.
+- **DO**: Test colors with simulation tools for color vision deficiency (protanopia, deuteranopia, tritanopia).
+- **DON'T**: Use color as the SOLE differentiator (e.g., red/green for error/success). Always add a second signal (icon, text, shape).
+- **DON'T**: Use light pastel tones on a white background for text or interactive elements.
 
-### Farbwirkung & Psychologie
+### Color Psychology & Perception
 
-- **DO**: Waehle die Primaerfarbe passend zur Branche und Zielgruppe:
-  - **Blau**: Vertrauen, Serioesitaet (Finanzen, Tech, Healthcare)
-  - **Gruen**: Natur, Wachstum, Gesundheit (Bio, Nachhaltigkeit, Wellness)
-  - **Rot**: Energie, Dringlichkeit, Leidenschaft (Food, Sale, Entertainment)
-  - **Schwarz**: Premium, Eleganz, Autoritaet (Luxus, Mode, Automotive)
-  - **Orange/Gelb**: Optimismus, Kreativitaet, Jugendlichkeit (Startups, Bildung)
-  - **Violett**: Kreativitaet, Fantasie, Spiritualitaet (Kreativbranche, Wellness)
-- **DO**: Beachte kulturelle Unterschiede bei internationalen Projekten. Weiss = Reinheit (westlich) vs. Trauer (ostasiatisch).
-- **DON'T**: Waehle Farben gegen die etablierten Branchenerwartungen, ohne bewusste Differenzierungsstrategie.
+- **DO**: Choose the primary color to match the industry and target audience:
+  - **Blue**: Trust, professionalism (finance, tech, healthcare)
+  - **Green**: Nature, growth, health (organic, sustainability, wellness)
+  - **Red**: Energy, urgency, passion (food, sales, entertainment)
+  - **Black**: Premium, elegance, authority (luxury, fashion, automotive)
+  - **Orange/Yellow**: Optimism, creativity, youthfulness (startups, education)
+  - **Purple**: Creativity, imagination, spirituality (creative industries, wellness)
+- **DO**: Consider cultural differences for international projects. White = purity (Western) vs. mourning (East Asian).
+- **DON'T**: Choose colors that contradict established industry expectations without a deliberate differentiation strategy.
 
 ### Dark Mode
 
-- **DO**: Entwirf Dark Mode als eigenstaendiges Farbschema, nicht als simples Invertieren.
-- **DO**: Verwende im Dark Mode gedaempfte Versionen der Primaerfarben (weniger Saettigung, mittlere Helligkeit).
-- **DO**: Setze den Hintergrund auf dunkles Grau (#121212 bis #1E1E1E), nicht auf reines Schwarz (#000000). Reines Schwarz erzeugt unangenehmen Kontrast.
-- **DO**: Reduziere die Helligkeit weisser Flaechen (Text: #E0E0E0 statt #FFFFFF).
-- **DON'T**: Verwende gesaettigte helle Farben auf dunklem Hintergrund -- sie "gluehen" und ermueden die Augen.
+- **DO**: Design dark mode as an independent color scheme, not a simple inversion.
+- **DO**: Use muted versions of primary colors in dark mode (lower saturation, medium lightness).
+- **DO**: Set the background to dark gray (#121212 to #1E1E1E), not pure black (#000000). Pure black creates uncomfortable contrast.
+- **DO**: Reduce the brightness of white surfaces (text: #E0E0E0 instead of #FFFFFF).
+- **DON'T**: Use saturated bright colors on dark backgrounds -- they "glow" and cause eye fatigue.
 
 ### Design Tokens
 
-- **DO**: Definiere Farben als Token in zwei Ebenen:
-  - **Primitive Tokens**: `--blue-500: #3B82F6`, `--gray-100: #F3F4F6`
-  - **Semantische Tokens**: `--color-primary: var(--blue-500)`, `--color-error: var(--red-500)`, `--color-bg-surface: var(--gray-100)`
-- **DO**: Verwende ausschliesslich semantische Tokens in Komponenten. Niemals primitive Werte direkt referenzieren.
-- **DON'T**: Verwende HEX-Werte direkt im CSS von Komponenten. Immer ueber Tokens referenzieren.
+- **DO**: Define colors as tokens in two tiers:
+  - **Primitive tokens**: `--blue-500: #3B82F6`, `--gray-100: #F3F4F6`
+  - **Semantic tokens**: `--color-primary: var(--blue-500)`, `--color-error: var(--red-500)`, `--color-bg-surface: var(--gray-100)`
+- **DO**: Use exclusively semantic tokens in components. Never reference primitive values directly.
+- **DON'T**: Use HEX values directly in component CSS. Always reference through tokens.
 
 ## Patterns
 
-### 60-30-10-Regel
-**Wann**: Jedes Farbschema anwenden.
-**Umsetzung**: 60% dominante Farbe (Hintergrund, grosse Flaechen) + 30% sekundaere Farbe (Karten, Sektionen, Navigation) + 10% Akzentfarbe (CTAs, Highlights, interaktive Elemente).
-**Vorteil**: Erzeugt visuelles Gleichgewicht und klare Hierarchie.
+### 60-30-10 Rule
+**When**: Applying any color scheme.
+**Implementation**: 60% dominant color (background, large surfaces) + 30% secondary color (cards, sections, navigation) + 10% accent color (CTAs, highlights, interactive elements).
+**Benefit**: Creates visual balance and clear hierarchy.
 
-### Monochromatisches Schema
-**Wann**: Minimalistische Designs, Corporate Websites, Content-fokussierte Seiten.
-**Umsetzung**: Eine Farbe in 5-7 Abstufungen (Hell bis Dunkel). Akzent durch eine einzige Kontrastfarbe fuer CTAs.
+### Monochromatic Scheme
+**When**: Minimalist designs, corporate websites, content-focused pages.
+**Implementation**: One color in 5-7 gradations (light to dark). Accent through a single contrasting color for CTAs.
 
-### Komplementaerkontrast
-**Wann**: Energetische, auffaellige Designs. E-Commerce, Aktionsseiten.
-**Umsetzung**: Zwei gegenueberliegende Farben im Farbkreis. Vorsicht: Nie gleichwertig einsetzen -- eine dominiert (60-30-10).
+### Complementary Contrast
+**When**: Energetic, eye-catching designs. E-commerce, promotional pages.
+**Implementation**: Two opposing colors on the color wheel. Caution: never apply equally -- one dominates (60-30-10).
 
-### Semantische Farbcodierung
-**Wann**: Dashboards, Formulare, Systeme mit Statusanzeigen.
-**Umsetzung**: Gruen = Erfolg/Positiv, Rot = Fehler/Negativ, Orange = Warnung, Blau = Information. Diese Zuordnungen sind kulturuegbergreifend etabliert und duerfen NICHT umgedeutet werden.
+### Semantic Color Coding
+**When**: Dashboards, forms, systems with status indicators.
+**Implementation**: Green = success/positive, red = error/negative, orange = warning, blue = information. These associations are established cross-culturally and must NOT be reinterpreted.
 
 ## Anti-Patterns
 
-### Regenbogen-Design
-Zu viele Farben ohne System. Jede Sektion in einer anderen Farbe. **Loesung**: 60-30-10-Regel. Maximal 5 chromatische Farben.
+### Rainbow Design
+Too many colors without a system. Every section in a different color. **Solution**: 60-30-10 rule. Maximum 5 chromatic colors.
 
-### Farbe als einziges Signal
-Rot = Fehler ohne Icon oder Text. Farb-codierte Navigation ohne Labels. **Loesung**: Immer ein redundantes Signal (Text, Icon, Form) neben Farbe.
+### Color as the Only Signal
+Red = error without icon or text. Color-coded navigation without labels. **Solution**: Always provide a redundant signal (text, icon, shape) alongside color.
 
-### Trend-Farben blind uebernehmen
-Trendfarbe des Jahres als Primaerfarbe waehlen, ohne Passung zu pruefen. **Loesung**: Trends als Inspiration, Markenwerte als Entscheidungsgrundlage.
+### Blindly Adopting Trend Colors
+Choosing the color of the year as the primary color without checking fit. **Solution**: Use trends as inspiration, brand values as the decision basis.
 
-### Kontrast-Verstoesse ignorieren
-"Das sieht doch gut aus" statt objektive Kontrastpruefung. **Loesung**: Jede Text-Hintergrund-Kombination mit Tool pruefen (WebAIM Contrast Checker, Chrome DevTools).
+### Ignoring Contrast Violations
+"It looks fine" instead of objective contrast testing. **Solution**: Test every text-background combination with a tool (WebAIM Contrast Checker, Chrome DevTools).
 
-### Dark Mode als Invertierung
-Einfach Schwarz und Weiss tauschen. **Loesung**: Eigenstaendiges Dark-Scheme mit angepasster Saettigung, Helligkeit und Kontrastverhaeltnissen.
+### Dark Mode as Inversion
+Simply swapping black and white. **Solution**: An independent dark scheme with adjusted saturation, lightness, and contrast ratios.
 
-## Checkliste
+## Checklist
 
-- [ ] Farbschema definiert: Primaer + Akzent + Neutrale + Semantische Farben?
-- [ ] Maximal 5 chromatische Farben im Schema?
-- [ ] 60-30-10-Regel angewendet?
-- [ ] Alle Text-Hintergrund-Kombinationen WCAG AA-konform (4.5:1 normal, 3:1 gross)?
-- [ ] UI-Komponenten-Kontrast mindestens 3:1?
-- [ ] Farbfehlsichtigkeit getestet (Protanopie, Deuteranopie)?
-- [ ] Farbe nie als einziges Unterscheidungsmerkmal?
-- [ ] Design Tokens definiert (primitiv + semantisch)?
-- [ ] Keine HEX-Werte direkt in Komponenten-CSS?
-- [ ] Dark Mode als eigenstaendiges Schema (kein simples Invertieren)?
-- [ ] Dark-Mode-Hintergrund #121212-#1E1E1E (nicht reines Schwarz)?
-- [ ] Farbpsychologie zur Branche/Zielgruppe passend?
-- [ ] Kulturelle Farbassoziation bei internationalen Projekten geprueft?
+- [ ] Color scheme defined: primary + accent + neutral + semantic colors?
+- [ ] Maximum 5 chromatic colors in the scheme?
+- [ ] 60-30-10 rule applied?
+- [ ] All text-background combinations WCAG AA compliant (4.5:1 normal, 3:1 large)?
+- [ ] UI component contrast at least 3:1?
+- [ ] Color vision deficiency tested (protanopia, deuteranopia)?
+- [ ] Color never used as the sole differentiator?
+- [ ] Design tokens defined (primitive + semantic)?
+- [ ] No HEX values directly in component CSS?
+- [ ] Dark mode as an independent scheme (no simple inversion)?
+- [ ] Dark mode background #121212-#1E1E1E (not pure black)?
+- [ ] Color psychology appropriate for industry/target audience?
+- [ ] Cultural color associations verified for international projects?
 
-## Querverweise
+## Cross-References
 
-- [01-UI-Design](01-ui-design.md) -- Farbe als Hierarchie-Werkzeug im Layout
-- [03-Typografie](03-typography.md) -- Textfarbe und Kontrastverhaeltnisse
-- [05-Barrierefreiheit](05-accessibility.md) -- WCAG-Kontrastanforderungen im Detail
-- [10-Branding](10-branding.md) -- Farbe als Markenidentitaet
-- [18-Visuelle Richtung](18-visual-direction.md) -- Aktuelle Farbtrends
+- [01-UI Design](01-ui-design.md) -- Color as a hierarchy tool in layout
+- [03-Typography](03-typography.md) -- Text color and contrast ratios
+- [05-Accessibility](05-accessibility.md) -- WCAG contrast requirements in detail
+- [10-Branding](10-branding.md) -- Color as brand identity
+- [18-Visual Direction](18-visual-direction.md) -- Current color trends
 
-## Quellen
+## Sources
 
-- webdesign-journal.de: "Farbenlehre 2026 -- Alle Infos zu Farbe und ihren Einsatz" (Hauptquelle: Farbtheorie, Farbkreise, Farbmodelle, Farbkomponenten, Harmonien, Schemata, Wirkung)
-- webdesign-journal.de: Verlinkte Artikel zu Komplementaerfarben, Designkontrasten, Farbverlaeufen, Farbkombinationen, Farbtrends, Farbharmonien, Farbpaletten
-- Dribbble: Trending Farbpaletten (gedaempfte Toene, Monochrom-Trends, Gradient-Einsatz in SaaS/Landing Pages)
-- Behance: Aktuelle Farbwelten aus UI/UX-Projekten (Corporate-Paletten, E-Commerce-Farben, Klinik/Wellness-Schemata)
-- Awwwards: Farbnutzung in preisgekroenten Websites (Dark-Mode-Trends, monochromatische Ansaetze, Neon-Akzente)
+- webdesign-journal.de: "Color Theory 2026 -- Everything About Color and Its Application" (primary source: color theory, color wheels, color models, color components, harmonies, schemes, psychology)
+- webdesign-journal.de: Referenced articles on complementary colors, design contrasts, color gradients, color combinations, color trends, color harmonies, color palettes
+- Dribbble: Trending color palettes (muted tones, monochrome trends, gradient usage in SaaS/landing pages)
+- Behance: Current color worlds from UI/UX projects (corporate palettes, e-commerce colors, healthcare/wellness schemes)
+- Awwwards: Color usage in award-winning websites (dark mode trends, monochromatic approaches, neon accents)

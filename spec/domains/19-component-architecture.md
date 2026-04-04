@@ -1,23 +1,23 @@
-# Domain: Component-Architecture
+# Domain: Component Architecture
 
-> Moderne UI-Komponentenmuster fuer Agent-basierte Anwendungen. Abgeleitet aus 21st.dev Agent SDK Dokumentation, deren Template-Bibliothek und preisgekroenten Produkten auf Godly/Dribbble/Behance.
+> Modern UI component patterns for agent-based applications. Derived from 21st.dev Agent SDK documentation, their template library, and award-winning products on Godly/Dribbble/Behance.
 
-## Prinzipien
+## Principles
 
-1. **Komposition ueber Vererbung** -- Komponenten werden durch Zusammenstecken kleiner, spezialisierter Teile gebaut, nicht durch Erweiterung grosser Basisklassen. Props fuer Konfiguration, Children fuer Inhalt, Slots fuer Variation.
-2. **Server-First, Client wo noetig** -- Server Components als Standard. Client Components nur fuer Interaktivitaet (State, Event Handlers, Browser APIs). 21st.dev SDK nutzt Next.js mit dieser Trennung.
-3. **Agent-Ready Design** -- Komponenten muessen Streaming-Inhalte, Tool-Aufrufe und asynchrone Zustandswechsel nativ unterstuetzen. Chat-UIs sind nicht optional, sondern Kern-Pattern.
-4. **Token-basiertes Theming** -- Design Tokens (CSS Custom Properties) steuern alle visuellen Aspekte. Kein Hardcoding von Farben, Abstaenden oder Schriftgroessen in Komponenten.
-5. **Barrierefreiheit als Architektur** -- ARIA-Rollen, Keyboard-Navigation und Focus-Management sind Teil der Komponentendefinition, nicht nachtraegliche Ergaenzung.
-6. **Composable Primitives** -- Basis-Primitiven (Button, Input, Text, Box) sind unstyled und maximal flexibel. Design-System-Komponenten bauen darauf auf.
+1. **Composition over inheritance** -- Components are built by assembling small, specialized parts, not by extending large base classes. Props for configuration, children for content, slots for variation.
+2. **Server-first, client where necessary** -- Server Components as the default. Client Components only for interactivity (state, event handlers, browser APIs). The 21st.dev SDK uses Next.js with this separation.
+3. **Agent-ready design** -- Components must natively support streaming content, tool calls, and asynchronous state transitions. Chat UIs are not optional but a core pattern.
+4. **Token-based theming** -- Design tokens (CSS custom properties) control all visual aspects. No hardcoding of colors, spacing, or font sizes in components.
+5. **Accessibility as architecture** -- ARIA roles, keyboard navigation, and focus management are part of the component definition, not afterthoughts.
+6. **Composable primitives** -- Base primitives (Button, Input, Text, Box) are unstyled and maximally flexible. Design system components build on top of them.
 
-## Regeln
+## Rules
 
-### Komponentenstruktur
+### Component Structure
 
-- **MACHE** jede Komponente als einzelne Datei mit klarem Export. Eine Komponente = eine Verantwortung.
-- **MACHE** Props-Interface explizit typisieren. TypeScript-Interfaces fuer alle oeffentlichen Props. Zod-Schemas fuer validierte Inputs (21st.dev Muster).
-- **MACHE** Compound Components fuer komplexe UI-Elemente:
+- **DO** define each component as a single file with a clear export. One component = one responsibility.
+- **DO** explicitly type the props interface. TypeScript interfaces for all public props. Zod schemas for validated inputs (21st.dev pattern).
+- **DO** use compound components for complex UI elements:
   ```
   <Card>
     <Card.Header />
@@ -25,159 +25,159 @@
     <Card.Footer />
   </Card>
   ```
-- **MACHE** Variants mit class-variance-authority (cva) oder aehnlichen Bibliotheken statt bedingter Klassen.
-- **VERMEIDE** Komponenten mit mehr als 10 Props. Zu viele Props = zu viele Verantwortungen. Aufteilen.
-- **VERMEIDE** CSS-in-JS zur Laufzeit. Tailwind CSS oder CSS Modules fuer statische Styles. 21st.dev und Godly-Featured Produkte nutzen Tailwind.
-- **VERMEIDE** div-Suppe. Semantische HTML-Elemente (section, article, nav, header, footer, main) verwenden.
+- **DO** use variants with class-variance-authority (cva) or similar libraries instead of conditional classes.
+- **AVOID** components with more than 10 props. Too many props = too many responsibilities. Split them up.
+- **AVOID** runtime CSS-in-JS. Use Tailwind CSS or CSS Modules for static styles. 21st.dev and Godly-featured products use Tailwind.
+- **AVOID** div soup. Use semantic HTML elements (section, article, nav, header, footer, main).
 
-### Chat-UI-Architektur
+### Chat UI Architecture
 
-- **MACHE** eine dreispaltige Chat-Architektur nach 21st.dev-Muster:
-  - **Thread-Sidebar**: Liste vergangener Konversationen. Scrollbar, mit Suchfunktion.
-  - **Chat-Panel**: Nachrichten-Stream mit Eingabefeld. Hauptinteraktionsbereich.
-  - **Kontext-Panel**: Optional, fuer Ergebnisse, Previews, Formulare.
-- **MACHE** Message-Komponenten nach Rolle differenzieren:
-  - **User Message**: Rechtsbuendig, Akzentfarbe, kompaktes Layout.
-  - **Assistant Message**: Linksbuendig, neutral, erweiterbar fuer Tool-Ergebnisse.
-  - **System Message**: Zentriert, dezent, informativ.
-  - **Tool Call**: Visuell abgesetzt mit Status-Indikator (ausfuehrend/erfolgreich/fehlgeschlagen).
-- **MACHE** Streaming-Rendering: Text zeichenweise oder wortweise einblenden. Cursor-Indikator waehrend Generierung. 21st.dev nutzt SSE-Streaming mit AI SDK.
-- **MACHE** Message-History lazy laden. Nur die letzten N Nachrichten initial rendern, aeltere bei Scroll nach oben nachladen.
-- **VERMEIDE** gesamte Nachrichtenhistorie im Client-State. Server-seitige Persistenz nutzen, Client zeigt nur aktive Ansicht.
-- **VERMEIDE** blockierendes Rendering waehrend Tool-Ausfuehrung. Progress-Indikatoren zeigen, dass das System arbeitet.
+- **DO** build a three-panel chat architecture following the 21st.dev pattern:
+  - **Thread Sidebar**: List of past conversations. Scrollable, with search functionality.
+  - **Chat Panel**: Message stream with input field. Primary interaction area.
+  - **Context Panel**: Optional, for results, previews, forms.
+- **DO** differentiate message components by role:
+  - **User Message**: Right-aligned, accent color, compact layout.
+  - **Assistant Message**: Left-aligned, neutral, expandable for tool results.
+  - **System Message**: Centered, subtle, informational.
+  - **Tool Call**: Visually distinct with status indicator (executing/succeeded/failed).
+- **DO** implement streaming rendering: display text character-by-character or word-by-word. Cursor indicator during generation. The 21st.dev SDK uses SSE streaming with the AI SDK.
+- **DO** lazy-load message history. Only render the last N messages initially; load older messages on scroll up.
+- **AVOID** keeping the entire message history in client state. Use server-side persistence; the client displays only the active view.
+- **AVOID** blocking rendering during tool execution. Progress indicators show that the system is working.
 
-### Agent-Tool-Visualisierung
+### Agent Tool Visualization
 
-- **MACHE** Tool-Aufrufe visuell im Chat-Verlauf darstellen:
-  - **Tool-Name**: Als Label/Badge vor dem Ergebnis.
-  - **Input-Parameter**: Collapsible, fuer Power-User einsehbar.
-  - **Ergebnis**: Formatiert je nach Tool-Typ (Text, Tabelle, Code, Bild).
-  - **Status**: Loading-Spinner > Erfolg-Haekchen > Fehler-Icon.
-- **MACHE** Tool-Ergebnisse als eingebettete Karten im Nachrichtenstrom. Nicht als separate Ansicht.
-- **MACHE** Fehler-Zustaende fuer Tools explizit: Was ging schief, was kann der Nutzer tun.
-- **VERMEIDE** Tool-Aufrufe ohne visuelles Feedback. Der Nutzer muss jederzeit wissen, was das System tut.
-- **VERMEIDE** rohe JSON-Ausgabe fuer Tool-Ergebnisse. Immer formatiert und menschenlesbar.
+- **DO** visually represent tool calls in the chat stream:
+  - **Tool Name**: As a label/badge preceding the result.
+  - **Input Parameters**: Collapsible, viewable for power users.
+  - **Result**: Formatted per tool type (text, table, code, image).
+  - **Status**: Loading spinner > success checkmark > error icon.
+- **DO** render tool results as embedded cards within the message stream. Not as a separate view.
+- **DO** make error states for tools explicit: what went wrong, what can the user do.
+- **AVOID** tool calls without visual feedback. The user must know at all times what the system is doing.
+- **AVOID** raw JSON output for tool results. Always formatted and human-readable.
 
-### Sandbox-UI-Patterns
+### Sandbox UI Patterns
 
-- **MACHE** Sandbox-Zustand visuell kommunizieren (nach 21st.dev Modell):
-  - **Erstellt**: Visueller Indikator, dass Umgebung bereit ist.
-  - **Aktiv**: Gruener Status-Punkt oder -Balken.
-  - **Ausfuehrend**: Animierter Zustand mit Fortschrittsindikation.
-  - **Beendet**: Finaler Zustand mit Ergebnis-Zusammenfassung.
-- **MACHE** File-Trees fuer Sandbox-Inhalte als interaktive Baumstruktur. Klick oeffnet Datei-Vorschau.
-- **VERMEIDE** Sandbox-Details in der Standard-Ansicht. Progressive Disclosure: Details nur auf Nachfrage.
+- **DO** visually communicate sandbox state (following the 21st.dev model):
+  - **Created**: Visual indicator that the environment is ready.
+  - **Active**: Green status dot or bar.
+  - **Executing**: Animated state with progress indication.
+  - **Terminated**: Final state with result summary.
+- **DO** render file trees for sandbox contents as an interactive tree structure. Click opens a file preview.
+- **AVOID** sandbox details in the default view. Progressive disclosure: details only on demand.
 
-### Theming und Design Tokens
+### Theming and Design Tokens
 
-- **MACHE** ein dreistufiges Token-System:
-  - **Globale Tokens**: Roh-Werte (colors.blue.500, spacing.4, radius.md).
-  - **Semantische Tokens**: Zweckgebunden (color.primary, color.surface, spacing.section).
-  - **Komponenten-Tokens**: Spezifisch (button.bg, card.padding, input.border).
-- **MACHE** Theme-Switching ueber CSS Custom Properties mit data-Attribut oder Klasse auf html/body.
-- **MACHE** Tokens in einer zentralen Datei definieren und von dort importieren. Keine verteilten Magic Numbers.
-- **MACHE** Dark/Light als Minimum, optional: High Contrast, Markenspezifische Themes.
-- **VERMEIDE** Inline-Styles fuer thembare Werte. Immer Tokens referenzieren.
-- **VERMEIDE** Token-Namen, die Farben beschreiben (--blue-500). Semantische Namen (--color-primary).
+- **DO** implement a three-tier token system:
+  - **Global Tokens**: Raw values (colors.blue.500, spacing.4, radius.md).
+  - **Semantic Tokens**: Purpose-bound (color.primary, color.surface, spacing.section).
+  - **Component Tokens**: Specific (button.bg, card.padding, input.border).
+- **DO** handle theme switching via CSS custom properties with a data attribute or class on html/body.
+- **DO** define tokens in a central file and import from there. No scattered magic numbers.
+- **DO** support dark/light as a minimum, optionally: high contrast, brand-specific themes.
+- **AVOID** inline styles for themable values. Always reference tokens.
+- **AVOID** token names that describe colors (--blue-500). Use semantic names (--color-primary).
 
-### Formular-Komponenten
+### Form Components
 
-- **MACHE** Formulare nach dem 21st.dev Form-Autocomplete-Pattern:
-  - **Tabbed Forms**: Mehrstufige Formulare mit Tab-Navigation.
-  - **Schema-getrieben**: Zod-Schemas definieren Felder und Validierung.
-  - **Agent-befuellbar**: Formulare koennen von einem Agent via Tool-Call befuellt werden.
-- **MACHE** React Hook Form oder aehnliche Libraries fuer Performance (uncontrolled Components).
-- **MACHE** konsistente Feld-Anatomie: Label > Input > Helper Text > Error Message.
-- **VERMEIDE** Custom-Selects ohne Keyboard-Support. Native Select oder Radix UI Select.
-- **VERMEIDE** Formulare ohne Loading- und Success-States nach Submit.
+- **DO** build forms following the 21st.dev form autocomplete pattern:
+  - **Tabbed Forms**: Multi-step forms with tab navigation.
+  - **Schema-driven**: Zod schemas define fields and validation.
+  - **Agent-fillable**: Forms can be populated by an agent via tool call.
+- **DO** use React Hook Form or similar libraries for performance (uncontrolled components).
+- **DO** maintain consistent field anatomy: Label > Input > Helper Text > Error Message.
+- **AVOID** custom selects without keyboard support. Use native select or Radix UI Select.
+- **AVOID** forms without loading and success states after submit.
 
-### Responsive Komponenten
+### Responsive Components
 
-- **MACHE** Container Queries fuer komponentenbasierte Responsiveness. Nicht nur Viewport-Breakpoints.
-- **MACHE** Mobile-Varianten als eigene Zustaende, nicht als CSS-Overrides. Chat-Panel wird auf Mobil zum Vollbild, Sidebar wird zum Drawer.
-- **MACHE** Touch-Targets mindestens 44x44px auf mobilen Geraeten.
-- **VERMEIDE** horizontales Scrollen in Komponenten auf Mobil (Ausnahme: explizite Karussells).
-- **VERMEIDE** Hover-abhaengige Interaktionen ohne Touch-Alternative.
+- **DO** use container queries for component-based responsiveness. Not just viewport breakpoints.
+- **DO** treat mobile variants as distinct states, not CSS overrides. Chat panel becomes fullscreen on mobile; sidebar becomes a drawer.
+- **DO** ensure touch targets are at least 44x44px on mobile devices.
+- **AVOID** horizontal scrolling within components on mobile (exception: explicit carousels).
+- **AVOID** hover-dependent interactions without a touch alternative.
 
 ## Patterns
 
 ### Streaming Chat Message
-**Wann:** Jede KI-gesteuerte Chat-Anwendung.
-**Was:** Nachricht wird zeichenweise gerendert waehrend SSE-Stream. Blinkender Cursor am Ende. Markdown-Rendering fuer formatierte Antworten. Code-Bloecke mit Syntax-Highlighting. 21st.dev nutzt AI SDK mit `useChat` Hook fuer dieses Pattern.
+**When:** Every AI-powered chat application.
+**What:** Message rendered character-by-character during SSE stream. Blinking cursor at the end. Markdown rendering for formatted responses. Code blocks with syntax highlighting. The 21st.dev SDK uses the AI SDK with the `useChat` hook for this pattern.
 
-### Tool-Execution-Card
-**Wann:** Agent fuehrt eine Aktion aus (Datei lesen, API aufrufen, Berechnung).
-**Was:** Eingebettete Karte im Chat-Stream:
-- Header: Tool-Name + Status-Badge (running/success/error)
-- Body: Collapsible Input-Parameter + formatiertes Ergebnis
-- Footer: Dauer, optional Retry-Button bei Fehler
+### Tool Execution Card
+**When:** An agent performs an action (read file, call API, run calculation).
+**What:** Embedded card in the chat stream:
+- Header: Tool name + status badge (running/success/error)
+- Body: Collapsible input parameters + formatted result
+- Footer: Duration, optional retry button on error
 
 ### Three-Panel Layout
-**Wann:** Agent-Dashboards, Chat-Anwendungen mit Kontext.
-**Was:** Drei Spalten: Navigation/Threads (240px) | Chat (flex) | Kontext/Preview (320px). Mittlere Spalte ist flexibel. Seitenpanels sind collapsible. 21st.dev Note Taker und Next.js Starter nutzen dieses Pattern.
+**When:** Agent dashboards, chat applications with context.
+**What:** Three columns: Navigation/Threads (240px) | Chat (flex) | Context/Preview (320px). Middle column is flexible. Side panels are collapsible. The 21st.dev Note Taker and Next.js Starter use this pattern.
 
-### Skill-Configuration Panel
-**Wann:** Agent-Setup, System-Prompt-Konfiguration.
-**Was:** Sidebar oder Modal mit:
-- Textfeld fuer System Prompt (max 4.000 Zeichen nach 21st.dev)
-- Skill-Bibliothek mit Drag-and-Drop-Zuweisung
-- Umgebungsvariablen-Editor (Key-Value-Paare)
-- Deploy-Button mit Status-Feedback
+### Skill Configuration Panel
+**When:** Agent setup, system prompt configuration.
+**What:** Sidebar or modal with:
+- Text field for system prompt (max 4,000 characters per 21st.dev)
+- Skill library with drag-and-drop assignment
+- Environment variable editor (key-value pairs)
+- Deploy button with status feedback
 
 ### Progressive Disclosure Card
-**Wann:** Komplexe Datensaetze, API-Responses, Debug-Informationen.
-**Was:** Kompakte Zusammenfassung als Standard-Ansicht. Klick/Toggle zeigt volle Details. Dreistufig: Summary > Details > Raw Data.
+**When:** Complex datasets, API responses, debug information.
+**What:** Compact summary as the default view. Click/toggle reveals full details. Three tiers: Summary > Details > Raw Data.
 
 ### Form-Agent Hybrid
-**Wann:** Formular-Assistenten, Daten-Eingabe mit KI-Unterstuetzung.
-**Was:** Split-Screen: Formular links, Chat rechts. Agent kann Formularfelder via Tool-Call befuellen. Nutzer kann manuell ueberschreiben. 21st.dev Form Autocomplete Template zeigt dieses Pattern mit React Hook Form + Zod + discriminated union Schemas.
+**When:** Form assistants, data entry with AI support.
+**What:** Split screen: form on the left, chat on the right. Agent can populate form fields via tool call. User can manually override. The 21st.dev Form Autocomplete template demonstrates this pattern with React Hook Form + Zod + discriminated union schemas.
 
 ### Real-Time Status Dashboard
-**Wann:** Monitoring-Agents, DevOps-Tools.
-**Was:** Dashboard mit Live-Updates via WebSocket/SSE. Farbkodierte Status-Kacheln (gruen/gelb/rot). Log-Stream als scrollbare Liste. 21st.dev Slack Monitor Template als Referenz.
+**When:** Monitoring agents, DevOps tools.
+**What:** Dashboard with live updates via WebSocket/SSE. Color-coded status tiles (green/yellow/red). Log stream as a scrollable list. The 21st.dev Slack Monitor template as reference.
 
 ## Anti-Patterns
 
-1. **God Component** -- Eine Komponente, die Chat, Tool-Visualisierung, Formular und Navigation gleichzeitig handhabt. Aufteilen in spezialisierte Subkomponenten.
-2. **Prop Drilling fuer Theme** -- Theme-Werte durch 5+ Ebenen weiterreichen. Context oder CSS Custom Properties nutzen.
-3. **Client-Side Everything** -- Alles als Client Component markieren. Server Components fuer statische Inhalte, Client Components nur fuer Interaktivitaet.
-4. **Inline Styles fuer Layout** -- style={{ marginTop: 20 }} statt konsistenter Spacing-Tokens. Tailwind-Klassen oder Token-basierte Utilities nutzen.
-5. **Modal fuer Alles** -- Jede Zusatzinfo als Modal. Inline-Expansion, Drawers oder Panels bevorzugen. Modals nur fuer unterbrechende Aktionen.
-6. **Unkontrollierte State-Explosion** -- Jede Komponente hat eigenen lokalen State fuer globale Daten. Zentralen State-Store oder Server-State (React Query/SWR) nutzen.
-7. **Hardcoded Breakpoints** -- Pixel-Werte direkt in Komponenten. Breakpoint-Tokens in der Theme-Konfiguration definieren.
-8. **Fehlende Error Boundaries** -- Ein Fehler in einer Subkomponente crasht die gesamte Anwendung. React Error Boundaries um kritische Bereiche setzen.
-9. **Tool-Ergebnisse als JSON-Dump** -- Rohe API-Responses ohne Formatierung anzeigen. Immer menschenlesbar aufbereiten.
+1. **God component** -- A single component that handles chat, tool visualization, form, and navigation simultaneously. Split into specialized subcomponents.
+2. **Prop drilling for theme** -- Passing theme values through 5+ levels. Use context or CSS custom properties.
+3. **Client-side everything** -- Marking everything as a client component. Use server components for static content, client components only for interactivity.
+4. **Inline styles for layout** -- style={{ marginTop: 20 }} instead of consistent spacing tokens. Use Tailwind classes or token-based utilities.
+5. **Modal for everything** -- Every piece of supplementary info as a modal. Prefer inline expansion, drawers, or panels. Modals only for interruptive actions.
+6. **Uncontrolled state explosion** -- Every component has its own local state for global data. Use a central state store or server state (React Query/SWR).
+7. **Hardcoded breakpoints** -- Pixel values directly in components. Define breakpoint tokens in the theme configuration.
+8. **Missing error boundaries** -- An error in a subcomponent crashes the entire application. Place React error boundaries around critical areas.
+9. **Tool results as JSON dump** -- Displaying raw API responses without formatting. Always present in a human-readable format.
 
-## Checkliste
+## Checklist
 
-- [ ] Jede Komponente hat ein typisiertes Props-Interface (TypeScript)
-- [ ] Compound Components fuer komplexe UI-Elemente (Card, Dialog, Tabs)
-- [ ] Variants mit cva oder aehnlichem System, nicht bedingte Klassen
-- [ ] Chat-Messages differenzieren nach Rolle (User, Assistant, System, Tool)
-- [ ] Streaming-Rendering fuer Agent-Antworten implementiert
-- [ ] Tool-Aufrufe haben visuelles Feedback (Loading, Success, Error)
-- [ ] Tool-Ergebnisse sind formatiert, nicht rohe JSON-Ausgabe
-- [ ] Design Tokens in drei Stufen: Global, Semantisch, Komponenten
-- [ ] Theme-Switch ueber CSS Custom Properties, nicht JS-Runtime
-- [ ] Formulare nutzen Zod-Schemas fuer Validierung
-- [ ] Server Components als Standard, Client Components nur bei Bedarf
-- [ ] Container Queries fuer komponentenbasierte Responsiveness
-- [ ] Error Boundaries um kritische UI-Bereiche
-- [ ] Mobile Touch-Targets mindestens 44x44px
-- [ ] Keyboard-Navigation fuer alle interaktiven Elemente
-- [ ] ARIA-Rollen und -Labels fuer Screen Reader
+- [ ] Every component has a typed props interface (TypeScript)
+- [ ] Compound components for complex UI elements (Card, Dialog, Tabs)
+- [ ] Variants with cva or a similar system, not conditional classes
+- [ ] Chat messages differentiate by role (User, Assistant, System, Tool)
+- [ ] Streaming rendering for agent responses implemented
+- [ ] Tool calls have visual feedback (loading, success, error)
+- [ ] Tool results are formatted, not raw JSON output
+- [ ] Design tokens in three tiers: global, semantic, component
+- [ ] Theme switch via CSS custom properties, not JS runtime
+- [ ] Forms use Zod schemas for validation
+- [ ] Server components as default, client components only when needed
+- [ ] Container queries for component-based responsiveness
+- [ ] Error boundaries around critical UI areas
+- [ ] Mobile touch targets at least 44x44px
+- [ ] Keyboard navigation for all interactive elements
+- [ ] ARIA roles and labels for screen readers
 
-## Querverweise
+## Cross-References
 
-- `16-design-trends.md` -- Trends, die Komponentendesign beeinflussen (Motion, Dark Mode)
-- `17-ui-patterns.md` -- UI-Patterns, die als Komponenten implementiert werden
-- `18-visual-direction.md` -- Visuelle Tokens (Farben, Typo, Spacing) fuer das Token-System
-- `06-accessibility.md` -- Barrierefreiheits-Anforderungen (falls vorhanden)
+- `16-design-trends.md` -- Trends that influence component design (motion, dark mode)
+- `17-ui-patterns.md` -- UI patterns that are implemented as components
+- `18-visual-direction.md` -- Visual tokens (colors, typography, spacing) for the token system
+- `06-accessibility.md` -- Accessibility requirements (if available)
 
-## Quellen
+## Sources
 
-- **21st.dev Agent SDK** (21st.dev/agents/docs) -- Vollstaendige Dokumentation analysiert: Quickstart, Core Concepts (Agent, Tool, Skill, Sandbox, Thread, Relay), Agents-Konfiguration, Tools und MCPs, System Prompts, Skills, Chat API (SSE Streaming), Backend Integration, Messages & History, Deploy (CLI), Sandboxes & Infrastructure, API Keys, Logs. 39 Dokumentationsseiten.
-- **21st.dev Templates** -- 11 analysierte Templates: Next.js Starter (Chat UI mit DuckDuckGo-Tool), Note Taker (Convex-Integration, Three-Panel), Lead Research Agent (Slack-Integration), Slack Monitor, BrowserUse Agent, Form Autocomplete (React Hook Form + Zod), Docs Assistant (llms.txt), Support Agent (Resend), Python Starter, Go Starter, Nia Chat (GitHub-Analyse).
-- **Godly Featured Products** (godly.website) -- UI-Architektur von: Amie (Kalender), Reflect (Notizen), Status (Monitoring), Notion (Docs), Linear (Project Management), Vercel (Deploy). Style-Tags: Clean, Dark, Minimal, Motion.
-- **Dribbble** (dribbble.com) -- Dashboard-Designs: Education Product Filko, Email Marketing Platform, Restaurant Management. Komponentenmuster fuer Dashboards und SaaS.
-- **Behance** (behance.net) -- UX/UI-Projekte: lifeOS AI Agents App (Agent-UI-Referenz), SmileCare Web Platform (Medical Dashboard), Lifestyle App, Charging Stations App. Komponentenstruktur und Layout-Patterns.
+- **21st.dev Agent SDK** (21st.dev/agents/docs) -- Full documentation analyzed: Quickstart, Core Concepts (Agent, Tool, Skill, Sandbox, Thread, Relay), Agent Configuration, Tools and MCPs, System Prompts, Skills, Chat API (SSE Streaming), Backend Integration, Messages & History, Deploy (CLI), Sandboxes & Infrastructure, API Keys, Logs. 39 documentation pages.
+- **21st.dev Templates** -- 11 templates analyzed: Next.js Starter (Chat UI with DuckDuckGo tool), Note Taker (Convex integration, three-panel), Lead Research Agent (Slack integration), Slack Monitor, BrowserUse Agent, Form Autocomplete (React Hook Form + Zod), Docs Assistant (llms.txt), Support Agent (Resend), Python Starter, Go Starter, Nia Chat (GitHub analysis).
+- **Godly Featured Products** (godly.website) -- UI architecture of: Amie (calendar), Reflect (notes), Status (monitoring), Notion (docs), Linear (project management), Vercel (deploy). Style tags: Clean, Dark, Minimal, Motion.
+- **Dribbble** (dribbble.com) -- Dashboard designs: Education Product Filko, Email Marketing Platform, Restaurant Management. Component patterns for dashboards and SaaS.
+- **Behance** (behance.net) -- UX/UI projects: lifeOS AI Agents App (agent UI reference), SmileCare Web Platform (medical dashboard), Lifestyle App, Charging Stations App. Component structure and layout patterns.

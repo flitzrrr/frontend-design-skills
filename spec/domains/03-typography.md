@@ -1,150 +1,150 @@
-# Domain: Typografie
+# Domain: Typography
 
-> Schriftwahl, Schriftpaarung, Groessen, Zeilenhoehe, Web-Typografie-Regeln, CSS-Umsetzung
+> Font selection, font pairing, sizing, line height, web typography rules, CSS implementation
 
-## Prinzipien
+## Principles
 
-### 1. Typografie ist User Interface
-Text ist die primaere Informationsschicht. Die typografische Gestaltung bestimmt, ob Inhalte gelesen, ueberflogen oder ignoriert werden. Typografie IST das Interface -- nicht Dekoration.
+### 1. Typography Is User Interface
+Text is the primary information layer. Typographic design determines whether content is read, scanned, or ignored. Typography IS the interface -- not decoration.
 
-### 2. Lesbarkeit vor Aesthetik
-Eine Schrift darf schoen sein, muss aber zuerst gut lesbar sein. Wenn der Nutzer sich auf die Formatierung konzentriert statt auf den Inhalt, ist die Typografie gescheitert.
+### 2. Readability Over Aesthetics
+A font may be beautiful, but it must first be highly readable. If the user focuses on the formatting rather than the content, the typography has failed.
 
-### 3. Hierarchie durch Typografie schaffen
-Verschiedene Schriftgroessen, -gewichte und -stile muessen eine klare Informationsrangfolge bilden. Der Blickverlauf muss typografisch gelenkt werden.
+### 3. Establish Hierarchy Through Typography
+Different font sizes, weights, and styles must form a clear information hierarchy. The eye path must be typographically guided.
 
-### 4. Weniger Schriften -- mehr Wirkung
-Maximal 2-3 Schriftfamilien pro Projekt. Jede zusaetzliche Schrift erhoht Ladezeit, Komplexitaet und reduziert visuelle Kohaerenz.
+### 4. Fewer Fonts -- Greater Impact
+Maximum 2-3 font families per project. Each additional font increases load time and complexity while reducing visual coherence.
 
-### 5. Emotionale Wirkung bewusst einsetzen
-Schriften transportieren Stimmung und Markenidentitaet. Eine serifenlose Grotesk wirkt modern und neutral, eine Serifenschrift klassisch und vertrauenswuerdig, eine Display-Schrift expressiv und einzigartig.
+### 5. Use Emotional Impact Deliberately
+Fonts convey mood and brand identity. A sans-serif grotesque feels modern and neutral, a serif typeface classic and trustworthy, a display font expressive and unique.
 
-## Regeln
+## Rules
 
-### Schriftwahl
+### Font Selection
 
-- **DO**: Waehle Schriften, die zur Markenidentitaet passen. Fuer Corporate-Websites: neutrale Grotesk (Inter, Geist, DM Sans). Fuer kreative Projekte: Display-Fonts mit Charakter.
-- **DO**: Pruefe die Zeichensatzabdeckung vor der Wahl: Umlaute (ae, oe, ue), scharfes S, Sonderzeichen. Fuer deutschsprachige Projekte unverzichtbar.
-- **DO**: Verwende Variable Fonts, wenn verfuegbar. Ein Font-File statt 6+ reduziert Ladezeit und bietet feinstufige Gewichtskontrolle.
-- **DO**: Bevorzuge Systemschriften oder gehoste Web-Fonts (WOFF2) gegenueber Google Fonts CDN (DSGVO-Problematik bei externem Hosting).
-- **DON'T**: Verwende mehr als 2 Schriftfamilien fuer Body-Text und Headings. Eine dritte nur fuer Akzente (Code, Zitate).
-- **DON'T**: Waehle Schriften nur nach persoenlichem Geschmack. Teste die Lesbarkeit auf verschiedenen Geraeten und Groessen.
-- **DON'T**: Verwende Comic Sans, Papyrus oder Impact in professionellen Kontexten -- niemals.
+- **DO**: Choose fonts that align with the brand identity. For corporate websites: neutral grotesque (Inter, Geist, DM Sans). For creative projects: display fonts with character.
+- **DO**: Verify character set coverage before selection: umlauts (ae, oe, ue), sharp S, special characters. Essential for German-language projects.
+- **DO**: Use variable fonts when available. One font file instead of 6+ reduces load time and provides fine-grained weight control.
+- **DO**: Prefer system fonts or self-hosted web fonts (WOFF2) over Google Fonts CDN (GDPR concerns with external hosting).
+- **DON'T**: Use more than 2 font families for body text and headings. A third only for accents (code, quotes).
+- **DON'T**: Choose fonts based solely on personal taste. Test readability on different devices and sizes.
+- **DON'T**: Use Comic Sans, Papyrus, or Impact in professional contexts -- never.
 
-### Schriftpaarung
+### Font Pairing
 
-- **DO**: Kombiniere Kontrast: Serifenschrift fuer Headlines + Serifenlose fuer Body-Text (oder umgekehrt). Kontrast zwischen Paaren erzeugt Dynamik.
-- **DO**: Halte die x-Hoehe der Paare aehnlich fuer optische Harmonie.
-- **DO**: Nutze bewaehrte Kombinationen: Playfair Display + Source Sans Pro, Merriweather + Open Sans, Poppins + Inter.
-- **DON'T**: Kombiniere zwei aehnliche Serifenlose (z.B. Helvetica + Arial). Fehlender Kontrast wirkt unentschlossen.
-- **DON'T**: Kombiniere mehr als 3 Schriftfamilien. Es entsteht visuelles Chaos.
+- **DO**: Combine with contrast: serif font for headlines + sans-serif for body text (or vice versa). Contrast between pairs creates dynamism.
+- **DO**: Keep the x-height of paired fonts similar for optical harmony.
+- **DO**: Use proven combinations: Playfair Display + Source Sans Pro, Merriweather + Open Sans, Poppins + Inter.
+- **DON'T**: Combine two similar sans-serifs (e.g., Helvetica + Arial). Lack of contrast appears indecisive.
+- **DON'T**: Combine more than 3 font families. It creates visual chaos.
 
-### Groessen & Skala
+### Sizing & Scale
 
-- **DO**: Verwende eine typografische Skala basierend auf einem Verhaeltnis. Empfohlen: Major Third (1.250) oder Perfect Fourth (1.333).
-  - Beispiel (Basis 16px, Major Third): 16 / 20 / 25 / 31 / 39 / 49px
-- **DO**: Setze die Body-Schriftgroesse auf mindestens 16px (besser 18px) fuer Bildschirmtext.
-- **DO**: Headlines auf Mobile mindestens 24px, auf Desktop mindestens 32px.
-- **DO**: Verwende `clamp()` in CSS fuer fluid responsive Schriftgroessen: `font-size: clamp(1rem, 2.5vw, 2rem)`.
-- **DON'T**: Verwende Schriftgroessen unter 14px fuer lesbaren Inhalt. Fusszeilen und rechtliche Hinweise: Minimum 12px.
-- **DON'T**: Springe zwischen Groessen ohne System. Jede verwendete Groesse muss Teil der definierten Skala sein.
+- **DO**: Use a typographic scale based on a ratio. Recommended: Major Third (1.250) or Perfect Fourth (1.333).
+  - Example (base 16px, Major Third): 16 / 20 / 25 / 31 / 39 / 49px
+- **DO**: Set the body font size to at least 16px (preferably 18px) for screen text.
+- **DO**: Headlines at least 24px on mobile, at least 32px on desktop.
+- **DO**: Use `clamp()` in CSS for fluid responsive font sizes: `font-size: clamp(1rem, 2.5vw, 2rem)`.
+- **DON'T**: Use font sizes below 14px for readable content. Footers and legal notices: minimum 12px.
+- **DON'T**: Jump between sizes without a system. Every size used must be part of the defined scale.
 
-### Zeilenhoehe & Zeilenlaenge
+### Line Height & Line Length
 
-- **DO**: Setze die Zeilenhoehe (line-height) fuer Body-Text auf 1.5 bis 1.75 (relativ zur Schriftgroesse).
-- **DO**: Setze die Zeilenhoehe fuer Headlines auf 1.1 bis 1.3 (enger als Body).
-- **DO**: Halte die Zeilenlaenge (Measure) zwischen 45-75 Zeichen pro Zeile. Optimal: 65 Zeichen. In CSS: `max-width: 65ch` auf Textcontainern.
-- **DON'T**: Verwende Zeilenhoehe 1.0 oder darunter fuer mehrzeiligen Text. Es entsteht eine unlesbare Textwand.
-- **DON'T**: Lasse Textzeilen ueber die volle Viewport-Breite laufen. Ab 80+ Zeichen pro Zeile sinkt die Lesbarkeit drastisch.
+- **DO**: Set the line height for body text to 1.5 to 1.75 (relative to font size).
+- **DO**: Set the line height for headlines to 1.1 to 1.3 (tighter than body).
+- **DO**: Keep the line length (measure) between 45-75 characters per line. Optimal: 65 characters. In CSS: `max-width: 65ch` on text containers.
+- **DON'T**: Use a line height of 1.0 or below for multi-line text. It creates an unreadable wall of text.
+- **DON'T**: Let text lines run the full viewport width. Beyond 80+ characters per line, readability drops dramatically.
 
-### Abstaaende & Rhythmus
+### Spacing & Rhythm
 
-- **DO**: Setze den Abstand zwischen Absaetzen auf das 1-1.5-fache der Zeilenhoehe.
-- **DO**: Setze den Abstand VOR einer Headline groesser als den Abstand NACH einer Headline. Die Headline gehoert zum folgenden, nicht zum vorherigen Absatz.
-- **DO**: Verwende `letter-spacing` (Laufweite) sparsam: Leicht positiv (+0.02em) fuer Uppercase-Text und kleine Groessen. Negativ (-0.01em) fuer sehr grosse Headlines.
-- **DON'T**: Verwende identische Abstaende ueberall. Vertikaler Rhythmus braucht Variation basierend auf Hierarchie.
+- **DO**: Set paragraph spacing to 1-1.5 times the line height.
+- **DO**: Set the space BEFORE a headline larger than the space AFTER a headline. The headline belongs to the following paragraph, not the preceding one.
+- **DO**: Use `letter-spacing` (tracking) sparingly: slightly positive (+0.02em) for uppercase text and small sizes. Negative (-0.01em) for very large headlines.
+- **DON'T**: Use identical spacing everywhere. Vertical rhythm requires variation based on hierarchy.
 
-### Textgestaltung
+### Text Styling
 
-- **DO**: Verwende Blocksatz nur mit aktivierter Silbentrennung (`hyphens: auto`). Ohne Silbentrennung entstehen haeessliche Luecken.
-- **DO**: Bevorzuge Flattersatz (text-align: left) fuer Web-Content. Er ist leichter lesbar als Blocksatz.
-- **DO**: Nutze `text-wrap: balance` fuer Headlines, um optisch gleichmaessige Zeilenumbrueche zu erzwingen.
-- **DO**: Hebe Wichtiges hervor mit `font-weight: 600-700`, nicht mit Unterstrichen (verwechselbar mit Links) oder CAPSLOCK (wirkt aggressiv, schlechte Lesbarkeit).
-- **DON'T**: Verwende Unterstreichung als Textauszeichnung -- im Web bedeutet Unterstrich immer "Link".
-- **DON'T**: Setze laengere Texte in Versalien (Grossbuchstaben). Versalien nur fuer kurze Labels, Buttons oder Eyebrow-Texte (maximal 3-4 Woerter).
+- **DO**: Use justified text only with hyphenation enabled (`hyphens: auto`). Without hyphenation, unsightly gaps appear.
+- **DO**: Prefer ragged-right alignment (text-align: left) for web content. It is easier to read than justified text.
+- **DO**: Use `text-wrap: balance` for headlines to enforce visually even line breaks.
+- **DO**: Emphasize important text with `font-weight: 600-700`, not with underlines (confusable with links) or ALL CAPS (appears aggressive, poor readability).
+- **DON'T**: Use underlining as text emphasis -- on the web, underline always means "link."
+- **DON'T**: Set longer passages in uppercase (capital letters). Uppercase only for short labels, buttons, or eyebrow text (maximum 3-4 words).
 
 ### Performance
 
-- **DO**: Lade Fonts im WOFF2-Format (beste Komprimierung).
-- **DO**: Nutze `font-display: swap` um unsichtbaren Text waehrend des Font-Ladens zu vermeiden.
-- **DO**: Preloade die wichtigste Schrift: `<link rel="preload" href="font.woff2" as="font" type="font/woff2" crossorigin>`.
-- **DO**: Subsette Fonts, wenn nur lateinische Zeichen benoetigt werden (kann 60-80% Dateigroesse sparen).
-- **DON'T**: Lade mehr als 4 Font-Dateien (inkl. Gewichte). Jede Datei verzoegert das Rendering.
+- **DO**: Load fonts in WOFF2 format (best compression).
+- **DO**: Use `font-display: swap` to prevent invisible text during font loading.
+- **DO**: Preload the most important font: `<link rel="preload" href="font.woff2" as="font" type="font/woff2" crossorigin>`.
+- **DO**: Subset fonts if only Latin characters are needed (can save 60-80% file size).
+- **DON'T**: Load more than 4 font files (including weights). Each file delays rendering.
 
 ## Patterns
 
-### Typografische Hierarchie (Standard-Setup)
-**Wann**: Jedes Webprojekt.
-**Umsetzung**:
-- H1: 40-56px, Bold, primaere Schrift, `line-height: 1.1`
-- H2: 32-40px, SemiBold, primaere Schrift, `line-height: 1.2`
-- H3: 24-28px, SemiBold, primaere oder sekundaere Schrift, `line-height: 1.3`
-- Body: 16-18px, Regular, sekundaere Schrift, `line-height: 1.6`
-- Small/Caption: 14px, Regular, sekundaere Schrift, `line-height: 1.5`
+### Typographic Hierarchy (Standard Setup)
+**When**: Every web project.
+**Implementation**:
+- H1: 40-56px, Bold, primary font, `line-height: 1.1`
+- H2: 32-40px, SemiBold, primary font, `line-height: 1.2`
+- H3: 24-28px, SemiBold, primary or secondary font, `line-height: 1.3`
+- Body: 16-18px, Regular, secondary font, `line-height: 1.6`
+- Small/Caption: 14px, Regular, secondary font, `line-height: 1.5`
 - Eyebrow/Label: 12-14px, SemiBold, Uppercase, `letter-spacing: 0.05em`
 
 ### Fluid Typography
-**Wann**: Responsive Websites, die zwischen Mobile und Desktop skalieren.
-**Umsetzung**: `font-size: clamp(min, preferred, max)` auf allen Textebenen. Keine Media-Query-Breakpoints fuer Schriftgroessen noetig.
-**Beispiel**: `clamp(2rem, 5vw, 4rem)` fuer Headlines.
+**When**: Responsive websites that scale between mobile and desktop.
+**Implementation**: `font-size: clamp(min, preferred, max)` on all text levels. No media query breakpoints needed for font sizes.
+**Example**: `clamp(2rem, 5vw, 4rem)` for headlines.
 
 ### Editorial Typography
-**Wann**: Blogs, Magazine, Long-Form-Content.
-**Umsetzung**: Serifenschrift fuer Body (Georgia, Lora, Merriweather). Groessere Schrift (18-20px). Engere Zeilenlaenge (max 60ch). Drop-Caps fuer Artikelanfaenge. Pull-Quotes mit Display-Schrift.
+**When**: Blogs, magazines, long-form content.
+**Implementation**: Serif font for body (Georgia, Lora, Merriweather). Larger font size (18-20px). Narrower line length (max 60ch). Drop caps for article openings. Pull quotes with a display font.
 
 ## Anti-Patterns
 
-### Textwueste
-Langer Fliesstext ohne Struktur, Zwischenueberschriften oder visuelle Pausen. **Loesung**: Alle 2-3 Absaetze eine Zwischenueberschrift. Aufzaehlungen, Zitate und visuelle Elemente als Rhythmusgeber.
+### Wall of Text
+Long continuous text without structure, subheadings, or visual pauses. **Solution**: Insert a subheading every 2-3 paragraphs. Use lists, quotes, and visual elements as rhythm markers.
 
-### Schriften-Overload
-Mehr als 3 verschiedene Schriftfamilien. Uneinheitliche Gewichte. Zufaellige Groessen. **Loesung**: 2 Schriftfamilien, definierte Skala, dokumentierte Anwendungsregeln.
+### Font Overload
+More than 3 different font families. Inconsistent weights. Random sizes. **Solution**: 2 font families, a defined scale, documented usage rules.
 
-### Zu kleine Schrift
-Body unter 16px, Buttons unter 14px, Labels unter 12px. Besonders auf Mobile problematisch. **Loesung**: Body mindestens 16px, auf Mobile eher 18px. Readability-Test auf echten Geraeten.
+### Text Too Small
+Body below 16px, buttons below 14px, labels below 12px. Especially problematic on mobile. **Solution**: Body at least 16px, on mobile preferably 18px. Readability test on real devices.
 
-### Mangelnder Kontrast
-Hellgrauer Text auf weissem Hintergrund (z.B. #999 auf #fff). **Loesung**: Minimum 4.5:1 Kontrastverhaeelltnis fuer Body-Text (WCAG AA). Fuer grosse Headlines (>= 24px): mindestens 3:1.
+### Insufficient Contrast
+Light gray text on a white background (e.g., #999 on #fff). **Solution**: Minimum 4.5:1 contrast ratio for body text (WCAG AA). For large headlines (>= 24px): at least 3:1.
 
-## Checkliste
+## Checklist
 
-- [ ] Maximal 2-3 Schriftfamilien im Einsatz?
-- [ ] Typografische Skala definiert und konsequent angewendet?
-- [ ] Body-Schriftgroesse mindestens 16px?
-- [ ] Zeilenhoehe Body 1.5-1.75, Headlines 1.1-1.3?
-- [ ] Zeilenlaenge 45-75 Zeichen (ideal 65ch)?
-- [ ] Fonts als WOFF2 geladen mit `font-display: swap`?
-- [ ] Maximal 4 Font-Dateien geladen?
-- [ ] Kontrastverhaeeltnis Body-Text mindestens 4.5:1?
-- [ ] Keine Unterstreichung als Textauszeichnung (nur fuer Links)?
-- [ ] Kein Blocksatz ohne Silbentrennung?
-- [ ] `clamp()` oder fluid Scaling fuer responsive Groessen?
-- [ ] Abstand vor Headlines groesser als nach Headlines?
-- [ ] Umlaute und Sonderzeichen in der gewaehlten Schrift vorhanden?
-- [ ] Fonts self-hosted (nicht Google Fonts CDN) fuer DSGVO?
+- [ ] Maximum 2-3 font families in use?
+- [ ] Typographic scale defined and consistently applied?
+- [ ] Body font size at least 16px?
+- [ ] Line height body 1.5-1.75, headlines 1.1-1.3?
+- [ ] Line length 45-75 characters (ideal 65ch)?
+- [ ] Fonts loaded as WOFF2 with `font-display: swap`?
+- [ ] Maximum 4 font files loaded?
+- [ ] Contrast ratio for body text at least 4.5:1?
+- [ ] No underlining as text emphasis (only for links)?
+- [ ] No justified text without hyphenation?
+- [ ] `clamp()` or fluid scaling for responsive sizes?
+- [ ] Space before headlines greater than space after headlines?
+- [ ] Umlauts and special characters available in the chosen font?
+- [ ] Fonts self-hosted (not Google Fonts CDN) for GDPR compliance?
 
-## Querverweise
+## Cross-References
 
-- [01-UI-Design](01-ui-design.md) -- Typografie als Kernelement der visuellen Hierarchie
-- [04-Farbtheorie](04-color-theory.md) -- Schriftfarbe und Kontrastverhaeeltnisse
-- [05-Barrierefreiheit](05-accessibility.md) -- WCAG-Kontrastvorgaben fuer Text
-- [07-Responsive Design](07-responsive-design.md) -- Fluid Typography ueber Breakpoints
-- [10-Branding](10-branding.md) -- Schrift als Markenelement
+- [01-UI Design](01-ui-design.md) -- Typography as a core element of visual hierarchy
+- [04-Color Theory](04-color-theory.md) -- Font color and contrast ratios
+- [05-Accessibility](05-accessibility.md) -- WCAG contrast requirements for text
+- [07-Responsive Design](07-responsive-design.md) -- Fluid typography across breakpoints
+- [10-Branding](10-branding.md) -- Font as a brand element
 
-## Quellen
+## Sources
 
-- webdesign-journal.de: "Typo-Guide 2024 -- Typografie verstehen & gestalten" (Hauptquelle: Grundregeln, Readability, CSS-Eigenschaften, Best Practices, umfangreiche Beispiele)
-- webdesign-journal.de: Verlinkte Artikel zu Schriftarten, typographischer Hierarchie, Leseverhalten, Typographie-Trends, UI-Schriften, serifenlosen Schriftarten
-- Awwwards: Typografische Trends aus preisgekroenten Websites (grosse Display-Headlines, Variable Fonts, experimentelle Typo bei artefakt.mov, fluid.glass)
-- Dribbble: Trending Typo-Patterns (SaaS-Typo-Systeme, Dashboard-Typografie)
-- Behance: Aktuelle Schrift- und Layout-Trends aus UI/UX-Projekten
+- webdesign-journal.de: "Typo Guide 2024 -- Understanding & Designing Typography" (primary source: fundamentals, readability, CSS properties, best practices, extensive examples)
+- webdesign-journal.de: Referenced articles on typefaces, typographic hierarchy, reading behavior, typography trends, UI fonts, sans-serif typefaces
+- Awwwards: Typographic trends from award-winning websites (large display headlines, variable fonts, experimental typography at artefakt.mov, fluid.glass)
+- Dribbble: Trending typography patterns (SaaS type systems, dashboard typography)
+- Behance: Current font and layout trends from UI/UX projects

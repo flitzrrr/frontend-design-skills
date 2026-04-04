@@ -1,143 +1,143 @@
 # Domain: UX Design
 
-> Nutzerforschung, Interaktionsmuster, Informationsarchitektur, UX-Methoden
+> User research, interaction patterns, information architecture, UX methods
 
-## Prinzipien
+## Principles
 
-### 1. Der Nutzer bestimmt das Design -- nicht der Designer
-Jede Design-Entscheidung muss sich an realen Nutzerdaten orientieren. Annahmen ohne Validierung sind Spekulationen. User Research ist keine optionale Phase, sondern die Grundlage.
+### 1. The User Determines the Design -- Not the Designer
+Every design decision must be guided by real user data. Assumptions without validation are speculation. User research is not an optional phase but the foundation.
 
-### 2. Erlebnisse statt Oberflaechen gestalten
-UX Design geht ueber die visuelle Gestaltung hinaus. Es umfasst die gesamte Interaktion eines Nutzers mit einem Produkt -- von der ersten Wahrnehmung bis zur langfristigen Nutzung.
+### 2. Design Experiences, Not Surfaces
+UX design goes beyond visual presentation. It encompasses the entire interaction a user has with a product -- from initial perception to long-term usage.
 
-### 3. Einfachheit schlaegt Vollstaendigkeit
-Eine Funktion, die jeder Nutzer versteht, ist wertvoller als zehn Funktionen, die niemand findet. Reduziere Komplexitaet auf das Minimum, das den Nutzerzweck erfuellt.
+### 3. Simplicity Beats Completeness
+One feature that every user understands is more valuable than ten features no one can find. Reduce complexity to the minimum that fulfills the user's purpose.
 
-### 4. Emotionen sind messbare Erfolgsfaktoren
-Positive Nutzererlebnisse erzeugen Vertrauen, Wiederkehr und Empfehlung. Negative Erlebnisse erzeugen Absprung und Reputationsschaden. UX ist kein Soft-Faktor -- es ist direkt geschaeftskritisch.
+### 4. Emotions Are Measurable Success Factors
+Positive user experiences generate trust, return visits, and referrals. Negative experiences cause churn and reputational damage. UX is not a soft factor -- it is directly business-critical.
 
-### 5. Iteration ueber Perfektion
-Kein Design ist beim ersten Versuch optimal. Schnelle Prototypen, fruehes Testen und kontinuierliches Verbessern fuehren zu besseren Ergebnissen als lange Planungsphasen.
+### 5. Iteration Over Perfection
+No design is optimal on the first attempt. Rapid prototypes, early testing, and continuous improvement lead to better outcomes than prolonged planning phases.
 
-## Regeln
+## Rules
 
-### Die 5 Ebenen der User Experience
+### The 5 Planes of User Experience
 
-- **DO**: Gestalte UX nach dem 5-Ebenen-Modell (Garrett): Strategie > Umfang > Struktur > Raster > Oberflaeche. Arbeite von unten nach oben -- nie die Oberflaeche gestalten, bevor Strategie und Struktur stehen.
-- **DO**: Definiere auf Ebene 1 (Strategie) klar: Wer sind die Nutzer? Was sind ihre Ziele? Was sind die Geschaeftsziele?
-- **DO**: Priorisiere auf Ebene 2 (Umfang) Funktionen und Inhalte nach Nutzerbedarf, nicht nach Stakeholder-Wuenschen.
-- **DON'T**: Springe direkt zu Visual Design (Ebene 5), ohne die darunterliegenden Ebenen definiert zu haben.
+- **DO**: Design UX according to the 5-plane model (Garrett): Strategy > Scope > Structure > Skeleton > Surface. Work from bottom to top -- never design the surface before strategy and structure are established.
+- **DO**: At Plane 1 (Strategy), clearly define: Who are the users? What are their goals? What are the business goals?
+- **DO**: At Plane 2 (Scope), prioritize features and content based on user needs, not stakeholder wishes.
+- **DON'T**: Jump directly to visual design (Plane 5) without having defined the underlying planes.
 
-### Nutzerforschung
+### User Research
 
-- **DO**: Fuehre mindestens 5 Nutzerinterviews oder Usability-Tests durch, bevor du mit dem Design beginnst.
-- **DO**: Erstelle datenbasierte Personas. Jede Persona braucht: Name, Demografie, Ziele, Schmerzpunkte, Kontext der Nutzung.
-- **DO**: Nutze Empathy Maps als Schnellformat: Was denkt, fuehlt, sagt und tut der Nutzer?
-- **DON'T**: Erstelle Personas auf Basis von Annahmen des Teams. Jede Persona muss durch mindestens 3 reale Datenpunkte gestuetzt sein.
-- **DON'T**: Teste nur mit Kollegen oder Freunden. Teste mit der realen Zielgruppe.
+- **DO**: Conduct at least 5 user interviews or usability tests before beginning the design.
+- **DO**: Create data-driven personas. Each persona requires: name, demographics, goals, pain points, usage context.
+- **DO**: Use empathy maps as a quick format: What does the user think, feel, say, and do?
+- **DON'T**: Create personas based on team assumptions. Each persona must be supported by at least 3 real data points.
+- **DON'T**: Test only with colleagues or friends. Test with the actual target audience.
 
-### Informationsarchitektur (IA)
+### Information Architecture (IA)
 
-- **DO**: Strukturiere Inhalte nach dem mentalen Modell der Nutzer, nicht nach der Unternehmensstruktur.
-- **DO**: Fuehre Card-Sorting durch, um die Inhaltsstruktur zu validieren.
-- **DO**: Halte die Navigationstiefe flach: Maximal 3 Klicks bis zum Zielinhalt (3-Klick-Regel als Orientierung, nicht als Dogma).
-- **DO**: Benenne Navigationspunkte in der Sprache der Nutzer, nicht im Fachjargon des Unternehmens.
-- **DON'T**: Erstelle Mega-Menues mit mehr als 7 Hauptkategorien. Das ueberfordert das Arbeitsgedaechtnis (Miller's Law: 7 plus/minus 2).
+- **DO**: Structure content according to the user's mental model, not the organizational structure.
+- **DO**: Conduct card sorting to validate the content structure.
+- **DO**: Keep the navigation depth shallow: maximum 3 clicks to reach target content (3-click rule as a guideline, not a dogma).
+- **DO**: Label navigation items in the user's language, not in corporate jargon.
+- **DON'T**: Create mega menus with more than 7 main categories. This overwhelms working memory (Miller's Law: 7 plus/minus 2).
 
-### Interaktionsdesign
+### Interaction Design
 
-- **DO**: Gib sofortiges Feedback auf jede Nutzeraktion (Hover-States, Ladeanzeigen, Bestaetigungen). Maximale Wartezeit ohne Feedback: 400ms.
-- **DO**: Gestalte Fehlerbehandlung hilfreich: Sage dem Nutzer WAS schiefging und WIE er es beheben kann.
-- **DO**: Biete Undo-Moeglichkeiten fuer destruktive Aktionen (Loeschen, Senden). Mindestens 5 Sekunden Rueckgaengig-Fenster.
-- **DO**: Reduziere die Anzahl der Entscheidungen pro Seite. Hick's Law: Die Entscheidungszeit steigt logarithmisch mit der Anzahl der Optionen.
-- **DON'T**: Zeige Fehlermeldungen erst nach dem Absenden eines Formulars. Inline-Validierung in Echtzeit ist Standard.
-- **DON'T**: Nutze Bestaetigungsdialoge fuer triviale Aktionen. Reserviere sie fuer irreversible oder kritische Handlungen.
+- **DO**: Provide immediate feedback for every user action (hover states, loading indicators, confirmations). Maximum wait time without feedback: 400ms.
+- **DO**: Design error handling to be helpful: Tell the user WHAT went wrong and HOW to fix it.
+- **DO**: Offer undo capabilities for destructive actions (delete, send). Minimum 5-second undo window.
+- **DO**: Reduce the number of decisions per page. Hick's Law: Decision time increases logarithmically with the number of options.
+- **DON'T**: Show error messages only after form submission. Real-time inline validation is the standard.
+- **DON'T**: Use confirmation dialogs for trivial actions. Reserve them for irreversible or critical operations.
 
-### UX-Gesetze anwenden
+### Applying UX Laws
 
-- **DO**: Beachte Fitts' Gesetz -- interaktive Elemente muessen gross genug und nah genug am Erwartungsort sein. Mindestgroesse fuer Touch-Targets: 44x44px.
-- **DO**: Beachte Jakob's Law -- Nutzer verbringen die meiste Zeit auf ANDEREN Websites. Halte dich an etablierte Konventionen.
-- **DO**: Beachte die Doherty-Schwelle -- Systemantworten unter 400ms fueehlen sich sofortig an. Darueeber braucht es Ladeindikatoren.
-- **DO**: Beachte das Postel-Gesetz -- sei grosszuegig bei dem, was du vom Nutzer akzeptierst, und streng bei dem, was du ausgibst.
+- **DO**: Observe Fitts's Law -- interactive elements must be large enough and close enough to the expected position. Minimum size for touch targets: 44x44px.
+- **DO**: Observe Jakob's Law -- users spend most of their time on OTHER websites. Adhere to established conventions.
+- **DO**: Observe the Doherty Threshold -- system responses under 400ms feel instantaneous. Beyond that, loading indicators are required.
+- **DO**: Observe Postel's Law -- be generous in what you accept from the user, and strict in what you output.
 
 ### User Flows
 
-- **DO**: Definiere fuer jede Seite einen primaeren User Flow (Happy Path) und mindestens 2 Alternativpfade (Edge Cases, Fehlerfaelle).
-- **DO**: Dokumentiere User Flows als Flussdiagramme mit Entscheidungspunkten, Aktionen und Endpunkten.
-- **DO**: Validiere User Flows mit realen Nutzern, bevor du Wireframes erstellst.
-- **DON'T**: Designe Flows, die Nutzer in Sackgassen fuehren (Seiten ohne naechste Aktion oder Rueckweg).
+- **DO**: Define a primary user flow (happy path) and at least 2 alternative paths (edge cases, error scenarios) for every page.
+- **DO**: Document user flows as flowcharts with decision points, actions, and endpoints.
+- **DO**: Validate user flows with real users before creating wireframes.
+- **DON'T**: Design flows that lead users into dead ends (pages without a next action or way back).
 
 ## Patterns
 
 ### Progressive Disclosure
-**Wann**: Komplexe Inhalte, lange Formulare, umfangreiche Einstellungen.
-**Umsetzung**: Zeige nur das Wesentliche auf der ersten Ebene. Biete "Mehr erfahren"-Optionen fuer Details. Mehrstufige Formulare statt einem langen Formular.
-**Vorteil**: Reduziert kognitive Uebberlastung und senkt die Einstiegshuerde.
+**When**: Complex content, long forms, extensive settings.
+**Implementation**: Show only the essentials on the first level. Offer "Learn more" options for details. Multi-step forms instead of one long form.
+**Benefit**: Reduces cognitive overload and lowers the entry barrier.
 
-### Onboarding-Flow
-**Wann**: Neue Nutzer, komplexe Anwendungen, SaaS-Produkte.
-**Umsetzung**: Maximal 3-5 Schritte. Fortschrittsanzeige sichtbar. Jeder Schritt hat eine klare Aktion. Ueberspringen-Option anbieten. Nach Abschluss: Direkter Zugang zum Kernwert des Produkts.
+### Onboarding Flow
+**When**: New users, complex applications, SaaS products.
+**Implementation**: Maximum 3-5 steps. Progress indicator visible. Each step has a clear action. Offer a skip option. After completion: direct access to the core value of the product.
 
-### Suchzentriertes Design
-**Wann**: Content-lastige Websites, E-Commerce, Wissensdatenbanken.
-**Umsetzung**: Prominente Suchleiste (kein verstecktes Lupen-Icon). Autocomplete mit Sofortergebnissen. Filteroptionen nach Kategorien. Null-Ergebnis-Seite mit alternativen Vorschlaegen.
+### Search-Centered Design
+**When**: Content-heavy websites, e-commerce, knowledge bases.
+**Implementation**: Prominent search bar (not a hidden magnifying glass icon). Autocomplete with instant results. Filter options by category. Zero-results page with alternative suggestions.
 
-### Feedback-Loop
-**Wann**: Jede Nutzerinteraktion.
-**Umsetzung**: Visuelles Feedback (Hover, Active-State), System-Feedback (Ladeanzeige), Ergebnis-Feedback (Erfolgsmeldung). Taktiles Feedback auf Mobile (Vibration bei kritischen Aktionen).
+### Feedback Loop
+**When**: Every user interaction.
+**Implementation**: Visual feedback (hover, active state), system feedback (loading indicator), result feedback (success message). Haptic feedback on mobile (vibration for critical actions).
 
 ### Empty States
-**Wann**: Leere Listen, neue Accounts, keine Suchergebnisse.
-**Umsetzung**: Niemals leere Flaechen zeigen. Immer: Erklaerung + Handlungsaufforderung. "Du hast noch keine Projekte. Erstelle dein erstes Projekt." Mit passendem Illustration/Icon.
+**When**: Empty lists, new accounts, no search results.
+**Implementation**: Never show empty areas. Always provide: explanation + call to action. "You don't have any projects yet. Create your first project." Accompanied by a relevant illustration/icon.
 
 ## Anti-Patterns
 
 ### Feature Creep
-Immer mehr Funktionen hinzufuegen, ohne bestehende zu validieren. Ergebnis: Aufgeblaehtes, unuebersichtliches Produkt. **Loesung**: Jedes Feature muss einen validierten Nutzerbedarf adressieren. Wenn weniger als 20% der Nutzer eine Funktion nutzen, entfernen oder verstecken.
+Continuously adding features without validating existing ones. Result: a bloated, cluttered product. **Solution**: Every feature must address a validated user need. If fewer than 20% of users use a feature, remove or hide it.
 
 ### Assumption-Driven Design
-Design-Entscheidungen auf Basis von "Ich denke, der Nutzer will..." **Loesung**: Mindestens 3 Datenpunkte (Analytics, Interviews, Tests) fuer jede wesentliche Entscheidung.
+Design decisions based on "I think the user wants..." **Solution**: At least 3 data points (analytics, interviews, tests) for every significant decision.
 
 ### The Happy Path Only
-Nur den Idealfall gestalten, Fehlerfaelle ignorieren. **Loesung**: Fuer jeden Flow mindestens 3 Fehlerfaelle definieren und gestalten (leere Daten, Netzwerkfehler, ungueltige Eingabe).
+Designing only the ideal scenario while ignoring error cases. **Solution**: For every flow, define and design at least 3 error cases (empty data, network error, invalid input).
 
-### Kognitiver Overload
-Zu viele Optionen, zu viel Text, zu viele Interaktionsmoeglichkeiten pro Seite. **Loesung**: Miller's Law beachten (7 plus/minus 2 Chunks). Eine Seite = ein Hauptziel.
+### Cognitive Overload
+Too many options, too much text, too many interaction possibilities per page. **Solution**: Observe Miller's Law (7 plus/minus 2 chunks). One page = one primary goal.
 
 ### Ignoring Context
-Gleiche UX fuer alle Geraete und Kontexte. **Loesung**: Mobile Nutzer sind oft unterwegs, abgelenkt, mit einer Hand bedienend. Desktop-Nutzer haben mehr Aufmerksamkeit und Bildschirmflaeche. Gestalte kontextabhaengig.
+Same UX for all devices and contexts. **Solution**: Mobile users are often on the go, distracted, operating with one hand. Desktop users have more attention and screen space. Design context-dependently.
 
-## Checkliste
+## Checklist
 
-- [ ] Strategie-Ebene definiert: Nutzer-Ziele und Geschaeftsziele dokumentiert?
-- [ ] Mindestens 3 datenbasierte Personas erstellt?
-- [ ] User Flows als Flussdiagramme dokumentiert (Happy Path + Edge Cases)?
-- [ ] Informationsarchitektur validiert (Card Sorting oder Tree Testing)?
-- [ ] Navigationspunkte in Nutzersprache benannt (kein interner Jargon)?
-- [ ] Navigationstiefe maximal 3 Ebenen?
-- [ ] Sofortiges Feedback auf jede Nutzeraktion (unter 400ms)?
-- [ ] Fehlerbehandlung hilfreich gestaltet (WAS + WIE beheben)?
-- [ ] Undo-Moeglichkeit fuer destruktive Aktionen?
-- [ ] Inline-Validierung bei Formularen?
-- [ ] Empty States mit Erklaerung und Handlungsaufforderung?
-- [ ] Touch-Targets mindestens 44x44px?
-- [ ] Maximal 7 Hauptnavigationspunkte?
-- [ ] Progressive Disclosure bei komplexen Inhalten angewendet?
-- [ ] Kein Feature ohne validierten Nutzerbedarf?
+- [ ] Strategy plane defined: user goals and business goals documented?
+- [ ] At least 3 data-driven personas created?
+- [ ] User flows documented as flowcharts (happy path + edge cases)?
+- [ ] Information architecture validated (card sorting or tree testing)?
+- [ ] Navigation items labeled in user language (no internal jargon)?
+- [ ] Navigation depth maximum 3 levels?
+- [ ] Immediate feedback on every user action (under 400ms)?
+- [ ] Error handling designed to be helpful (WHAT + HOW to fix)?
+- [ ] Undo capability for destructive actions?
+- [ ] Inline validation on forms?
+- [ ] Empty states with explanation and call to action?
+- [ ] Touch targets at least 44x44px?
+- [ ] Maximum 7 main navigation items?
+- [ ] Progressive disclosure applied for complex content?
+- [ ] No feature without validated user need?
 
-## Querverweise
+## Cross-References
 
-- [01-UI-Design](01-ui-design.md) -- Visuelle Umsetzung der UX-Konzepte
-- [05-Barrierefreiheit](05-accessibility.md) -- Inklusives Design als UX-Grundpfeiler
-- [06-Usability](06-usability.md) -- Testmethoden und Heuristiken
-- [08-Navigation](08-navigation.md) -- IA-Umsetzung in Navigationsstrukturen
-- [11-Customer-Journey](11-customer-journey.md) -- UX im Gesamtkontext der Nutzerreise
-- [12-Designprozess](12-design-process.md) -- UX-Methoden im Projektablauf
+- [01-UI Design](01-ui-design.md) -- Visual implementation of UX concepts
+- [05-Accessibility](05-accessibility.md) -- Inclusive design as a UX cornerstone
+- [06-Usability](06-usability.md) -- Testing methods and heuristics
+- [08-Navigation](08-navigation.md) -- IA implementation in navigation structures
+- [11-Customer Journey](11-customer-journey.md) -- UX in the overall context of the user journey
+- [12-Design Process](12-design-process.md) -- UX methods in the project workflow
 
-## Quellen
+## Sources
 
-- webdesign-journal.de: "User Experience Design -- Nutzererlebnisse gestalten" (Hauptquelle: 5-Ebenen-Modell, UX-Methoden, Erfolgsfaktoren)
-- webdesign-journal.de: "Usability -- So gestaltest du eine benutzerfreundliche Website" (UX-Gesetze, Interaktionsdesign)
-- webdesign-journal.de: Referenzierte UX-Gesetze (Fitts, Miller, Doherty, Postel, Jakob's Law)
-- Awwwards: Preisgekroente UX-Konzepte (Interaktionsmuster, Progressive Disclosure, Onboarding-Flows)
-- Dribbble: Trending SaaS/Dashboard-Designs (Empty States, Onboarding, Search-Patterns)
+- webdesign-journal.de: "User Experience Design -- Designing User Experiences" (primary source: 5-plane model, UX methods, success factors)
+- webdesign-journal.de: "Usability -- How to Design a User-Friendly Website" (UX laws, interaction design)
+- webdesign-journal.de: Referenced UX laws (Fitts, Miller, Doherty, Postel, Jakob's Law)
+- Awwwards: Award-winning UX concepts (interaction patterns, progressive disclosure, onboarding flows)
+- Dribbble: Trending SaaS/dashboard designs (empty states, onboarding, search patterns)

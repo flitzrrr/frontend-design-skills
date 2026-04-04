@@ -1,142 +1,142 @@
-# Webdesign-Review -- Workflow (Referenz)
+# Webdesign-Review -- Workflow (Reference)
 
-## Review-Ablauf im Detail
+## Review Process in Detail
 
-### Phase 1: Kontext erfassen
+### Phase 1: Gather Context
 
-Bevor das Review beginnt, klaere:
-- **Zielgruppe**: Wer sind die Nutzer? Alter, Technik-Affinitaet, Geraete?
-- **Geschaeftsziele**: Was soll die Website erreichen? (Leads, Verkaeufe, Information)
-- **Branche**: Welche Konventionen und Erwartungen gelten?
-- **Wettbewerber**: Wer sind die direkten Konkurrenten?
-- **Scope**: Welche Seiten/Screens werden geprueft?
+Before the review begins, clarify:
+- **Target Audience**: Who are the users? Age, technical affinity, devices?
+- **Business Goals**: What should the website achieve? (Leads, sales, information)
+- **Industry**: What conventions and expectations apply?
+- **Competitors**: Who are the direct competitors?
+- **Scope**: Which pages/screens are being reviewed?
 
-### Phase 2: Gesamtbetrachtung (5 Minuten)
+### Phase 2: Overall Assessment (5 minutes)
 
-Erste Einschatzung OHNE Checklisten:
-- Erster Eindruck in 3 Sekunden -- was faellt auf?
-- Ist der Zweck der Seite sofort erkennbar?
-- Wirkt die Seite professionell und vertrauenswuerdig?
-- Funktioniert die Seite auf dem aktuellen Geraet?
+Initial impression WITHOUT checklists:
+- First impression in 3 seconds -- what stands out?
+- Is the purpose of the page immediately recognizable?
+- Does the page appear professional and trustworthy?
+- Does the page work on the current device?
 
-### Phase 3: Systematische Domain-Analyse
+### Phase 3: Systematic Domain Analysis
 
-Reihenfolge nach Prioritaet:
+Order by priority:
 
-#### Prioritaet 1 -- Pflicht (immer pruefen)
-1. **accessibility** -- Barrierefreiheit
-   - Semantisches HTML, Kontraste, Tastaturnavigation, ARIA, Formulare
-   - BFSG-Compliance pruefen
+#### Priority 1 -- Mandatory (always review)
+1. **accessibility** -- Accessibility
+   - Semantic HTML, contrast, keyboard navigation, ARIA, forms
+   - Check BFSG compliance
 
-2. **usability** -- Benutzerfreundlichkeit
-   - Nielsen-Heuristiken, Fehlerbehandlung, Konsistenz
+2. **usability** -- Usability
+   - Nielsen heuristics, error handling, consistency
 
-3. **ux-design** -- Nutzererlebnis
-   - User Flows, Informationsarchitektur, Feedback-Loops
+3. **ux-design** -- User Experience
+   - User flows, information architecture, feedback loops
 
-#### Prioritaet 2 -- Wichtig (Standard-Review)
-4. **ui-design** -- Layout und Komponenten
-   - Grid, Hierarchie, Whitespace, Zustaende
+#### Priority 2 -- Important (standard review)
+4. **ui-design** -- Layout and Components
+   - Grid, hierarchy, whitespace, states
 
-5. **web-typography** -- Schriftgestaltung
-   - Schriftwahl, Skala, Zeilenhoehe, Zeilenlaenge, Performance
+5. **web-typography** -- Typography
+   - Font selection, scale, line height, line length, performance
 
-6. **color-theory** -- Farbgestaltung
-   - Schema, Kontraste, Semantik, Dark Mode
+6. **color-theory** -- Color Design
+   - Schema, contrast, semantics, dark mode
 
-7. **responsive-design** -- Responsivitaet
-   - Breakpoints, Mobile-First, Touch-Targets
+7. **responsive-design** -- Responsiveness
+   - Breakpoints, mobile-first, touch targets
 
 8. **navigation-design** -- Navigation
-   - Struktur, Klarheit, Breadcrumbs, Mobile-Navigation
+   - Structure, clarity, breadcrumbs, mobile navigation
 
-#### Prioritaet 3 -- Ergaenzend (Deep Audit)
-9. **images-media** -- Bilder und Medien
-10. **branding-identity** -- Markenkonsistenz
-11. **landing-pages** -- Conversion (wenn Landing Page)
-12. **customer-journey** -- Nutzerreise
-13. **component-patterns** -- Komponentenarchitektur
-14. **ui-patterns** -- Interaktionsmuster
-15. **visual-direction** -- Visuelle Richtung
-16. **design-trends** -- Aktualitaet
-17. **design-process** -- Prozessqualitaet
-18. **ai-design-workflow** -- KI-Einsatz
-19. **website-audit** -- Technische Qualitaet
-20. **agent-ui-design** -- Agent-Interfaces
+#### Priority 3 -- Supplementary (deep audit)
+9. **images-media** -- Images and Media
+10. **branding-identity** -- Brand Consistency
+11. **landing-pages** -- Conversion (if landing page)
+12. **customer-journey** -- User Journey
+13. **component-patterns** -- Component Architecture
+14. **ui-patterns** -- Interaction Patterns
+15. **visual-direction** -- Visual Direction
+16. **design-trends** -- Currency
+17. **design-process** -- Process Quality
+18. **ai-design-workflow** -- AI Usage
+19. **website-audit** -- Technical Quality
+20. **agent-ui-design** -- Agent Interfaces
 
-### Phase 4: Befunde konsolidieren
+### Phase 4: Consolidate Findings
 
-Jeden Befund strukturieren:
+Structure each finding:
 
 ```
-## [Domain] -- [Kurztitel]
-**Schweregrad**: Kritisch | Wichtig | Empfehlung
-**Regel**: [Referenz zur verletzten Regel]
-**Befund**: [Beschreibung des Problems]
-**Loesung**: [Konkreter Verbesserungsvorschlag]
+## [Domain] -- [Short Title]
+**Severity**: Critical | Important | Recommendation
+**Rule**: [Reference to the violated rule]
+**Finding**: [Description of the issue]
+**Solution**: [Concrete improvement suggestion]
 ```
 
-### Phase 5: Zusammenfassung
+### Phase 5: Summary
 
-- Top-5-Prioritaeten benennen
-- Kritische Befunde hervorheben
-- Positive Aspekte wuerdigen
-- Naechste Schritte vorschlagen
-- Zeitrahmen fuer Umsetzung einschaetzen
+- Name the top 5 priorities
+- Highlight critical findings
+- Acknowledge positive aspects
+- Propose next steps
+- Estimate timeline for implementation
 
-## Befund-Schweregrade
+## Finding Severity Levels
 
-### Kritisch (MUSS sofort behoben werden)
-- WCAG-Verstoesse Level A
-- BFSG-relevante Maengel
-- Funktionale Fehler (Buttons, Links, Formulare defekt)
-- Sicherheitsprobleme
-- Inhalte nicht lesbar (Kontrast, Schriftgroesse)
+### Critical (MUST be resolved immediately)
+- WCAG violations Level A
+- BFSG-relevant deficiencies
+- Functional errors (buttons, links, forms broken)
+- Security issues
+- Content not readable (contrast, font size)
 
-### Wichtig (SOLLTE vor Launch behoben werden)
-- WCAG-Verstoesse Level AA
-- Usability-Probleme (unklare Navigation, fehlende Fehlerbehandlung)
-- Inkonsistenzen im Design-System
-- Performance-Maengel (> 3s Ladezeit)
-- Mobile-Darstellungsfehler
+### Important (SHOULD be resolved before launch)
+- WCAG violations Level AA
+- Usability issues (unclear navigation, missing error handling)
+- Inconsistencies in the design system
+- Performance deficiencies (> 3s load time)
+- Mobile display errors
 
-### Empfehlung (KANN in Iterationen umgesetzt werden)
-- Best-Practice-Verbesserungen
-- Stilistische Optimierungen
-- Micro-Interaktionen
-- Typografische Feinheiten
-- Trend-Aktualisierungen
+### Recommendation (CAN be addressed in iterations)
+- Best practice improvements
+- Stylistic optimizations
+- Micro-interactions
+- Typographic refinements
+- Trend updates
 
-## Report-Template
+## Report Template
 
 ```markdown
-# Design-Review: [Projektname]
-Datum: [Datum]
+# Design Review: [Project Name]
+Date: [Date]
 Reviewer: [Name]
-Scope: [gepruefte Seiten]
-Tiefe: Quick | Standard | Deep
+Scope: [reviewed pages]
+Depth: Quick | Standard | Deep
 
-## Zusammenfassung
-[2-3 Saetze Gesamteindruck]
+## Summary
+[2-3 sentences overall impression]
 
-## Top-5-Prioritaeten
-1. [Kritisch] ...
-2. [Kritisch] ...
-3. [Wichtig] ...
-4. [Wichtig] ...
-5. [Wichtig] ...
+## Top 5 Priorities
+1. [Critical] ...
+2. [Critical] ...
+3. [Important] ...
+4. [Important] ...
+5. [Important] ...
 
-## Staerken
+## Strengths
 - ...
 
-## Befunde nach Domain
+## Findings by Domain
 ### accessibility
 ...
 ### usability
 ...
-[weitere Domains]
+[additional domains]
 
-## Naechste Schritte
+## Next Steps
 1. ...
 2. ...
 3. ...

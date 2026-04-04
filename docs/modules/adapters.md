@@ -9,7 +9,7 @@ version: 1
 
 ## Purpose
 
-The `tools/adapters/` module provides 6 output generators that transform canonical skill sources into tool-specific formats. Each adapter implements a single `generate()` function conforming to a shared interface. A `common.py` module provides shared utilities for skill discovery, parsing, and reference inlining.
+The `tools/adapters/` module provides 9 output generators that transform canonical skill sources into tool-specific formats. Each adapter implements a single `generate()` function conforming to a shared interface. A `common.py` module provides shared utilities for skill discovery, parsing, and reference inlining.
 
 ## Key Symbols
 
@@ -35,7 +35,7 @@ Each adapter exports: `generate(skills: list[dict], output_dir: Path) -> None`
 
 ```
 tools/
-├── FORMAT-SPECS.md           # Output format documentation for all 6 tools
+├── FORMAT-SPECS.md           # Output format documentation for all 9 tools
 └── adapters/
     ├── __init__.py
     ├── common.py             # Shared: discover_skills, parse_skill_md, inline_references

@@ -9,7 +9,7 @@ version: 1
 
 ## Purpose
 
-`scripts/build-skills.py` is the build orchestrator that transforms canonical skill sources in `skills-src/` into tool-specific outputs in `output/` by invoking the 6 adapter modules. It supports building for all tools at once, a single tool, or clean rebuilds.
+`scripts/build-skills.py` is the build orchestrator that transforms canonical skill sources in `skills-src/` into tool-specific outputs in `output/` by invoking the 9 adapter modules. It supports building for all tools at once, a single tool, or clean rebuilds.
 
 ## Key Symbols
 
@@ -25,7 +25,8 @@ version: 1
 
 ```
 scripts/
-└── build-skills.py          # Build orchestrator
+├── build-skills.py          # Build orchestrator
+└── update-counts.js         # Dynamic README badge management
 
 tools/adapters/              # Imported by build-skills.py
 ├── common.py                # discover_skills(), parse_skill_md()
@@ -39,7 +40,7 @@ tools/adapters/              # Imported by build-skills.py
 
 ## Dependencies
 
-- **Imports**: `tools.adapters.common` (discover_skills, parse_skill_md), all 6 adapter modules
+- **Imports**: `tools.adapters.common` (discover_skills, parse_skill_md), all 9 adapter modules
 - **Input**: `skills-src/` directory containing canonical SKILL.md files
 - **Output**: `output/{claude-code,gemini,cursor,windsurf,codex,aider}/`
 - **Called by**: `scripts/evolve.py` (Step 4 of evolution pipeline), or directly by user
@@ -64,7 +65,7 @@ output/{tool}/ (tool-specific skill files)
 ## CLI Usage
 
 ```bash
-python3 scripts/build-skills.py              # Build all 6 tools
+python3 scripts/build-skills.py              # Build all 9 tools
 python3 scripts/build-skills.py --tool cursor # Build single tool
 python3 scripts/build-skills.py --clean       # Remove output/ first, then build
 ```

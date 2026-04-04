@@ -5,134 +5,134 @@ description: Current visual direction for web projects covering color palettes, 
 
 # Visual-Direction
 
-> Aktuelle visuelle Richtung: Farbpaletten, Schriftpaarungen, Layout-Kompositionen und Bildsprache (Stand Q1/Q2 2026). Strukturiert fuer periodische Aktualisierungen.
+> Current visual direction: color palettes, font pairings, layout compositions, and visual language (as of Q1/Q2 2026). Structured for periodic updates.
 
-## Anwendungsbereich
+## Scope
 
-Verwende diesen Skill wenn:
-- Du eine Farbpalette fuer ein neues Projekt definierst
-- Du Schriftpaarungen auswaehlst
-- Du Layout-Kompositionen und visuelle Rhythmen planst
-- Du eine konsistente Bildsprache festlegst
-- Du Dark/Light-Theming implementierst
+Use this skill when:
+- You are defining a color palette for a new project
+- You are selecting font pairings
+- You are planning layout compositions and visual rhythms
+- You are establishing a consistent visual language
+- You are implementing dark/light theming
 
-## Prinzipien
+## Principles
 
-### 1. Farbe kommuniziert Marke, nicht Trend
-Paletten aus der Markenidentitaet ableiten. Trends informieren den Rahmen, die Marke bestimmt die Ausfuehrung.
+### 1. Color Communicates Brand, Not Trend
+Derive palettes from brand identity. Trends inform the framework; the brand determines the execution.
 
-### 2. Typografie erzeugt Stimmung
-Schriftwahl definiert den emotionalen Ton staerker als jedes andere Element. Grotesk = Modern, Serif = Vertrauen, Display = Kreativ.
+### 2. Typography Sets the Mood
+Font choice defines the emotional tone more strongly than any other element. Grotesque = modern, serif = trust, display = creative.
 
-### 3. Weissraum ist Gestaltung
-Leerer Raum lenkt den Blick, schafft Hierarchie und signalisiert Premium-Qualitaet.
+### 3. White Space is Design
+Empty space directs the eye, creates hierarchy, and signals premium quality.
 
-### 4. Konsistenz schlaegt Kreativitaet
-Ein durchgaengiges visuelles System wirkt professioneller als punktuelle Brillanz.
+### 4. Consistency Beats Creativity
+A cohesive visual system looks more professional than sporadic brilliance.
 
-### 5. Kontrast treibt Hierarchie
-Visueller Kontrast (Groesse, Farbe, Gewicht, Raum) ist das primaere Werkzeug fuer Informationshierarchie.
+### 5. Contrast Drives Hierarchy
+Visual contrast (size, color, weight, space) is the primary tool for information hierarchy.
 
-## Regeln
+## Rules
 
-### Farbpaletten
-- **DO**: Strukturierte Palette mit klaren Rollen definieren:
-  - **Primaer**: Markenfarbe, sparsam (CTAs, aktive Zustaende)
-  - **Neutral**: Grauabstufungen (mindestens 5 Stufen)
-  - **Semantisch**: Erfolg (Gruen), Warnung (Gelb/Orange), Fehler (Rot), Info (Blau)
-  - **Akzent**: Optional, fuer Hervorhebungen
-- **DO**: Deep Darks fuer Tech/SaaS: #0A0A0A bis #1A1A1A (nicht #000000).
-- **DO**: Warm Neutrals fuer Lifestyle/Brand: Off-Whites (#FAFAF5 bis #F5F0EB).
-- **DO**: Monochrome Akzente -- eine starke Farbe genuegt.
-- **DON'T**: Mehr als 2 chromatische Farben in der Hauptpalette.
-- **DON'T**: Gesaettigte Farben auf grossen Flaechen. Hohe Saettigung nur fuer kleine Akzente.
-- **DON'T**: Kontrastverhaeeltnis unter 4.5:1 fuer Text (WCAG AA).
+### Color Palettes
+- **DO**: Define a structured palette with clear roles:
+  - **Primary**: Brand color, used sparingly (CTAs, active states)
+  - **Neutral**: Gray gradations (minimum 5 steps)
+  - **Semantic**: Success (green), warning (yellow/orange), error (red), info (blue)
+  - **Accent**: Optional, for highlights
+- **DO**: Deep darks for tech/SaaS: #0A0A0A to #1A1A1A (not #000000).
+- **DO**: Warm neutrals for lifestyle/brand: off-whites (#FAFAF5 to #F5F0EB).
+- **DO**: Monochrome accents -- one strong color is sufficient.
+- **DON'T**: More than 2 chromatic colors in the main palette.
+- **DON'T**: Saturated colors on large areas. High saturation only for small accents.
+- **DON'T**: Contrast ratio below 4.5:1 for text (WCAG AA).
 
-### Schriftpaarungen
-- **DO**: Maximal 2 Schriftfamilien:
-  - **Option A**: Geometrische Grotesk + Humanistische Sans (z.B. Inter + DM Sans)
-  - **Option B**: Moderne Serif + Neutrale Sans (z.B. Fraunces + Inter)
-  - **Option C**: Monospace + Sans fuer Developer-Tools (z.B. JetBrains Mono + Inter)
-- **DO**: Starken Groessenkontrast: Display mindestens 3x groesser als Body (72-120px vs. 16-18px).
-- **DO**: Variable Fonts wo moeglich -- ein File, viele Gewichte.
-- **DON'T**: Schriften mit aehnlichem Charakter paaren. Kontrast noetig.
-- **DON'T**: Mehr als 4 Gewichtsstufen pro Schrift.
-- **DON'T**: Body-Text unter 16px.
+### Font Pairings
+- **DO**: Maximum 2 font families:
+  - **Option A**: Geometric grotesque + humanist sans (e.g., Inter + DM Sans)
+  - **Option B**: Modern serif + neutral sans (e.g., Fraunces + Inter)
+  - **Option C**: Monospace + sans for developer tools (e.g., JetBrains Mono + Inter)
+- **DO**: Strong size contrast: display at least 3x larger than body (72-120px vs. 16-18px).
+- **DO**: Variable fonts where possible -- one file, many weights.
+- **DON'T**: Pair fonts with similar character. Contrast is essential.
+- **DON'T**: More than 4 weight levels per typeface.
+- **DON'T**: Body text below 16px.
 
-### Layout-Komposition
-- **DO**: Asymmetrische Balance -- nicht alles zentriert.
-- **DO**: Grosszuegige vertikale Rhythmen: 120-200px Sektionsabstaende auf Desktop.
-- **DO**: 12- oder 16-Spalten-Grid als Basis, dann bewusst brechen.
-- **DO**: Volle Breite fuer Bilder, eingeengt (max 720px) fuer Text (65-75 Zeichen/Zeile).
-- **DON'T**: Gleichmaessige Spalten ohne Variation. 50/50-Splits wirken statisch.
-- **DON'T**: Mehr als 3 Container-Breiten pro Seite.
+### Layout Composition
+- **DO**: Asymmetric balance -- not everything centered.
+- **DO**: Generous vertical rhythms: 120-200px section spacing on desktop.
+- **DO**: 12- or 16-column grid as a base, then break it deliberately.
+- **DO**: Full width for images, constrained (max 720px) for text (65-75 characters per line).
+- **DON'T**: Equal columns without variation. 50/50 splits appear static.
+- **DON'T**: More than 3 container widths per page.
 
-### Bildsprache
-- **DO**: Konsistente Bild-Behandlung: gleiche Filter, Perspektive, Stil.
-- **DO**: 3D-Elemente gezielt und subtil.
-- **DO**: Markenspezifische Illustrationen (keine generischen Libraries).
-- **DO**: Authentische Fotografie mit natuerlichem Licht.
-- **DON'T**: KI-generierte Bilder als Hauptvisuals.
-- **DON'T**: Unkomprimierte Bilder. WebP/AVIF mit Lazy Loading.
-- **DON'T**: Bilder ohne alt-Text.
+### Visual Language
+- **DO**: Consistent image treatment: same filters, perspective, style.
+- **DO**: 3D elements used selectively and subtly.
+- **DO**: Brand-specific illustrations (no generic libraries).
+- **DO**: Authentic photography with natural lighting.
+- **DON'T**: AI-generated images as primary visuals.
+- **DON'T**: Uncompressed images. WebP/AVIF with lazy loading.
+- **DON'T**: Images without alt text.
 
-Paletten-Archetypen und Typografie-Trends: siehe `references/archetypen.md`
+Palette archetypes and typography trends: see `references/archetypen.md`
 
 ## Patterns
 
 ### Dark Mode First
-**Wann:** Tech-Produkte, Developer Tools, Premium Brands.
-**Was:** Design beginnt mit Dark Mode. Heller Modus abgeleitet. CSS Custom Properties fuer Theme-Switch.
+**When:** Tech products, developer tools, premium brands.
+**What:** Design starts with dark mode. Light mode is derived. CSS Custom Properties for theme switching.
 
 ### Typographic Hero
-**Wann:** Statement-Landing-Pages, Agency-Sites, Portfolios.
-**Was:** Kein Bild, nur Typografie. 100px+ Headline, Negative Space als Design-Element.
+**When:** Statement landing pages, agency sites, portfolios.
+**What:** No image, only typography. 100px+ headline, negative space as a design element.
 
 ### Visual Rhythm Section
-**Wann:** Lange Landing-Pages mit mehreren Sektionen.
-**Was:** Alternierende Hintergrundfarben: Dunkel > Hell > Dunkel. Gleiche Palette, unterschiedliche Temperatur.
+**When:** Long landing pages with multiple sections.
+**What:** Alternating background colors: dark > light > dark. Same palette, different temperature.
 
 ### Monochrome + Accent
-**Wann:** Minimalistische Produkte, Luxury Brands.
-**Was:** Schwarzweiss/Graustufen + eine einzige Akzentfarbe fuer CTAs und Highlights.
+**When:** Minimalist products, luxury brands.
+**What:** Black-and-white/grayscale + a single accent color for CTAs and highlights.
 
 ### Oversized Typography Grid
-**Wann:** Portfolios, Kreativ-Agenturen, Editorial.
-**Was:** Grosse Typografie als Grid-Element. Buchstaben brechen Spalten, Text wird visuelles Muster.
+**When:** Portfolios, creative agencies, editorial.
+**What:** Large typography as a grid element. Letters break columns; text becomes a visual pattern.
 
 ## Anti-Patterns
 
-1. **Trend-Collage** -- Glassmorphismus + Neubrutalism + Neumorphism auf einer Seite. Ein Stil pro Projekt.
-2. **Uebersaettigte Gradienten** -- Lila-pink-orange von 2023 wirkt 2026 generisch. Subtile monochrome Gradienten.
-3. **Stock-Foto-Mix** -- Bilder verschiedener Quellen mit unterschiedlicher Aesthetik.
-4. **Schrift-Overload** -- 4+ Schriftfamilien wirkt chaotisch.
-5. **Icon-Inkonsistenz** -- Outlined + Filled + Duotone gemischt. Ein Stil, ein Set.
-6. **Shadow-Overkill** -- Zu viele Stufen und Richtungen. 3-5 Stufen genuegen.
-7. **Rein dekorative Elemente** -- Shapes ohne Zweck. Jedes Element muss Hierarchie oder Stimmung stuetzen.
-8. **Kontrast-Armut** -- Text auf Bildern ohne Overlay. Automatisierte Kontrast-Pruefung einsetzen.
+1. **Trend collage** -- Glassmorphism + neubrutalism + neumorphism on one page. One style per project.
+2. **Oversaturated gradients** -- The purple-pink-orange of 2023 looks generic in 2026. Subtle monochrome gradients instead.
+3. **Stock photo mix** -- Images from different sources with inconsistent aesthetics.
+4. **Font overload** -- 4+ font families appear chaotic.
+5. **Icon inconsistency** -- Outlined + filled + duotone mixed. One style, one set.
+6. **Shadow overkill** -- Too many levels and directions. 3-5 levels suffice.
+7. **Purely decorative elements** -- Shapes without purpose. Every element must support hierarchy or mood.
+8. **Contrast poverty** -- Text on images without overlay. Use automated contrast checking.
 
-## Checkliste
+## Checklist
 
-- [ ] Farbpalette hat definierte Rollen: Primaer, Neutral (5+ Stufen), Semantisch, Akzent
-- [ ] Alle Text-Hintergrund-Kombinationen erfuellen WCAG AA (4.5:1)
-- [ ] Maximal 2 Schriftfamilien im Projekt
-- [ ] Body-Text mindestens 16px
-- [ ] Display-Text mindestens 3x groesser als Body
-- [ ] Sektionsabstaende konsistent (z.B. 120px Desktop, 64px Mobil)
-- [ ] Bilder konsistent behandelt (Filter, Perspektive, Stil)
-- [ ] Alle Bilder als WebP/AVIF mit Lazy Loading
-- [ ] Icon-Set stilistisch einheitlich
-- [ ] Schatten-System maximal 5 Stufen
-- [ ] Dark Mode implementiert oder als Primaer-Theme
-- [ ] Farbsystem nutzt CSS Custom Properties
-- [ ] Kein Stock-Foto in Hero oder Feature-Bereichen
+- [ ] Color palette has defined roles: primary, neutral (5+ steps), semantic, accent
+- [ ] All text-background combinations meet WCAG AA (4.5:1)
+- [ ] Maximum 2 font families in the project
+- [ ] Body text at least 16px
+- [ ] Display text at least 3x larger than body
+- [ ] Section spacing consistent (e.g., 120px desktop, 64px mobile)
+- [ ] Images treated consistently (filter, perspective, style)
+- [ ] All images as WebP/AVIF with lazy loading
+- [ ] Icon set stylistically uniform
+- [ ] Shadow system maximum 5 levels
+- [ ] Dark mode implemented or used as primary theme
+- [ ] Color system uses CSS Custom Properties
+- [ ] No stock photos in hero or feature sections
 
-## Querverweise
+## Cross-References
 
-- `design-trends` -- Uebergeordnete Trends, die diese visuelle Richtung praegen
-- `ui-patterns` -- Patterns, die mit dieser visuellen Richtung gestaltet werden
-- `component-patterns` -- Token-System fuer Komponenten-Theming
-- `color-theory` -- Farbsystem-Grundlagen und Token-Struktur
-- `web-typography` -- Typografie-System und Skalierung
-- `branding-identity` -- Markenidentitaet als Grundlage der visuellen Richtung
-- `images-media` -- Bildoptimierung und Formate
+- `design-trends` -- Overarching trends shaping this visual direction
+- `ui-patterns` -- Patterns designed with this visual direction
+- `component-patterns` -- Token system for component theming
+- `color-theory` -- Color system fundamentals and token structure
+- `web-typography` -- Typography system and scaling
+- `branding-identity` -- Brand identity as the foundation of visual direction
+- `images-media` -- Image optimization and formats

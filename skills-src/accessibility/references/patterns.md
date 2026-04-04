@@ -1,13 +1,13 @@
-# Barrierefreiheit -- Patterns (Referenz)
+# Accessibility -- Patterns (Reference)
 
-## Skip-Navigation
+## Skip Navigation
 
-**Wann**: Jede mehrseitige Website.
+**When**: Every multi-page website.
 
 **HTML**:
 ```html
 <body>
-  <a href="#main-content" class="skip-link">Zum Inhalt springen</a>
+  <a href="#main-content" class="skip-link">Skip to content</a>
   <header>...</header>
   <nav>...</nav>
   <main id="main-content">...</main>
@@ -32,83 +32,83 @@
 
 ## Accessible Modal
 
-**Wann**: Dialoge, Bestaetigungen, Formulare im Overlay.
+**When**: Dialogs, confirmations, forms in overlays.
 
 **HTML**:
 ```html
 <div role="dialog" aria-modal="true" aria-labelledby="modal-title">
-  <h2 id="modal-title">Bestaetigung</h2>
-  <p>Moechtest du diesen Eintrag loeschen?</p>
-  <button>Loeschen</button>
-  <button>Abbrechen</button>
+  <h2 id="modal-title">Confirmation</h2>
+  <p>Do you want to delete this entry?</p>
+  <button>Delete</button>
+  <button>Cancel</button>
 </div>
 ```
 
-**Regeln**:
-- Fokus-Trap: Tab bleibt innerhalb des Modals
-- Escape schliesst das Modal
-- Fokus kehrt nach Schliessen zum ausloesenden Element zurueck
-- Hintergrund erhaelt `aria-hidden="true"` waehrend Modal offen
-- Erster fokussierbarer Button oder das Modal selbst erhaelt initialen Fokus
+**Rules**:
+- Focus trap: Tab stays within the modal
+- Escape closes the modal
+- Focus returns to the triggering element after closing
+- Background receives `aria-hidden="true"` while the modal is open
+- The first focusable button or the modal itself receives initial focus
 
 ## Error Summary
 
-**Wann**: Formularvalidierung.
+**When**: Form validation.
 
 **HTML**:
 ```html
 <div role="alert" aria-labelledby="error-heading">
-  <h2 id="error-heading">3 Fehler gefunden</h2>
+  <h2 id="error-heading">3 errors found</h2>
   <ul>
-    <li><a href="#email">E-Mail-Adresse ist ungueltig</a></li>
-    <li><a href="#password">Passwort muss mindestens 8 Zeichen haben</a></li>
-    <li><a href="#terms">Nutzungsbedingungen muessen akzeptiert werden</a></li>
+    <li><a href="#email">Email address is invalid</a></li>
+    <li><a href="#password">Password must be at least 8 characters</a></li>
+    <li><a href="#terms">Terms and conditions must be accepted</a></li>
   </ul>
 </div>
 
-<!-- Inline-Fehler am Feld -->
+<!-- Inline error at the field -->
 <div class="field">
-  <label for="email">E-Mail</label>
+  <label for="email">Email</label>
   <input id="email" type="email" aria-describedby="email-error" aria-invalid="true">
-  <span id="email-error" class="error">E-Mail-Adresse ist ungueltig</span>
+  <span id="email-error" class="error">Email address is invalid</span>
 </div>
 ```
 
 ## Accessible Accordion
 
-**Wann**: FAQ-Bereiche, lange Inhaltslisten.
+**When**: FAQ sections, long content lists.
 
 **HTML**:
 ```html
 <div class="accordion">
   <h3>
     <button aria-expanded="false" aria-controls="panel-1" id="trigger-1">
-      Wie kann ich mein Passwort zuruecksetzen?
+      How can I reset my password?
     </button>
   </h3>
   <div id="panel-1" role="region" aria-labelledby="trigger-1" hidden>
-    <p>Klicke auf "Passwort vergessen" auf der Login-Seite...</p>
+    <p>Click "Forgot password" on the login page...</p>
   </div>
 </div>
 ```
 
-**Tastaturinteraktion**:
-- Enter/Space: Panel oeffnen/schliessen
-- Pfeiltasten: Navigation zwischen Accordion-Triggern
-- Home/End: Zum ersten/letzten Trigger springen
+**Keyboard Interaction**:
+- Enter/Space: Open/close panel
+- Arrow keys: Navigate between accordion triggers
+- Home/End: Jump to first/last trigger
 
 ## Responsive Tables
 
-**Wann**: Tabellarische Daten auf Mobile.
+**When**: Tabular data on mobile.
 
-**Variante 1 -- Horizontales Scrollen**:
+**Variant 1 -- Horizontal Scrolling**:
 ```html
-<div style="overflow-x: auto;" role="region" aria-label="Preisliste" tabindex="0">
+<div style="overflow-x: auto;" role="region" aria-label="Price list" tabindex="0">
   <table>...</table>
 </div>
 ```
 
-**Variante 2 -- Karten-Layout auf Mobile**:
+**Variant 2 -- Card Layout on Mobile**:
 ```css
 @media (max-width: 768px) {
   table, thead, tbody, tr, td { display: block; }
@@ -121,28 +121,28 @@
 }
 ```
 
-## Accessible Icon-Button
+## Accessible Icon Button
 
 ```html
-<button aria-label="Menue oeffnen">
+<button aria-label="Open menu">
   <svg aria-hidden="true" ...><!-- Hamburger Icon --></svg>
 </button>
 ```
 
-Regeln:
-- `aria-label` beschreibt die Aktion, nicht das Icon
-- SVG erhaelt `aria-hidden="true"` (redundant zum Label)
-- Mindestgroesse 44x44px Touch-Target
+Rules:
+- `aria-label` describes the action, not the icon
+- SVG receives `aria-hidden="true"` (redundant with the label)
+- Minimum size 44x44px touch target
 
 ## prefers-reduced-motion
 
 ```css
-/* Standard: mit Animationen */
+/* Default: with animations */
 .element {
   transition: transform 0.3s ease, opacity 0.3s ease;
 }
 
-/* Nutzer bevorzugt weniger Bewegung */
+/* User prefers reduced motion */
 @media (prefers-reduced-motion: reduce) {
   *,
   *::before,
@@ -155,38 +155,38 @@ Regeln:
 }
 ```
 
-## Fokus-Anzeige
+## Focus Indicator
 
 ```css
-/* Sichtbare Fokus-Anzeige fuer alle interaktiven Elemente */
+/* Visible focus indicator for all interactive elements */
 :focus-visible {
   outline: 3px solid var(--color-primary);
   outline-offset: 2px;
   border-radius: 2px;
 }
 
-/* Fokus nur bei Tastaturnavigation anzeigen */
+/* Show focus only on keyboard navigation */
 :focus:not(:focus-visible) {
   outline: none;
 }
 ```
 
-Regeln:
-- Mindestkontrast der Outline: 3:1 gegen den Hintergrund
-- `outline-offset` fuer visuellen Abstand zum Element
-- `:focus-visible` statt `:focus` fuer tastaturspezifische Anzeige
+Rules:
+- Minimum contrast of the outline: 3:1 against the background
+- `outline-offset` for visual spacing from the element
+- `:focus-visible` instead of `:focus` for keyboard-specific display
 
-## BFSG/WCAG Compliance Checkliste (Kurzreferenz)
+## BFSG/WCAG Compliance Checklist (Quick Reference)
 
-| Kriterium | Level | Pruefmethode |
-|-----------|-------|-------------|
-| Textalternativen | A | Alt-Text-Audit |
-| Kontrast 4.5:1 | AA | Contrast Checker |
-| Kontrast 3:1 (gross) | AA | Contrast Checker |
-| Tastaturzugang | A | Tab-Through-Test |
-| Fokus sichtbar | AA | Visuell pruefen |
-| Heading-Hierarchie | A | DOM-Inspektion |
-| Labels vorhanden | A | Form-Audit |
-| Zoom 200% | AA | Browser-Zoom testen |
-| prefers-reduced-motion | AAA | CSS-Audit |
-| ARIA korrekt | A | Screenreader-Test |
+| Criterion | Level | Test Method |
+|-----------|-------|------------|
+| Text alternatives | A | Alt text audit |
+| Contrast 4.5:1 | AA | Contrast checker |
+| Contrast 3:1 (large) | AA | Contrast checker |
+| Keyboard access | A | Tab-through test |
+| Focus visible | AA | Visual inspection |
+| Heading hierarchy | A | DOM inspection |
+| Labels present | A | Form audit |
+| Zoom 200% | AA | Browser zoom test |
+| prefers-reduced-motion | AAA | CSS audit |
+| ARIA correct | A | Screen reader test |

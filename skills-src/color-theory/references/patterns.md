@@ -1,77 +1,77 @@
-# Farbtheorie -- Patterns (Referenz)
+# Color Theory -- Patterns (Reference)
 
-## 60-30-10-Regel
+## 60-30-10 Rule
 
-**Wann**: Jedes Farbschema anwenden.
+**When**: Apply to every color scheme.
 
-**Aufteilung**:
-- **60% dominante Farbe**: Hintergrund, grosse Flaechen (meist Weiss/Hellgrau oder im Dark Mode Dunkelgrau)
-- **30% sekundaere Farbe**: Karten, Sektionen, Navigation, Seitenbereiche
-- **10% Akzentfarbe**: CTAs, Highlights, interaktive Elemente, Links
+**Distribution**:
+- **60% dominant color**: Background, large areas (usually white/light gray or dark gray in dark mode)
+- **30% secondary color**: Cards, sections, navigation, page areas
+- **10% accent color**: CTAs, highlights, interactive elements, links
 
-**Vorteil**: Erzeugt visuelles Gleichgewicht und klare Hierarchie ohne explizite Regeln.
+**Benefit**: Creates visual balance and clear hierarchy without explicit rules.
 
-## Monochromatisches Schema
+## Monochromatic Scheme
 
-**Wann**: Minimalistische Designs, Corporate Websites, Content-fokussierte Seiten.
+**When**: Minimalist designs, corporate websites, content-focused pages.
 
-**Umsetzung**:
-- Eine Grundfarbe in 5-7 Helligkeitsstufen
-- Beispiel Blau: #EFF6FF, #BFDBFE, #60A5FA, #3B82F6, #2563EB, #1E40AF, #1E3A8A
-- Akzent: eine einzige Kontrastfarbe nur fuer CTAs und Highlights
-- Neutrale Toene (Grau-Skala) fuer Text und Strukturelemente
+**Implementation**:
+- One base color in 5-7 brightness levels
+- Example blue: #EFF6FF, #BFDBFE, #60A5FA, #3B82F6, #2563EB, #1E40AF, #1E3A8A
+- Accent: a single contrasting color only for CTAs and highlights
+- Neutral tones (gray scale) for text and structural elements
 
-**Vorteil**: Visuell beruhigend, fokussiert auf Inhalt, schwer falsch umzusetzen.
+**Benefit**: Visually calming, content-focused, hard to get wrong.
 
-## Komplementaerkontrast
+## Complementary Contrast
 
-**Wann**: Energetische, auffaellige Designs. E-Commerce, Aktionsseiten.
+**When**: Energetic, eye-catching designs. E-commerce, promotional pages.
 
-**Umsetzung**:
-- Zwei gegenueberliegende Farben im Farbkreis (z.B. Blau + Orange)
-- WICHTIG: Nie gleichwertig einsetzen -- 60-30-10 beachten
-- Die dominante Farbe beruhigt, die Akzentfarbe aktiviert
-- Fuer grosse Flaechen: gedaempfte Variante der Komplementaerfarbe
+**Implementation**:
+- Two opposing colors on the color wheel (e.g., blue + orange)
+- IMPORTANT: Never use them equally -- observe the 60-30-10 rule
+- The dominant color calms, the accent color activates
+- For large areas: use a muted variant of the complementary color
 
-## Analoges Schema
+## Analogous Scheme
 
-**Wann**: Harmonische, natuerliche Farbwelten. Wellness, Natur, Lifestyle.
+**When**: Harmonious, natural color worlds. Wellness, nature, lifestyle.
 
-**Umsetzung**:
-- 2-3 benachbarte Farben im Farbkreis (z.B. Blaugruen + Blau + Blauviolett)
-- Weniger Kontrast als Komplementaer -- dafuer harmonischer
-- Akzent von ausserhalb des analogen Bereichs waehlen
+**Implementation**:
+- 2-3 adjacent colors on the color wheel (e.g., teal + blue + blue-violet)
+- Less contrast than complementary -- but more harmonious
+- Choose the accent from outside the analogous range
 
-## Triadisches Schema
+## Triadic Scheme
 
-**Wann**: Vielseitige, dynamische Designs. Kinder, Kreativ, Bildung.
+**When**: Versatile, dynamic designs. Children's brands, creative, education.
 
-**Umsetzung**:
-- 3 gleichmaessig im Farbkreis verteilte Farben (120 Grad Abstand)
-- Eine Farbe dominiert, die anderen zwei als Akzente
-- Saettigung aller drei Farben aufeinander abstimmen
+**Implementation**:
+- 3 evenly spaced colors on the color wheel (120-degree intervals)
+- One color dominates, the other two serve as accents
+- Align the saturation of all three colors
 
-## Semantische Farbcodierung
+## Semantic Color Coding
 
-**Wann**: Dashboards, Formulare, Systeme mit Statusanzeigen.
+**When**: Dashboards, forms, systems with status indicators.
 
-**Zuordnungen** (kulturuebergreifend etabliert, NICHT umdeutbar):
+**Associations** (established cross-culturally, NOT reinterpretable):
 
-| Bedeutung | Farbe | HEX-Beispiel | Verwendung |
-|-----------|-------|--------------|------------|
-| Erfolg | Gruen | #22C55E | Bestaetigung, Abschluss, positiver Status |
-| Fehler | Rot | #EF4444 | Fehlermeldung, ungueltige Eingabe, Loeschen |
-| Warnung | Orange | #F59E0B | Hinweis, Aenderungsbedarf, Attention |
-| Information | Blau | #3B82F6 | Hinweis, Tipp, neutrale Mitteilung |
+| Meaning | Color | HEX Example | Usage |
+|---------|-------|-------------|-------|
+| Success | Green | #22C55E | Confirmation, completion, positive status |
+| Error | Red | #EF4444 | Error message, invalid input, deletion |
+| Warning | Orange | #F59E0B | Notice, action needed, attention |
+| Information | Blue | #3B82F6 | Hint, tip, neutral notification |
 
-**Regeln**:
-- Immer ein zweites Signal neben Farbe (Icon, Text)
-- Semantische Farben NICHT als dekorative Farben missbrauchen
-- Bei Farbfehlsichtigkeit muessen die Signale trotzdem erkennbar sein
+**Rules**:
+- Always provide a second signal alongside color (icon, text)
+- Do NOT misuse semantic colors as decorative colors
+- Signals must remain recognizable for users with color vision deficiency
 
-## Design Tokens -- Zwei-Ebenen-System
+## Design Tokens -- Two-Tier System
 
-### Primitive Tokens (Rohwerte)
+### Primitive Tokens (Raw Values)
 ```css
 :root {
   --blue-50: #EFF6FF;
@@ -85,7 +85,7 @@
 }
 ```
 
-### Semantische Tokens (Bedeutung)
+### Semantic Tokens (Meaning)
 ```css
 :root {
   --color-primary: var(--blue-500);
@@ -106,18 +106,18 @@
   --color-bg-surface: #1E1E1E;
   --color-text-primary: #E0E0E0;
   --color-text-secondary: #A0A0A0;
-  --color-primary: var(--blue-400); /* gedaempfter */
+  --color-primary: var(--blue-400); /* muted */
 }
 ```
 
-Regel: In Komponenten-CSS AUSSCHLIESSLICH semantische Tokens verwenden. Niemals primitive Werte direkt referenzieren.
+Rule: Use EXCLUSIVELY semantic tokens in component CSS. Never reference primitive values directly.
 
-## Dark Mode -- Eigenstaendiges Schema
+## Dark Mode -- Independent Scheme
 
-**Regeln**:
-- Hintergrund: #121212 bis #1E1E1E (NICHT reines Schwarz #000)
-- Text: #E0E0E0 (NICHT reines Weiss #FFF)
-- Primaerfarben: Saettigung reduzieren, Helligkeit anpassen
-- Elevation durch hellere Graustufen statt Schatten darstellen
-- Gesaettigte Farben auf dunklem Hintergrund wirken "gluehend" -- abschwaechen
-- Kontraste separat pruefen (andere Verhaeltnisse als im Light Mode)
+**Rules**:
+- Background: #121212 to #1E1E1E (NOT pure black #000)
+- Text: #E0E0E0 (NOT pure white #FFF)
+- Primary colors: reduce saturation, adjust brightness
+- Express elevation through lighter gray levels instead of shadows
+- Saturated colors on dark backgrounds appear to "glow" -- tone them down
+- Check contrasts separately (different ratios than in light mode)

@@ -5,130 +5,130 @@ description: Design patterns for chat interfaces, agent UX, streaming UI, and to
 
 # Agent-UI-Design
 
-> Designmuster fuer Chat-Interfaces, Agent-UX, Streaming-UI und Tool-Visualisierung. Basierend auf 21st.dev Agents SDK und preisgekroenten Agent-Produkten.
+> Design patterns for chat interfaces, agent UX, streaming UI, and tool visualization. Based on 21st.dev Agents SDK and award-winning agent products.
 
-## Anwendungsbereich
+## Scope
 
-Verwende diesen Skill wenn:
-- Du ein Chat-Interface fuer eine KI-Anwendung gestaltest
-- Du Agent-Tool-Aufrufe visuell darstellen musst
-- Du Streaming-Rendering fuer Echtzeit-Textausgabe implementierst
-- Du Sandbox-Zustaende und Ausfuehrungsumgebungen visualisierst
-- Du ein Three-Panel-Layout fuer Agent-Dashboards entwirfst
+Use this skill when:
+- You are designing a chat interface for an AI application
+- You need to visually represent agent tool calls
+- You are implementing streaming rendering for real-time text output
+- You are visualizing sandbox states and execution environments
+- You are designing a three-panel layout for agent dashboards
 
-## Prinzipien
+## Principles
 
 ### 1. Agent-Ready Design
-Komponenten muessen Streaming-Inhalte, Tool-Aufrufe und asynchrone Zustandswechsel nativ unterstuetzen. Chat-UIs sind Kern-Pattern, nicht Zusatz.
+Components must natively support streaming content, tool calls, and asynchronous state transitions. Chat UIs are a core pattern, not an add-on.
 
-### 2. Transparenz ueber Magie
-Der Nutzer muss jederzeit wissen, was das System tut. Kein stilles Arbeiten im Hintergrund -- jeder Agent-Schritt ist sichtbar.
+### 2. Transparency over Magic
+The user must know at all times what the system is doing. No silent background work -- every agent step is visible.
 
-### 3. Progressive Komplexitaet
-Standard-Ansicht zeigt das Wesentliche. Details (Tool-Parameter, Raw-Daten, Logs) sind auf Nachfrage verfuegbar.
+### 3. Progressive Complexity
+The default view shows the essentials. Details (tool parameters, raw data, logs) are available on demand.
 
-### 4. Streaming als Erlebnis
-Echtzeit-Textausgabe ist kein technisches Detail, sondern bewusst gestaltetes UX-Element. Die Geschwindigkeit, mit der Text erscheint, beeinflusst die wahrgenommene Intelligenz.
+### 4. Streaming as Experience
+Real-time text output is not a technical detail but a deliberately designed UX element. The speed at which text appears influences perceived intelligence.
 
-### 5. Fehler als Designfall
-Tool-Fehler, Timeouts und unerwartete Ergebnisse sind normale Zustaende, nicht Ausnahmen. Sie brauchen eigenes visuelles Design.
+### 5. Errors as Design Cases
+Tool errors, timeouts, and unexpected results are normal states, not exceptions. They require dedicated visual design.
 
-## Regeln
+## Rules
 
-### Chat-Architektur
-- **DO**: Dreispaltige Chat-Architektur nach 21st.dev-Muster:
-  - **Thread-Sidebar** (links): Liste vergangener Konversationen, scrollbar, mit Suche.
-  - **Chat-Panel** (mitte): Nachrichten-Stream mit Eingabefeld. Hauptinteraktion.
-  - **Kontext-Panel** (rechts): Optional, fuer Ergebnisse, Previews, Formulare.
-- **DO**: Message-History lazy laden. Nur letzte N Nachrichten initial, aeltere bei Scroll-up.
-- **DON'T**: Gesamte Nachrichtenhistorie im Client-State. Server-seitige Persistenz nutzen.
-- **DON'T**: Chat-Panel ohne sichtbares Eingabefeld. Es muss immer klar sein, wo man tippt.
+### Chat Architecture
+- **DO**: Three-column chat architecture following the 21st.dev pattern:
+  - **Thread Sidebar** (left): List of past conversations, scrollable, with search.
+  - **Chat Panel** (center): Message stream with input field. Primary interaction.
+  - **Context Panel** (right): Optional, for results, previews, forms.
+- **DO**: Lazy-load message history. Only the last N messages initially, older ones on scroll-up.
+- **DON'T**: Keep the entire message history in client state. Use server-side persistence.
+- **DON'T**: Chat panel without a visible input field. It must always be clear where to type.
 
-### Message-Typen
-- **DO**: Nachrichten nach Rolle differenzieren:
-  - **User Message**: Rechtsbuendig, Akzentfarbe, kompaktes Layout.
-  - **Assistant Message**: Linksbuendig, neutral, erweiterbar fuer Tool-Ergebnisse.
-  - **System Message**: Zentriert, dezent, informativ.
-  - **Tool Call**: Visuell abgesetzt mit Status-Indikator.
-- **DO**: Markdown-Rendering in Assistant-Messages (Ueberschriften, Listen, Code-Bloecke).
-- **DO**: Code-Bloecke mit Syntax-Highlighting und Copy-Button.
-- **DON'T**: Alle Nachrichten-Typen gleich stylen. Visuelle Differenzierung ist Orientierung.
+### Message Types
+- **DO**: Differentiate messages by role:
+  - **User Message**: Right-aligned, accent color, compact layout.
+  - **Assistant Message**: Left-aligned, neutral, expandable for tool results.
+  - **System Message**: Centered, subtle, informational.
+  - **Tool Call**: Visually distinct with status indicator.
+- **DO**: Markdown rendering in assistant messages (headings, lists, code blocks).
+- **DO**: Code blocks with syntax highlighting and copy button.
+- **DON'T**: Style all message types identically. Visual differentiation provides orientation.
 
-### Streaming-Rendering
-- **DO**: Text zeichen- oder wortweise einblenden mit Cursor-Indikator.
-- **DO**: AI SDK `useChat` Hook oder SSE-Streaming fuer Echtzeit-Rendering.
-- **DO**: Waehrend Streaming: Scroll-to-Bottom automatisch, Stop-Button sichtbar.
-- **DON'T**: Blockierendes Rendering waehrend Generierung. Der Nutzer muss jederzeit scrollen koennen.
-- **DON'T**: Streaming ohne visuellen Cursor. Der Nutzer muss sehen, dass Text noch kommt.
+### Streaming Rendering
+- **DO**: Display text character- or word-by-word with a cursor indicator.
+- **DO**: AI SDK `useChat` hook or SSE streaming for real-time rendering.
+- **DO**: During streaming: auto scroll-to-bottom, stop button visible.
+- **DON'T**: Block rendering during generation. The user must be able to scroll at all times.
+- **DON'T**: Streaming without a visual cursor. The user must see that more text is coming.
 
-### Tool-Visualisierung
-- **DO**: Tool-Aufrufe im Chat-Verlauf darstellen:
-  - **Tool-Name**: Als Label/Badge vor dem Ergebnis.
-  - **Input-Parameter**: Collapsible, fuer Power-User einsehbar.
-  - **Ergebnis**: Formatiert je nach Typ (Text, Tabelle, Code, Bild).
-  - **Status**: Loading-Spinner > Erfolg-Haekchen > Fehler-Icon.
-- **DO**: Tool-Ergebnisse als eingebettete Karten im Nachrichtenstrom.
-- **DO**: Fehler-Zustaende explizit: Was ging schief, was kann der Nutzer tun.
-- **DON'T**: Tool-Aufrufe ohne visuelles Feedback. Kein stilles Arbeiten.
-- **DON'T**: Rohe JSON-Ausgabe. Immer menschenlesbar formatieren.
+### Tool Visualization
+- **DO**: Display tool calls within the chat stream:
+  - **Tool Name**: As label/badge before the result.
+  - **Input Parameters**: Collapsible, viewable for power users.
+  - **Result**: Formatted by type (text, table, code, image).
+  - **Status**: Loading spinner > success checkmark > error icon.
+- **DO**: Tool results as embedded cards in the message stream.
+- **DO**: Error states explicitly: what went wrong, what the user can do.
+- **DON'T**: Tool calls without visual feedback. No silent execution.
+- **DON'T**: Raw JSON output. Always format for human readability.
 
-### Sandbox-UI
-- **DO**: Sandbox-Zustand visuell kommunizieren:
-  - **Erstellt**: Indikator, dass Umgebung bereit ist.
-  - **Aktiv**: Gruener Status-Punkt.
-  - **Ausfuehrend**: Animierter Zustand mit Fortschrittsindikation.
-  - **Beendet**: Finaler Zustand mit Ergebnis-Zusammenfassung.
-- **DO**: File-Trees als interaktive Baumstruktur mit Datei-Vorschau.
-- **DON'T**: Sandbox-Details in der Standard-Ansicht. Progressive Disclosure.
+### Sandbox UI
+- **DO**: Visually communicate sandbox state:
+  - **Created**: Indicator that the environment is ready.
+  - **Active**: Green status dot.
+  - **Executing**: Animated state with progress indication.
+  - **Terminated**: Final state with result summary.
+- **DO**: File trees as interactive tree structures with file preview.
+- **DON'T**: Sandbox details in the default view. Use progressive disclosure.
 
-Erweiterte Regeln und Beispiele: siehe `references/implementation.md`
+Extended rules and examples: see `references/implementation.md`
 
 ## Patterns
 
-| Pattern | Einsatz | Kern-Idee |
+| Pattern | Usage | Core Idea |
 |---|---|---|
-| Streaming Chat Message | Jede KI-Chat-App | SSE-Stream, Cursor, Markdown-Rendering |
-| Tool-Execution-Card | Agent fuehrt Aktion aus | Badge + Collapsible Params + Status |
-| Three-Panel Layout | Agent-Dashboards | Threads + Chat + Kontext |
-| Form-Agent Hybrid | Formular-Assistenten | Formular + Chat, Agent befuellt Felder |
-| Real-Time Status Dashboard | Monitoring-Agents | Live-Updates, farbkodierte Kacheln |
+| Streaming Chat Message | Every AI chat app | SSE stream, cursor, Markdown rendering |
+| Tool Execution Card | Agent performs an action | Badge + collapsible params + status |
+| Three-Panel Layout | Agent dashboards | Threads + Chat + Context |
+| Form-Agent Hybrid | Form assistants | Form + Chat, agent populates fields |
+| Real-Time Status Dashboard | Monitoring agents | Live updates, color-coded tiles |
 
-Detaillierte Patterns: siehe `references/patterns.md`
+Detailed patterns: see `references/patterns.md`
 
 ## Anti-Patterns
 
-1. **Chatbot ohne Kontext-Panel** -- Ergebnisse nur inline im Chat. Komplexe Outputs brauchen eigenen Raum.
-2. **Tool-Ergebnisse als JSON-Dump** -- Rohe API-Responses. Immer menschenlesbar aufbereiten.
-3. **Unsichtbare Agent-Arbeit** -- Keine Rueckmeldung waehrend Tool-Ausfuehrung. Der Nutzer denkt, das System haengt.
-4. **Einzel-Message-Design** -- Alle Nachrichten gleich. Rollen-Differenzierung ist Pflicht.
-5. **Endlos-Streaming ohne Stop** -- Kein Abbruch-Button waehrend Generierung.
-6. **Modale Tool-Ergebnisse** -- Tool-Outputs als Modal statt inline. Unterbricht den Konversationsfluss.
-7. **Thread-Sidebar ohne Suche** -- Bei mehr als 10 Konversationen braucht man Suche und Filter.
-8. **Fehlende Retry-Option** -- Tool-Fehler ohne Moeglichkeit, erneut zu versuchen.
+1. **Chatbot without context panel** -- Results only inline in the chat. Complex outputs need their own space.
+2. **Tool results as JSON dump** -- Raw API responses. Always present in human-readable format.
+3. **Invisible agent work** -- No feedback during tool execution. The user thinks the system is frozen.
+4. **Single message design** -- All messages styled identically. Role differentiation is mandatory.
+5. **Endless streaming without stop** -- No cancel button during generation.
+6. **Modal tool results** -- Tool outputs as modals instead of inline. Interrupts the conversation flow.
+7. **Thread sidebar without search** -- With more than 10 conversations, search and filter are essential.
+8. **Missing retry option** -- Tool errors without the ability to retry.
 
-## Checkliste
+## Checklist
 
-- [ ] Chat-Messages differenzieren nach Rolle (User, Assistant, System, Tool)
-- [ ] Streaming-Rendering mit sichtbarem Cursor implementiert
-- [ ] Stop-Button waehrend Generierung sichtbar
-- [ ] Tool-Aufrufe haben Loading/Success/Error-States
-- [ ] Tool-Ergebnisse formatiert, nicht rohe JSON-Ausgabe
-- [ ] Tool-Parameter als Collapsible verfuegbar
-- [ ] Three-Panel-Layout: Threads + Chat + Kontext
-- [ ] Message-History lazy geladen (nicht alles im Client)
-- [ ] Code-Bloecke mit Syntax-Highlighting und Copy-Button
-- [ ] Markdown-Rendering in Assistant-Messages
-- [ ] Sandbox-Zustaende visuell kommuniziert
-- [ ] Retry-Button bei Tool-Fehlern
-- [ ] Mobile: Chat-Panel als Vollbild, Sidebar als Drawer
-- [ ] Keyboard-Shortcuts: Enter zum Senden, Shift+Enter fuer Zeilenumbruch
+- [ ] Chat messages differentiated by role (user, assistant, system, tool)
+- [ ] Streaming rendering with visible cursor implemented
+- [ ] Stop button visible during generation
+- [ ] Tool calls have loading/success/error states
+- [ ] Tool results formatted, not raw JSON output
+- [ ] Tool parameters available as collapsible
+- [ ] Three-panel layout: threads + chat + context
+- [ ] Message history lazy-loaded (not all in client)
+- [ ] Code blocks with syntax highlighting and copy button
+- [ ] Markdown rendering in assistant messages
+- [ ] Sandbox states visually communicated
+- [ ] Retry button on tool errors
+- [ ] Mobile: chat panel as fullscreen, sidebar as drawer
+- [ ] Keyboard shortcuts: Enter to send, Shift+Enter for line break
 
-## Querverweise
+## Cross-References
 
-- `component-patterns` -- Basis-Komponentenarchitektur und Token-System
-- `design-trends` -- AI-Native Interface als aktueller Trend
-- `ui-patterns` -- Command Palette und allgemeine UI-Patterns
-- `visual-direction` -- Farbpaletten und Typografie fuer Agent-Interfaces
-- `usability` -- Usability-Grundlagen fuer Chat-Interfaces
-- `accessibility` -- Screen-Reader-Kompatibilitaet fuer Chat-UIs
-- `responsive-design` -- Mobile-Strategien fuer Three-Panel-Layouts
+- `component-patterns` -- Base component architecture and token system
+- `design-trends` -- AI-native interface as a current trend
+- `ui-patterns` -- Command palette and general UI patterns
+- `visual-direction` -- Color palettes and typography for agent interfaces
+- `usability` -- Usability fundamentals for chat interfaces
+- `accessibility` -- Screen reader compatibility for chat UIs
+- `responsive-design` -- Mobile strategies for three-panel layouts

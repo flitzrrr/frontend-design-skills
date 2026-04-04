@@ -1,136 +1,136 @@
 # Domain: UI Design
 
-> Layouts, Komponenten, visuelle Hierarchie, Raster, Designsysteme
+> Layouts, components, visual hierarchy, grids, design systems
 
-## Prinzipien
+## Principles
 
-### 1. Nutzerzentriertes Design ueber Aesthetik
-Jede Gestaltungsentscheidung muss sich an den Beduerfnissen der Zielgruppe orientieren. Ein Interface, das visuell beeindruckt aber schlecht bedienbar ist, hat versagt.
+### 1. User-Centered Design Over Aesthetics
+Every design decision must be guided by the needs of the target audience. An interface that is visually impressive but poorly usable has failed.
 
-### 2. Visuelle Hierarchie bestimmt die Wahrnehmung
-Groesse, Farbe, Kontrast und Position steuern, was Nutzer zuerst sehen. Ohne bewusste Hierarchie entsteht visuelles Chaos. Jede Seite braucht genau EINEN primaeren Fokuspunkt.
+### 2. Visual Hierarchy Determines Perception
+Size, color, contrast, and position control what users see first. Without deliberate hierarchy, visual chaos ensues. Every page requires exactly ONE primary focal point.
 
-### 3. Konsistenz erzeugt Vertrauen
-Gleiche Elemente muessen ueberall gleich aussehen und sich gleich verhalten. Inkonsistenz erhoet die kognitive Last und untergreabt das Nutzervertrauen.
+### 3. Consistency Builds Trust
+Identical elements must look and behave identically everywhere. Inconsistency increases cognitive load and undermines user trust.
 
-### 4. Reduktion ist Staerke
-Jedes Element, das keinen messbaren Zweck erfuellt, muss entfernt werden. Whitespace ist kein verschwendeter Platz -- er verbessert Lesbarkeit, Fokus und Atemraum im Layout.
+### 4. Reduction Is Strength
+Every element that serves no measurable purpose must be removed. Whitespace is not wasted space -- it improves readability, focus, and breathing room in the layout.
 
-### 5. Das Raster ist das Fundament
-Ohne Grid-System kein professionelles Layout. Das Raster erzwingt Ausrichtung, schafft Rhythmus und macht Responsive Design moeglich.
+### 5. The Grid Is the Foundation
+Without a grid system, there is no professional layout. The grid enforces alignment, creates rhythm, and makes responsive design possible.
 
-### 6. Kontrastte lenken den Blick
-Kontraste in Farbe, Groesse, Form und Position sind das primaere Werkzeug fuer Aufmerksamkeitssteuerung und Interaktions-Signalisierung.
+### 6. Contrast Directs Attention
+Contrasts in color, size, shape, and position are the primary tools for steering attention and signaling interactivity.
 
-## Regeln
+## Rules
 
-### Layout & Raster
+### Layout & Grid
 
-- **DO**: Verwende ein 12-Spalten-Grid als Basis fuer Desktop-Layouts. Es bietet maximale Flexibilitaet (teilbar durch 2, 3, 4, 6).
-- **DO**: Setze konsistente Abstaende mit einem 8px-Baseline-Grid (8, 16, 24, 32, 48, 64px). Alle Abstaende, Paddings und Margins muessen Vielfache von 8px sein.
-- **DO**: Definiere eine maximale Inhaltsbreite (1200-1440px). Vollbreite ohne Begrenzung ueberfordert das Auge.
-- **DON'T**: Mische verschiedene Grid-Systeme innerhalb einer Anwendung.
-- **DON'T**: Platziere mehr als 3-4 primaere Inhaltsbloecke nebeneinander auf Desktop. Auf Mobile maximal 1-2.
+- **DO**: Use a 12-column grid as the basis for desktop layouts. It offers maximum flexibility (divisible by 2, 3, 4, 6).
+- **DO**: Apply consistent spacing with an 8px baseline grid (8, 16, 24, 32, 48, 64px). All spacing, padding, and margins must be multiples of 8px.
+- **DO**: Define a maximum content width (1200-1440px). Full width without constraints overwhelms the eye.
+- **DON'T**: Mix different grid systems within a single application.
+- **DON'T**: Place more than 3-4 primary content blocks side by side on desktop. On mobile, limit to 1-2.
 
-### Visuelle Hierarchie
+### Visual Hierarchy
 
-- **DO**: Nutze mindestens 3 Hierarchie-Stufen: primaer (Headline/Hero), sekundaer (Subheadline/Features), tertiaer (Body/Details).
-- **DO**: Schaffe Kontraste durch Groessenverhaeltnisse: Das wichtigste Element sollte mindestens 1.5x groesser sein als das zweitwichtigste.
-- **DON'T**: Verwende mehr als 3 verschiedene Schriftgroessen in einem Viewport-Bereich. Das erzeugt Unruhe.
-- **DON'T**: Setze mehrere gleichwertige Call-to-Actions in denselben Sichtbereich. Ein primaerer CTA pro Viewport.
+- **DO**: Use at least 3 hierarchy levels: primary (headline/hero), secondary (subheadline/features), tertiary (body/details).
+- **DO**: Create contrast through size ratios: the most important element should be at least 1.5x larger than the second most important.
+- **DON'T**: Use more than 3 different font sizes within a single viewport area. It creates visual noise.
+- **DON'T**: Place multiple equally weighted call-to-actions in the same viewport area. One primary CTA per viewport.
 
-### Komponenten
+### Components
 
-- **DO**: Verwende etablierte UI-Patterns fuer Standardinteraktionen (Login, Suche, Navigation, Formulare). Nutzer erwarten bekannte Muster.
-- **DO**: Gestalte Input-Elemente (Buttons, Felder, Dropdowns) mit klaren Zustaenden: default, hover, focus, active, disabled, error.
-- **DO**: Nutze Fortschrittsanzeigen bei mehrstufigen Prozessen. Sie reduzieren Abbruchraten nachweislich.
-- **DO**: Setze Akkordeon-Menues ein, um lange Inhalte auf Landingpages strukturiert zugaenglich zu machen, ohne den Nutzer zu ueberfordern.
-- **DON'T**: Erfinde neue Interaktionsmuster fuer Standardaufgaben (z.B. unkonventionelle Checkboxen oder verschachtelte Dropdowns).
-- **DON'T**: Verwende Lazy Registration nur fuer E-Commerce. Registrierungs-Huerden gehoeren so spaet wie moeglich in den Nutzerfluss.
+- **DO**: Use established UI patterns for standard interactions (login, search, navigation, forms). Users expect familiar patterns.
+- **DO**: Design input elements (buttons, fields, dropdowns) with clearly defined states: default, hover, focus, active, disabled, error.
+- **DO**: Use progress indicators for multi-step processes. They demonstrably reduce abandonment rates.
+- **DO**: Use accordion menus to make lengthy content on landing pages accessible in a structured way without overwhelming the user.
+- **DON'T**: Invent new interaction patterns for standard tasks (e.g., unconventional checkboxes or nested dropdowns).
+- **DON'T**: Limit lazy registration to e-commerce only. Registration barriers should appear as late as possible in the user flow.
 
-### Whitespace & Abstaende
+### Whitespace & Spacing
 
-- **DO**: Verwende grosszuegigen Whitespace zwischen Sektionen (mindestens 64-96px vertikal auf Desktop).
-- **DO**: Gruppiere zusammengehoerige Elemente mit engem Abstand und trenne verschiedene Gruppen mit grossem Abstand (Gestaltgesetz der Naehe).
-- **DON'T**: Fuelle freien Raum mit dekorativen Elementen. Whitespace ist ein bewusstes Gestaltungsmittel.
+- **DO**: Use generous whitespace between sections (at least 64-96px vertically on desktop).
+- **DO**: Group related elements with tight spacing and separate different groups with large spacing (Gestalt Law of Proximity).
+- **DON'T**: Fill empty space with decorative elements. Whitespace is an intentional design tool.
 
 ### Styleguide & Design Tokens
 
-- **DO**: Erstelle einen UI-Styleguide vor der Implementierung. Er definiert: Farben, Typografie, Icons, Buttons, Spacing, Formen.
-- **DO**: Verwende Design Tokens (benannte Variablen) fuer alle wiederverwendbaren Werte: `--color-primary`, `--spacing-lg`, `--font-heading`.
-- **DON'T**: Verwende Magic Numbers (hart kodierte Pixel-Werte) statt Token-Referenzen.
+- **DO**: Create a UI styleguide before implementation. It defines: colors, typography, icons, buttons, spacing, shapes.
+- **DO**: Use design tokens (named variables) for all reusable values: `--color-primary`, `--spacing-lg`, `--font-heading`.
+- **DON'T**: Use magic numbers (hard-coded pixel values) instead of token references.
 
 ## Patterns
 
-### Hero-Section
-**Wann**: Startseiten, Landing Pages, Produktseiten.
-**Aufbau**: Grossflaechiges Visual (Bild/Video/Illustration) + praegnante Headline + Subline + primaerer CTA. Maximal 7 Woerter in der Headline. CTA-Button in Kontrastfarbe.
-**Hinweis**: Der Hero ist der erste und staerkste Eindruck -- er muss in unter 3 Sekunden kommunizieren, worum es geht.
+### Hero Section
+**When**: Home pages, landing pages, product pages.
+**Structure**: Large-scale visual (image/video/illustration) + concise headline + subline + primary CTA. Maximum 7 words in the headline. CTA button in a contrasting color.
+**Note**: The hero is the first and strongest impression -- it must communicate the core message in under 3 seconds.
 
-### Card-Layout (Bento Grid)
-**Wann**: Feature-Uebersichten, Portfolios, Blog-Listen, Dashboards.
-**Aufbau**: Modulare Karten in einem Grid. Jede Karte ist eine abgeschlossene Informationseinheit mit optionalem Bild, Titel, Kurztext und CTA. Karten koennen unterschiedliche Groessen haben (Bento-Stil) fuer visuelle Dynamik.
-**Hinweis**: Maximale Anzahl Karten im initialen Viewport: 6-9 auf Desktop, 2-3 auf Mobile.
+### Card Layout (Bento Grid)
+**When**: Feature overviews, portfolios, blog listings, dashboards.
+**Structure**: Modular cards in a grid. Each card is a self-contained information unit with an optional image, title, short text, and CTA. Cards can vary in size (Bento style) for visual dynamism.
+**Note**: Maximum number of cards in the initial viewport: 6-9 on desktop, 2-3 on mobile.
 
-### Split-Screen
-**Wann**: Produkt-Darstellung, Vergleiche, Storytelling.
-**Aufbau**: Zwei gleichwertige Haelften -- eine visuell (Bild/Video), eine textlich. Auf Mobile untereinander stapeln.
+### Split Screen
+**When**: Product presentations, comparisons, storytelling.
+**Structure**: Two equally weighted halves -- one visual (image/video), one textual. Stack vertically on mobile.
 
-### Sticky-Navigation
-**Wann**: Lange Seiten mit mehreren Sektionen.
-**Aufbau**: Header oder Sub-Navigation bleibt beim Scrollen sichtbar. Aktiver Bereich wird markiert. Hoeehe maximal 64px um Inhaltsflaeche nicht zu beschneiden.
+### Sticky Navigation
+**When**: Long pages with multiple sections.
+**Structure**: Header or sub-navigation remains visible on scroll. Active section is highlighted. Maximum height of 64px to avoid consuming content area.
 
-### Modale & Overlays
-**Wann**: Bestaetigung kritischer Aktionen, Detail-Ansichten, Formulare.
-**Aufbau**: Zentriertes Overlay mit abgedunkeltem Hintergrund. Klarer Schliessen-Button (X oben rechts). Fokus-Trap fuer Barrierefreiheit. Escape-Taste schliesst das Modal.
+### Modals & Overlays
+**When**: Confirmation of critical actions, detail views, forms.
+**Structure**: Centered overlay with a dimmed background. Clear close button (X in the top right). Focus trap for accessibility. Escape key closes the modal.
 
 ## Anti-Patterns
 
-### Ueberladene Interfaces
-Zu viele Elemente, zu wenig Whitespace, konkurrierende CTAs. Ergebnis: Entscheidungslaaehmung beim Nutzer (Paradox of Choice). **Loesung**: Priorisiere. Eine Seite = ein Hauptziel.
+### Overloaded Interfaces
+Too many elements, too little whitespace, competing CTAs. Result: decision paralysis for the user (Paradox of Choice). **Solution**: Prioritize. One page = one primary goal.
 
-### Inkonsistente Stile
-Buttons, die auf verschiedenen Seiten anders aussehen. Unterschiedliche Abstaende ohne System. Verschiedene Icon-Stile gemischt. **Loesung**: Styleguide erstellen und durchsetzen.
+### Inconsistent Styles
+Buttons that look different across pages. Varying spacing without a system. Mixed icon styles. **Solution**: Create and enforce a styleguide.
 
 ### Dark Patterns
-Manipulative Gestaltung (versteckte Abmelde-Buttons, Confirm Shaming, erzwungene Upsells). **Loesung**: Ethisches Design -- jede Interaktion muss transparent und im Nutzerinteresse sein.
+Manipulative design (hidden unsubscribe buttons, confirm shaming, forced upsells). **Solution**: Ethical design -- every interaction must be transparent and in the user's interest.
 
-### Carousel als Content-Strategie
-Automatisch rotierende Karussells auf Startseiten. Studien zeigen: Nur das erste Slide wird wahrgenommen (< 1% Klickrate auf Slides 2+). **Loesung**: Statischen Hero oder manuell gesteuerte Tabs verwenden.
+### Carousel as Content Strategy
+Auto-rotating carousels on home pages. Studies show: only the first slide is noticed (< 1% click rate on slides 2+). **Solution**: Use a static hero or manually controlled tabs.
 
-### Scroll-Hijacking
-Uebernahme des natuerlichen Scroll-Verhaltens (z.B. horizontales Scrollen, animierte Sektionswechsel). Desorientiert Nutzer. **Loesung**: Natuerliches Scroll-Verhalten beibehalten. Scroll-Animationen nur subtil und ohne Steuerungsentzug.
+### Scroll Hijacking
+Overriding the natural scroll behavior (e.g., horizontal scrolling, animated section transitions). Disorients users. **Solution**: Preserve natural scroll behavior. Scroll animations should be subtle and never remove user control.
 
-## Checkliste
+## Checklist
 
-- [ ] Raster definiert: 12-Spalten-Grid mit 8px-Baseline?
-- [ ] Maximale Inhaltsbreite gesetzt (1200-1440px)?
-- [ ] Visuelle Hierarchie pruefbar: Primaer-, Sekundaer-, Tertiaer-Stufe erkennbar?
-- [ ] Nur EIN primaerer CTA pro Viewport?
-- [ ] Alle Komponenten haben definierte Zustaende (default, hover, focus, active, disabled, error)?
-- [ ] Whitespace zwischen Sektionen konsistent und grosszuegig (min. 64px)?
-- [ ] Styleguide/Design Tokens vorhanden und angewendet?
-- [ ] Keine Magic Numbers -- alle Werte referenzieren Tokens?
-- [ ] Kein Scroll-Hijacking oder Auto-Carousel?
-- [ ] Dark Patterns ausgeschlossen?
-- [ ] Fortschrittsanzeige bei mehrstufigen Prozessen vorhanden?
-- [ ] Modale haben Fokus-Trap und Escape-Schliessen?
-- [ ] Lazy Registration: Registrierung erst so spaet wie moeglich im Nutzerfluss?
+- [ ] Grid defined: 12-column grid with 8px baseline?
+- [ ] Maximum content width set (1200-1440px)?
+- [ ] Visual hierarchy verifiable: primary, secondary, and tertiary levels discernible?
+- [ ] Only ONE primary CTA per viewport?
+- [ ] All components have defined states (default, hover, focus, active, disabled, error)?
+- [ ] Whitespace between sections consistent and generous (min. 64px)?
+- [ ] Styleguide/design tokens established and applied?
+- [ ] No magic numbers -- all values reference tokens?
+- [ ] No scroll hijacking or auto-carousel?
+- [ ] Dark patterns excluded?
+- [ ] Progress indicator present for multi-step processes?
+- [ ] Modals have focus trap and Escape-to-close?
+- [ ] Lazy registration: registration deferred as late as possible in the user flow?
 
-## Querverweise
+## Cross-References
 
-- [03-Typografie](03-typography.md) -- Schriftwahl und -groessen fuer die Hierarchie
-- [04-Farbtheorie](04-color-theory.md) -- Farbsysteme und Kontrastregeln
-- [05-Barrierefreiheit](05-accessibility.md) -- WCAG-Konformitaet aller UI-Komponenten
-- [06-Usability](06-usability.md) -- Heuristiken fuer Benutzerfreundlichkeit
-- [07-Responsive Design](07-responsive-design.md) -- Grid-Verhalten ueber Breakpoints
-- [16-Design-Trends](16-design-trends.md) -- Aktuelle preisgekroente UI-Patterns
-- [19-Komponentenarchitektur](19-component-architecture.md) -- Technische Komponentenumsetzung
+- [03-Typography](03-typography.md) -- Font selection and sizing for hierarchy
+- [04-Color Theory](04-color-theory.md) -- Color systems and contrast rules
+- [05-Accessibility](05-accessibility.md) -- WCAG compliance for all UI components
+- [06-Usability](06-usability.md) -- Heuristics for user-friendliness
+- [07-Responsive Design](07-responsive-design.md) -- Grid behavior across breakpoints
+- [16-Design Trends](16-design-trends.md) -- Current award-winning UI patterns
+- [19-Component Architecture](19-component-architecture.md) -- Technical component implementation
 
-## Quellen
+## Sources
 
-- webdesign-journal.de: "UI Design -- Der Leitfaden fuer ein modernes User Interface Design" (Hauptquelle: Elemente, Workflow, Prinzipien, Patterns)
-- webdesign-journal.de: Verlinkungen zu Styleguide, visuelle Hierarchie, UX-Gesetze, Designkontraste
-- Awwwards: Aktuelle preisgekroente Websites (Hero-Patterns, Split-Screens, Bento Grids aus Award-Winnern wie clay.global, antinomy.studio, doubleplay.studio)
-- Dribbble: Trending UI-Designs (Dashboard-Patterns, SaaS-Layouts, Card-Systeme)
-- Behance: Aktuelle UI/UX-Projekte (Corporate Websites, E-Commerce-Patterns)
+- webdesign-journal.de: "UI Design -- The Guide to Modern User Interface Design" (primary source: elements, workflow, principles, patterns)
+- webdesign-journal.de: Referenced articles on styleguides, visual hierarchy, UX laws, design contrasts
+- Awwwards: Current award-winning websites (hero patterns, split screens, Bento grids from award winners such as clay.global, antinomy.studio, doubleplay.studio)
+- Dribbble: Trending UI designs (dashboard patterns, SaaS layouts, card systems)
+- Behance: Current UI/UX projects (corporate websites, e-commerce patterns)

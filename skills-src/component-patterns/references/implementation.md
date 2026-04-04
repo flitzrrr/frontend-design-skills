@@ -1,30 +1,30 @@
-# Component-Patterns: Implementierungs-Referenz
+# Component-Patterns: Implementation Reference
 
-> Erweiterte Regeln und Konzepte fuer Komponentenarchitektur.
+> Extended rules and concepts for component architecture.
 
-## Compound Component Muster
+## Compound Component Pattern
 
-Compound Components teilen impliziten State ueber Context:
+Compound components share implicit state via context:
 
 ```tsx
-// Anatomie einer Compound Component
+// Anatomy of a compound component
 <Tabs defaultValue="tab1">
   <Tabs.List>
     <Tabs.Trigger value="tab1">Tab 1</Tabs.Trigger>
     <Tabs.Trigger value="tab2">Tab 2</Tabs.Trigger>
   </Tabs.List>
-  <Tabs.Content value="tab1">Inhalt 1</Tabs.Content>
-  <Tabs.Content value="tab2">Inhalt 2</Tabs.Content>
+  <Tabs.Content value="tab1">Content 1</Tabs.Content>
+  <Tabs.Content value="tab2">Content 2</Tabs.Content>
 </Tabs>
 ```
 
-**Regeln:**
-- Jede Sub-Komponente ist einzeln exportiert
-- State wird ueber React Context geteilt
-- Children-Reihenfolge definiert Layout
-- Props auf der Wurzel-Komponente steuern globales Verhalten
+**Rules:**
+- Each sub-component is individually exported
+- State is shared via React Context
+- Children order defines layout
+- Props on the root component control global behavior
 
-## Variant-System mit cva
+## Variant System with cva
 
 ```tsx
 import { cva } from "class-variance-authority";
@@ -49,9 +49,9 @@ const button = cva("rounded font-medium transition-colors", {
 });
 ```
 
-## Design-Token-Hierarchie
+## Design Token Hierarchy
 
-### Stufe 1: Globale Tokens (Roh-Werte)
+### Tier 1: Global Tokens (Raw Values)
 ```css
 :root {
   --blue-500: #3B82F6;
@@ -62,7 +62,7 @@ const button = cva("rounded font-medium transition-colors", {
 }
 ```
 
-### Stufe 2: Semantische Tokens (Zweckgebunden)
+### Tier 2: Semantic Tokens (Purpose-Bound)
 ```css
 :root {
   --color-primary: var(--blue-500);
@@ -77,7 +77,7 @@ const button = cva("rounded font-medium transition-colors", {
 }
 ```
 
-### Stufe 3: Komponenten-Tokens (Spezifisch)
+### Tier 3: Component Tokens (Specific)
 ```css
 :root {
   --button-bg: var(--color-primary);
@@ -88,15 +88,15 @@ const button = cva("rounded font-medium transition-colors", {
 }
 ```
 
-## Schema-getriebene Formulare
+## Schema-Driven Forms
 
 ```tsx
 import { z } from "zod";
 
 const contactSchema = z.object({
-  name: z.string().min(2, "Name muss mindestens 2 Zeichen haben"),
-  email: z.string().email("Ungueltige E-Mail-Adresse"),
-  message: z.string().min(10, "Nachricht zu kurz"),
+  name: z.string().min(2, "Name must be at least 2 characters"),
+  email: z.string().email("Invalid email address"),
+  message: z.string().min(10, "Message too short"),
 });
 
 // React Hook Form + Zod Resolver
@@ -105,26 +105,26 @@ const form = useForm({
 });
 ```
 
-**Feld-Anatomie:**
-1. Label (ueber dem Feld, nicht als Placeholder)
-2. Input (mit aria-describedby fuer Helper/Error)
-3. Helper Text (unter dem Feld, dezent)
-4. Error Message (unter dem Feld, rot, ersetzt Helper bei Fehler)
+**Field Anatomy:**
+1. Label (above the field, not as placeholder)
+2. Input (with aria-describedby for helper/error)
+3. Helper text (below the field, subtle)
+4. Error message (below the field, red, replaces helper on error)
 
 ## Server vs. Client Components
 
 | Server Component | Client Component |
 |---|---|
-| Daten laden (fetch, DB) | Event Handler (onClick, onChange) |
-| Statische Inhalte rendern | useState, useEffect |
-| Backend-Zugriff | Browser APIs (localStorage, etc.) |
-| Grosse Dependencies serverseitig | Animationen mit Framer Motion |
-| Kein JS an den Client | Interaktive Formulare |
+| Data fetching (fetch, DB) | Event handlers (onClick, onChange) |
+| Rendering static content | useState, useEffect |
+| Backend access | Browser APIs (localStorage, etc.) |
+| Large dependencies server-side | Animations with Framer Motion |
+| No JS sent to the client | Interactive forms |
 
-**Faustregel:** Server Component als Standard. `"use client"` nur hinzufuegen, wenn der Build es verlangt.
+**Rule of thumb:** Server Component as default. Only add `"use client"` when the build requires it.
 
-## Quellen
+## Sources
 
-- **21st.dev Agent SDK** -- 39 Dokumentationsseiten, 11 Templates analysiert
+- **21st.dev Agent SDK** -- 39 documentation pages, 11 templates analyzed
 - **Godly Featured Products** -- Amie, Reflect, Status, Notion, Linear, Vercel
-- **Dribbble/Behance** -- Dashboard- und SaaS-Designs
+- **Dribbble/Behance** -- Dashboard and SaaS designs

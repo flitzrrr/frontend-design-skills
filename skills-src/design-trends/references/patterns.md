@@ -1,96 +1,96 @@
-# Design-Trends: Pattern-Referenz
+# Design-Trends: Pattern Reference
 
-> Detaillierte Beschreibungen der aktuellen Design-Patterns (Q1/Q2 2026).
+> Detailed descriptions of current design patterns (Q1/Q2 2026).
 
 ## Immersive Hero
 
-**Wann:** Landing Pages, Portfolios, Brand Sites.
-**Was:** Vollbild-Hero mit grosser Typografie, subtiler Animation und einem einzigen CTA. Kein visuelles Rauschen.
-**Referenz:** SOM Power (CSSDA 8.56), Detroit Paris (8.41).
-**Umsetzung:**
-- Viewport-fuellender Container mit overflow: hidden
-- Headline 80-120px, Variable Font, animiert beim Eintritt
-- Einzelner CTA-Button mit Mikro-Animation
-- Hintergrundbild/Video mit object-fit: cover und prefers-reduced-motion-Fallback
+**When:** Landing pages, portfolios, brand sites.
+**What:** Full-screen hero with large typography, subtle animation, and a single CTA. No visual noise.
+**Reference:** SOM Power (CSSDA 8.56), Detroit Paris (8.41).
+**Implementation:**
+- Viewport-filling container with overflow: hidden
+- Headline 80-120px, variable font, animated on entrance
+- Single CTA button with micro-animation
+- Background image/video with object-fit: cover and prefers-reduced-motion fallback
 
-## Scroll-Storytelling
+## Scroll Storytelling
 
-**Wann:** Produkt-Launches, Case Studies, Markenerzaehlungen.
-**Was:** Sequenzielle Abschnitte, durch Scrollen aktiviert. Jeder Abschnitt enthuellt Content progressiv. Animationen an Scroll-Position gebunden.
-**Umsetzung:**
-- ScrollTimeline API oder IntersectionObserver mit Threshold-Arrays
-- Pinned Sections mit position: sticky fuer narrative Beats
-- Fortschrittsindikator am Seitenrand
+**When:** Product launches, case studies, brand narratives.
+**What:** Sequential sections activated by scrolling. Each section reveals content progressively. Animations tied to scroll position.
+**Implementation:**
+- ScrollTimeline API or IntersectionObserver with threshold arrays
+- Pinned sections with position: sticky for narrative beats
+- Progress indicator on the page margin
 
-## Bento-Grid Dashboard
+## Bento Grid Dashboard
 
-**Wann:** Feature-Uebersichten, SaaS-Landing-Pages, Produkt-Highlights.
-**Was:** Ungleichmaessig grosse Karten in Grid-Anordnung. Grosse Karte fuer Hauptfeature, kleinere fuer Nebenfeatures.
-**Referenz:** Vercel Ship, Notion.
-**Umsetzung:**
-- CSS Grid mit grid-template-areas oder span-Werten
-- Hover-Effekt: leichter Scale (1.02) + Schatten-Vertiefung
-- Responsive: 1 Spalte Mobil, 2-3 Spalten Tablet, volles Grid Desktop
+**When:** Feature overviews, SaaS landing pages, product highlights.
+**What:** Unevenly sized cards in a grid arrangement. Large card for the main feature, smaller cards for secondary features.
+**Reference:** Vercel Ship, Notion.
+**Implementation:**
+- CSS Grid with grid-template-areas or span values
+- Hover effect: slight scale (1.02) + shadow deepening
+- Responsive: 1 column on mobile, 2-3 columns on tablet, full grid on desktop
 
 ## Dark Canvas
 
-**Wann:** Tech-Produkte, Developer Tools, Premium Brands.
-**Was:** Dunkler Hintergrund (#0a0a0a bis #1a1a1a), helle Typografie, farbige Akzente nur fuer CTAs und aktive Zustaende.
-**Referenz:** Godly Featured Sites Majority.
-**Umsetzung:**
-- Background: var(--color-surface-dark) mit CSS Custom Properties
-- Text: #FAFAFA oder #E5E5E5
-- Akzentfarbe nur auf CTAs, aktive States, und Badges
-- Subtile Grain-Textur (2-5% Opazitaet) fuer Tiefe
+**When:** Tech products, developer tools, premium brands.
+**What:** Dark background (#0a0a0a to #1a1a1a), light typography, colored accents only for CTAs and active states.
+**Reference:** Godly featured sites majority.
+**Implementation:**
+- Background: var(--color-surface-dark) with CSS Custom Properties
+- Text: #FAFAFA or #E5E5E5
+- Accent color only on CTAs, active states, and badges
+- Subtle grain texture (2-5% opacity) for depth
 
 ## Editorial Scroll
 
-**Wann:** Magazine, Blogs, Content-reiche Sites.
-**Was:** Grosszuegiger Weissraum, typografische Hierarchie, Bild-Text-Wechsel im vertikalen Fluss.
-**Referenz:** SiteInspire Kategorie "Typographic" (2.052 Sites).
+**When:** Magazines, blogs, content-rich sites.
+**What:** Generous white space, typographic hierarchy, alternating image-text flow in a vertical rhythm.
+**Reference:** SiteInspire category "Typographic" (2,052 sites).
 
 ## Magnetic Interaction
 
-**Wann:** Portfolios, Creative Agencies, Experimental Sites.
-**Was:** Elemente, die auf Mausbewegung reagieren -- magnetische Buttons, Cursor-Following, Parallax auf Hover.
-**Referenz:** Awwwards-Nominees wie Studio X, Ibrahem Ghareib.
-**Umsetzung:**
-- Mouse-Position relativ zum Element tracken
-- Transform mit translate3d fuer GPU-Beschleunigung
-- Federnde Rueckstellung mit cubic-bezier oder spring-Physik
-- Touch-Fallback: kein magnetischer Effekt auf Mobil
+**When:** Portfolios, creative agencies, experimental sites.
+**What:** Elements that react to mouse movement -- magnetic buttons, cursor following, parallax on hover.
+**Reference:** Awwwards nominees such as Studio X, Ibrahem Ghareib.
+**Implementation:**
+- Track mouse position relative to the element
+- Transform with translate3d for GPU acceleration
+- Spring-like return with cubic-bezier or spring physics
+- Touch fallback: no magnetic effect on mobile
 
 ## Kinetic Typography
 
-**Wann:** Brand-Sites, Event-Pages, kreative Portfolios.
-**Was:** Animierte Typografie auf Scroll oder Mausbewegung. Buchstaben, die sich aufloesen, rotieren oder transformieren.
-**Referenz:** CSSDA-Gewinner Darknode (8.38), The Cosmic Stage (8.11).
+**When:** Brand sites, event pages, creative portfolios.
+**What:** Animated typography on scroll or mouse movement. Letters that dissolve, rotate, or transform.
+**Reference:** CSSDA winners Darknode (8.38), The Cosmic Stage (8.11).
 
 ## Horizontal Scroll Gallery
 
-**Wann:** Portfolio-Showcase, Produktgalerien, Case-Study-Praesentationen.
-**Was:** Horizontaler Scroll-Bereich innerhalb vertikaler Seite. Mousewheel auf horizontale Bewegung gemappt.
-**Referenz:** Godly Featured Sites Christopher Ireland, Pedro Duarte.
+**When:** Portfolio showcases, product galleries, case study presentations.
+**What:** Horizontal scroll area within a vertical page. Mousewheel mapped to horizontal movement.
+**Reference:** Godly featured sites Christopher Ireland, Pedro Duarte.
 
 ## AI-Native Interface
 
-**Wann:** SaaS-Produkte mit KI-Features, Agent-Anwendungen, Produktivitaetstools.
-**Was:** Chat-Interface als primaere Interaktion neben oder statt klassischer UI. Command-Palette (Cmd+K) als Zugang zur KI-Funktionalitaet.
-**Referenz:** Behance lifeOS AI Agents, Dribbble Dashboard-Designs.
+**When:** SaaS products with AI features, agent applications, productivity tools.
+**What:** Chat interface as primary interaction alongside or instead of traditional UI. Command palette (Cmd+K) as entry point to AI functionality.
+**Reference:** Behance lifeOS AI Agents, Dribbble dashboard designs.
 
 ## Micro-Animation System
 
-**Wann:** Jede professionelle Web-Anwendung.
-**Was:** Systematische Mikro-Animationen fuer alle Zustandswechsel als Motion-Token-System:
-- `duration.fast`: 150ms (Hover, Fokus)
-- `duration.normal`: 300ms (Oeffnen, Schliessen)
-- `duration.slow`: 500ms (Seitenuebergaenge)
-- Easing-Kurven als Design-Tokens definiert
+**When:** Every professional web application.
+**What:** Systematic micro-animations for all state transitions as a motion token system:
+- `duration.fast`: 150ms (hover, focus)
+- `duration.normal`: 300ms (open, close)
+- `duration.slow`: 500ms (page transitions)
+- Easing curves defined as design tokens
 
-## Quellen
+## Sources
 
-- **Awwwards** -- SOTD Apr 2026, 40+ analysierte Seiten
-- **CSSDA** -- WOTD Maerz/April 2026 mit JPANEL-Scores (6.2-8.6), 80+ Sites
-- **CSS Winner** -- SOTD mit Design/Functionality/Usability/Content-Scores
-- **Godly** -- 80+ Featured Sites inkl. Lusion, Amie, Vercel Ship, Notion, Metalab
-- **SiteInspire** -- Kategorien: Agencies (2.185), Typographic (2.052), Portfolio (1.291)
+- **Awwwards** -- SOTD April 2026, 40+ sites analyzed
+- **CSSDA** -- WOTD March/April 2026 with JPANEL scores (6.2-8.6), 80+ sites
+- **CSS Winner** -- SOTD with Design/Functionality/Usability/Content scores
+- **Godly** -- 80+ featured sites including Lusion, Amie, Vercel Ship, Notion, Metalab
+- **SiteInspire** -- Categories: Agencies (2,185), Typographic (2,052), Portfolio (1,291)

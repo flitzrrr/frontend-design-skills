@@ -9,14 +9,14 @@ version: 1
 
 ## Description
 
-The cross-tool adapter system enables a single canonical skill definition to produce 6 different tool-specific outputs. Each AI coding tool has its own file format, directory structure, and conventions. The adapters handle these differences while keeping the design knowledge identical across all tools. This "write once, deploy everywhere" approach ensures that design guidance is consistent whether an agent runs in Claude Code, Cursor, Gemini, or any other supported tool.
+The cross-tool adapter system enables a single canonical skill definition to produce 9 different tool-specific outputs. Each AI coding tool has its own file format, directory structure, and conventions. The adapters handle these differences while keeping the design knowledge identical across all tools. This "write once, deploy everywhere" approach ensures that design guidance is consistent whether an agent runs in Claude Code, Cursor, Gemini, or any other supported tool.
 
 ## User Flow
 
 Adapters are not invoked directly. They are called by `scripts/build-skills.py`:
 
 ```bash
-# Build all 6 tool outputs
+# Build all 9 tool outputs
 python3 scripts/build-skills.py
 
 # Build only Cursor output
@@ -117,7 +117,7 @@ For tools that use single-file or per-skill formats (all except Claude Code), `c
 
 ## Edge Cases / Limitations
 
-- **Content is identical, format differs**: The adapters do not modify skill content. The same German-language design rules appear in all tool outputs. Only the container format changes.
+- **Content is identical, format differs**: The adapters do not modify skill content. The same English-language design rules appear in all tool outputs. Only the container format changes.
 - **Reference handling diverges**: Claude Code preserves the `references/` directory structure. All other tools inline reference content, losing the file-level separation.
 - **No partial builds**: Each adapter always processes all 21 skills. There is no mechanism to build a subset of skills.
 - **Cursor `globs` is empty**: The generated `.mdc` files have `globs: ` (empty), meaning `alwaysApply: true` is the primary activation mechanism. Users may want to customize globs for project-specific filtering.

@@ -1,153 +1,153 @@
 ---
 name: usability
-description: Heuristische Evaluation, Conversion-Optimierung, Formulardesign, Fehlerbehandlung und Benutzerfreundlichkeit als messbares Qualitaetskriterium nach ISO 9241 und Nielsen-Heuristiken.
+description: Heuristic evaluation, conversion optimization, form design, error handling, and usability as a measurable quality criterion per ISO 9241 and Nielsen heuristics.
 ---
 
 # Usability
 
-> Benutzerfreundlichkeit ist kein Bauchgefuehl, sondern ein messbares Qualitaetskriterium. Jede Interaktion muss ohne kognitive Anstrengung funktionieren.
+> Usability is not a gut feeling — it is a measurable quality criterion. Every interaction must work without cognitive effort.
 
-## Anwendungsbereich
+## Scope
 
-Verwende diesen Skill wenn du:
-- Eine Website oder einzelne Seiten auf Benutzerfreundlichkeit pruefst
-- Formulare gestaltest oder optimierst
-- Fehlerzustaende und Rueckmeldungen designst
-- Eine heuristische Evaluation nach Nielsen durchfuehrst
-- Conversion-Raten durch bessere Usability steigern willst
-- Content scannbar und lesbar aufbereiten musst
+Use this skill when you:
+- Evaluate a website or individual pages for usability
+- Design or optimize forms
+- Design error states and feedback mechanisms
+- Conduct a heuristic evaluation based on Nielsen's heuristics
+- Aim to increase conversion rates through improved usability
+- Need to make content scannable and readable
 
-## Prinzipien
+## Principles
 
 ### 1. Don't Make Me Think
-Jede Interaktion funktioniert ohne kognitive Anstrengung. Nutzer lesen nicht, sie ueberfliegen. Nutzer waehlen nicht optimal, sie nehmen den erstbesten Weg.
+Every interaction works without cognitive effort. Users don't read — they scan. Users don't choose optimally — they take the first available path.
 
-### 2. Effektivitaet vor Effizienz vor Zufriedenheit
-Die drei ISO-9241-Kriterien bauen aufeinander auf. Zuerst muss die Aufgabe loesbar sein, dann mit minimalem Aufwand, dann mit Freude.
+### 2. Effectiveness Before Efficiency Before Satisfaction
+The three ISO 9241 criteria build upon each other. First, the task must be achievable; then with minimal effort; then with satisfaction.
 
-### 3. Konventionen schlagen Kreativitaet
-Nutzer haben erlernte Muster (Logo links oben = Startseite, Suche rechts oben, Warenkorb-Icon). Breche diese nur mit nachweisbarem Grund.
+### 3. Conventions Beat Creativity
+Users have learned patterns (logo top-left = homepage, search top-right, shopping cart icon). Only break these with demonstrable justification.
 
-### 4. Aesthetic-Usability-Effekt
-Aesthetisch ansprechende Interfaces werden als benutzerfreundlicher wahrgenommen. Schoenheit ist kein Luxus, sondern ein Usability-Faktor.
+### 4. Aesthetic-Usability Effect
+Aesthetically pleasing interfaces are perceived as more usable. Beauty is not a luxury — it is a usability factor.
 
-### 5. Fehlertoleranz als Pflicht
-Nutzer machen Fehler. Jede Interaktion muss fehlertolerant sein und klare Rueckmeldungen geben.
+### 5. Error Tolerance as a Requirement
+Users make mistakes. Every interaction must be error-tolerant and provide clear feedback.
 
-### 6. Messbarkeit
-Usability wird gemessen durch Aufgabenerfuellung, Fehlerrate, Bearbeitungszeit und Zufriedenheitswerte.
+### 6. Measurability
+Usability is measured through task completion, error rate, task time, and satisfaction scores.
 
-## Regeln
+## Rules
 
-### DO: Konsistenz durchsetzen
-- VERWENDE einheitliche Schriften, Farben, Designelemente und Schreibweisen auf allen Seiten.
-- STELLE SICHER, dass gleichartige Seitentypen identische Layouts haben.
-- NUTZE ein einheitliches Interaktionsmodell (gleiche Button-Styles, gleiche Hover-Effekte, gleiche Formularlogik).
+### DO: Enforce Consistency
+- USE uniform fonts, colors, design elements, and writing conventions across all pages.
+- ENSURE that similar page types have identical layouts.
+- USE a consistent interaction model (same button styles, same hover effects, same form logic).
 
-### DO: Above the Fold optimieren
-- PLATZIERE die wichtigste Botschaft, den primaeren CTA und eine klare Headline im sichtbaren Bereich ohne Scrollen.
-- VERMEIDE "Herzlich Willkommen" als erste Headline. Nutze stattdessen nutzenorientierte Aussagen.
+### DO: Optimize Above the Fold
+- PLACE the most important message, the primary CTA, and a clear headline in the visible area without scrolling.
+- AVOID "Welcome" as the first headline. Use benefit-oriented statements instead.
 
-### DO: Formulare minimal halten
-- FRAGE nur Pflichtfelder ab. Jedes zusaetzliche Feld senkt die Conversion-Rate.
-- KENNZEICHNE Pflichtfelder eindeutig.
-- VERWENDE klare Feldbezeichnungen, keine Platzhalter als einzige Labels.
-- GEBE Fehlerhinweise direkt am betroffenen Feld.
-- SPEICHERE korrekt ausgefuellte Felder bei Fehlern.
+### DO: Keep Forms Minimal
+- ASK only for required fields. Every additional field reduces the conversion rate.
+- MARK required fields clearly.
+- USE clear field labels — never use placeholders as the only labels.
+- DISPLAY error messages directly at the affected field.
+- PRESERVE correctly filled fields when errors occur.
 
-### DO: Fehlerzustaende gestalten
-- ERSTELLE individuelle 404-Seiten mit Weiterfuehrung.
-- GEBE eindeutige Rueckmeldungen auf jede Nutzeraktion (Erfolg, Fehler, Ladevorgang).
-- VERHINDERE automatisches Abspielen von Videos oder Audio.
-- ZEIGE keine leeren Zustaende ohne Handlungsanweisung.
+### DO: Design Error States
+- CREATE custom 404 pages with onward navigation.
+- PROVIDE clear feedback for every user action (success, error, loading).
+- PREVENT auto-playing videos or audio.
+- NEVER show empty states without guidance for next steps.
 
-### DO: Content scannbar machen
-- STRUKTURIERE Texte mit Zwischenueberschriften, Listen, Tabellen und visuellen Ankerpunkten.
-- BEGRENZE Zeilenlaengen auf 8-10 Woerter pro Zeile.
-- VERWENDE linksbuendigen Text (kein Blocksatz im Web).
-- SETZE Fliesstext-Schriftgroesse auf mindestens 18px.
+### DO: Make Content Scannable
+- STRUCTURE text with subheadings, lists, tables, and visual anchor points.
+- LIMIT line lengths to 8-10 words per line.
+- USE left-aligned text (no justified text on the web).
+- SET body text font size to a minimum of 18px.
 
-### DON'T: Unnoetige Komplexitaet einfuehren
-- VERMEIDE unnoetige Animationen, Frames und Pop-Ups.
-- VERMEIDE Unterstreichungen ausser fuer Links.
-- VERMEIDE generische Stockfotos ohne Informationswert.
-- VERMEIDE versteckte oder unerwartete Navigation.
+### DON'T: Introduce Unnecessary Complexity
+- AVOID unnecessary animations, frames, and pop-ups.
+- AVOID underlines except for links.
+- AVOID generic stock photos with no informational value.
+- AVOID hidden or unexpected navigation.
 
-### DON'T: Ladezeiten ignorieren
-- HALTE Ladezeiten unter 3 Sekunden.
-- VERWENDE sprechende URLs.
-- OPTIMIERE Bilder und Medien fuer schnelle Auslieferung.
+### DON'T: Ignore Load Times
+- KEEP load times under 3 seconds.
+- USE descriptive URLs.
+- OPTIMIZE images and media for fast delivery.
 
 ## Patterns
 
-### Heuristische Evaluation (nach Nielsen)
-Pruefe systematisch gegen die 10 Usability-Heuristiken: Sichtbarkeit des Systemstatus, Uebereinstimmung mit realer Welt, Nutzerkontrolle, Konsistenz, Fehlervermeidung, Wiedererkennung statt Erinnerung, Flexibilitaet, aesthetisches Design, Fehlerbehebung, Hilfe und Dokumentation. Details siehe `references/nielsen-heuristiken.md`.
+### Heuristic Evaluation (Nielsen)
+Systematically evaluate against the 10 usability heuristics: visibility of system status, match between system and real world, user control and freedom, consistency and standards, error prevention, recognition rather than recall, flexibility and efficiency of use, aesthetic and minimalist design, help users recognize and recover from errors, help and documentation. For details, see `references/nielsen-heuristiken.md`.
 
 ### Progressive Disclosure
-Bei komplexen Inhalten: Zeige zuerst nur das Wesentliche. Biete "Mehr erfahren"-Optionen fuer Details. Beispiele: FAQ-Akkordeons, ausklappbare Produktdetails, mehrstufige Formulare.
+For complex content: show only the essentials first. Offer "Learn more" options for details. Examples: FAQ accordions, expandable product details, multi-step forms.
 
-### Inline-Validierung
-Bei Formularen mit mehr als 3 Feldern: Validiere Eingaben sofort beim Verlassen des Feldes. Zeige Erfolg (gruener Haken) und Fehler (roter Hinweis mit Korrekturvorschlag) direkt am Feld.
+### Inline Validation
+For forms with more than 3 fields: validate inputs immediately on field blur. Show success (green checkmark) and errors (red message with correction suggestion) directly at the field.
 
-### Social Proof zur Conversion
-Auf Landing Pages, Produktseiten und Kontaktseiten: Platziere Testimonials, Bewertungen, Kundenzahlen oder Logos nahe am CTA. Nutze echte, verifizierbare Aussagen.
+### Social Proof for Conversion
+On landing pages, product pages, and contact pages: place testimonials, ratings, customer counts, or logos near the CTA. Use real, verifiable statements.
 
 ## Anti-Patterns
 
 ### Mystery Meat Navigation
-Navigation ohne erkennbare Links oder mit kryptischen Icons ohne Labels. Nutzer muessen raten, wohin ein Klick fuehrt. **Loesung:** Klare, beschreibende Linkbezeichnungen. Icons immer mit Textlabel kombinieren.
+Navigation without recognizable links or with cryptic icons lacking labels. Users must guess where a click leads. **Solution:** Clear, descriptive link labels. Always combine icons with text labels.
 
-### Formular-Overkill
-Zu viele Felder, unnoetige Pflichtangaben, mehrseitige Formulare ohne Fortschrittsanzeige. Jedes zusaetzliche Feld senkt die Abschlussrate um ca. 5-10%. **Loesung:** Nur notwendige Felder. Fortschrittsbalken bei mehrstufigen Formularen.
+### Form Overkill
+Too many fields, unnecessary required fields, multi-page forms without progress indicators. Each additional field reduces the completion rate by approximately 5-10%. **Solution:** Only necessary fields. Progress bars for multi-step forms.
 
 ### Auto-Play Media
-Videos oder Audio starten automatisch beim Seitenbesuch. **Loesung:** Medien immer im pausierten Zustand laden. Play-Button prominent anzeigen.
+Videos or audio start automatically on page visit. **Solution:** Always load media in a paused state. Display the play button prominently.
 
-### Falsche Affordanz
-Elemente sehen klickbar aus, sind es aber nicht (oder umgekehrt). **Loesung:** Buttons sehen aus wie Buttons, Links wie Links. Keine dekorativen Elemente mit Interaktions-Styling.
+### False Affordance
+Elements look clickable but are not (or vice versa). **Solution:** Buttons look like buttons, links look like links. No decorative elements with interaction styling.
 
-### Endlose Scrollseiten ohne Orientierung
-Sehr lange Seiten ohne Sprungmarken oder Zurueck-nach-oben-Button. **Loesung:** Inhaltsverzeichnis, sticky Navigation, Zurueck-nach-oben-Button ab definierter Scrolltiefe.
+### Endless Scroll Pages Without Orientation
+Very long pages without anchor links or a back-to-top button. **Solution:** Table of contents, sticky navigation, back-to-top button after a defined scroll depth.
 
-## Checkliste
+## Checklist
 
-### Technik
-- [ ] Ladezeit unter 3 Sekunden (Lighthouse)
-- [ ] Sprechende URLs ohne kryptische Parameter
-- [ ] Keine unnoetige Animationen oder Pop-Ups
-- [ ] Individuelle 404-Seite mit Weiterfuehrung
-- [ ] Eindeutige Rueckmeldungen auf alle Nutzeraktionen
-- [ ] Responsives Design auf allen Breakpoints getestet
+### Technical
+- [ ] Load time under 3 seconds (Lighthouse)
+- [ ] Descriptive URLs without cryptic parameters
+- [ ] No unnecessary animations or pop-ups
+- [ ] Custom 404 page with onward navigation
+- [ ] Clear feedback for all user actions
+- [ ] Responsive design tested across all breakpoints
 
-### Content und Design
-- [ ] Schriftgroesse mindestens 18px fuer Fliesstext
-- [ ] Ausreichender Kontrast (mindestens 4.5:1)
-- [ ] Einheitliches Design auf allen Seiten
-- [ ] Texte in scannbare Abschnitte gegliedert
+### Content and Design
+- [ ] Font size at least 18px for body text
+- [ ] Sufficient contrast (minimum 4.5:1)
+- [ ] Consistent design across all pages
+- [ ] Text structured into scannable sections
 
 ### Navigation
-- [ ] Funktionierendes, intuitives Hauptmenue
-- [ ] Breadcrumb bei mehr als 2 Ebenen
-- [ ] Links einheitlich gekennzeichnet
-- [ ] Logo mit Startseiten-Verlinkung
+- [ ] Functional, intuitive main menu
+- [ ] Breadcrumbs for more than 2 levels
+- [ ] Links consistently styled
+- [ ] Logo linked to homepage
 
-### Formulare
-- [ ] Nur notwendige Felder vorhanden
-- [ ] Pflichtfelder eindeutig gekennzeichnet
-- [ ] Inline-Fehlerhinweise direkt am Feld
-- [ ] Korrekte Eingaben bleiben bei Fehler erhalten
-- [ ] Erfolgsbestaetigung nach Absenden
+### Forms
+- [ ] Only necessary fields present
+- [ ] Required fields clearly marked
+- [ ] Inline error messages directly at the field
+- [ ] Correct inputs preserved on error
+- [ ] Success confirmation after submission
 
 ### Testing
-- [ ] Heuristische Evaluation gegen Nielsen-Heuristiken durchgefuehrt
-- [ ] Test auf verschiedenen Endgeraeten und Browsern
-- [ ] A/B-Test fuer wichtige Conversion-Elemente geplant
+- [ ] Heuristic evaluation against Nielsen's heuristics completed
+- [ ] Tested on various devices and browsers
+- [ ] A/B testing planned for key conversion elements
 
-## Querverweise
+## Cross-References
 
-- `ux-design` -- UX-Design als uebergeordnete Disziplin
-- `accessibility` -- Barrierefreiheit als Teilaspekt der Usability
-- `responsive-design` -- Technische Voraussetzung fuer geraeteuebergreifende Usability
-- `navigation-design` -- Navigation als zentrales Usability-Element
-- `web-typography` -- Typografie-Regeln fuer Lesbarkeit
-- `landing-pages` -- Conversion-Optimierung auf Landingpages
+- `ux-design` -- UX design as the overarching discipline
+- `accessibility` -- Accessibility as a subset of usability
+- `responsive-design` -- Technical prerequisite for cross-device usability
+- `navigation-design` -- Navigation as a core usability element
+- `web-typography` -- Typography rules for readability
+- `landing-pages` -- Conversion optimization on landing pages

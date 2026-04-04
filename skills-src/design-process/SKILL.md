@@ -1,148 +1,148 @@
 ---
 name: design-process
-description: Briefing, Konzeption, Wireframing, Prototyping, Visual Design, Review und Handoff -- der strukturierte Weg von der Anforderung zum fertigen Design.
+description: Briefing, concept development, wireframing, prototyping, visual design, review, and handoff -- the structured path from requirements to finished design.
 ---
 
-# Designprozess
+# Design Process
 
-> Projekte scheitern selten in der Ausfuehrung. Sie scheitern an unklaren oder unvollstaendigen Briefings. Struktur schafft Raum fuer Kreativitaet.
+> Projects rarely fail in execution. They fail due to unclear or incomplete briefings. Structure creates space for creativity.
 
-## Anwendungsbereich
+## Scope
 
-Verwende diesen Skill wenn du:
-- Ein Designprojekt von Anfang an strukturierst
-- Ein Briefing erfasst, validierst oder vervollstaendigst
-- Wireframes oder Prototypen erstellst
-- Moodboards als Entscheidungswerkzeug nutzt
-- Den Handoff an die Entwicklung vorbereitest
-- Einen Design-Review oder Usability-Test planst
+Use this skill when you:
+- Structure a design project from the beginning
+- Capture, validate, or complete a briefing
+- Create wireframes or prototypes
+- Use moodboards as a decision-making tool
+- Prepare the handoff to development
+- Plan a design review or usability test
 
-## Prinzipien
+## Principles
 
-### 1. Struktur schafft Raum fuer Kreativitaet
-Ein systematischer Prozess verhindert, dass kreative Energie in Orientierungslosigkeit verpufft.
+### 1. Structure Creates Space for Creativity
+A systematic process prevents creative energy from dissipating into disorientation.
 
-### 2. Das Briefing ist die halbe Miete
-Unklare Briefings sind die haeufigste Ursache fuer gescheiterte Projekte.
+### 2. The Briefing Is Half the Battle
+Unclear briefings are the most common cause of failed projects.
 
-### 3. Divergieren, dann konvergieren
-Jede Phase hat einen explorativen Teil (Optionen oeffnen) und einen evaluativen Teil (Optionen bewerten und reduzieren).
+### 3. Diverge, Then Converge
+Every phase has an exploratory part (opening options) and an evaluative part (assessing and narrowing options).
 
-### 4. Nutzerzentriertheit ist nicht verhandelbar
-Design, das nur dem Auftraggeber gefaellt aber den Nutzer ignoriert, ist gescheitert.
+### 4. User-Centricity Is Non-Negotiable
+Design that only pleases the client but ignores the user has failed.
 
-### 5. Differenzierung vor Konvention
-Gutes Design erfordert den Mut, Konventionen bewusst zu brechen, wo es dem Nutzer dient.
+### 5. Differentiation Before Convention
+Good design requires the courage to deliberately break conventions where it serves the user.
 
-### 6. Iteration ueber Perfektion
-Lieber frueh zeigen und Feedback einholen als zu lange im stillen Kaemmerlein feilen.
+### 6. Iteration Over Perfection
+Better to show early and gather feedback than to polish in isolation for too long.
 
-### 7. Dokumentation ist kein Nachgedanke
-Designentscheidungen, die nicht dokumentiert sind, gehen bei der Umsetzung verloren.
+### 7. Documentation Is Not an Afterthought
+Design decisions that are not documented get lost during implementation.
 
-## Regeln
+## Rules
 
-### DO: Briefing systematisch erfassen und validieren
-Ein vollstaendiges Briefing enthaelt:
-- **Ausgangslage:** Was existiert bereits? Warum reicht es nicht mehr?
-- **Ziele:** Was soll das Design konkret erreichen? (messbar formuliert)
-- **Zielgruppe:** Wer sind die Nutzer? (Verweis auf Customer Journey)
-- **Rahmenbedingungen:** Budget, Zeitplan, technische Vorgaben, Corporate Design.
-- **Wettbewerb:** Was machen Konkurrenten? Was soll bewusst anders sein?
-- **Erfolgskriterien:** Woran wird der Erfolg gemessen?
+### DO: Capture and Validate the Briefing Systematically
+A complete briefing contains:
+- **Current State:** What already exists? Why is it no longer sufficient?
+- **Goals:** What should the design specifically achieve? (formulated as measurable outcomes)
+- **Target Audience:** Who are the users? (reference to Customer Journey)
+- **Constraints:** Budget, timeline, technical requirements, corporate design guidelines.
+- **Competition:** What are competitors doing? What should deliberately differ?
+- **Success Criteria:** How will success be measured?
 
-Pruefe jedes Briefing auf Widersprueche, Luecken und implizite Annahmen.
+Review every briefing for contradictions, gaps, and implicit assumptions.
 
-### DO: Die 7 Schritte des Designprozesses einhalten
-1. **Briefing und Recherche** -- Anforderungen klaeren, Daten sammeln, Wettbewerb analysieren.
-2. **Strategie und Konzept** -- Positionierung, Informationsarchitektur, Content-Strategie.
-3. **Wireframing** -- Strukturelle Layouts ohne visuelles Design. Fokus auf Hierarchie und Nutzerfluss.
-4. **Visual Design** -- Farben, Typografie, Bildsprache, Gestaltungsraster.
-5. **Prototyping** -- Interaktive Prototypen fuer reale Nutzerflows.
-6. **Review und Testing** -- Usability-Tests, Accessibility-Checks, Stakeholder-Feedback.
-7. **Handoff und Dokumentation** -- Strukturierte Uebergabe mit Styleguide und Spezifikationen.
+### DO: Follow the 7 Steps of the Design Process
+1. **Briefing and Research** — Clarify requirements, gather data, analyze competition.
+2. **Strategy and Concept** — Positioning, information architecture, content strategy.
+3. **Wireframing** — Structural layouts without visual design. Focus on hierarchy and user flow.
+4. **Visual Design** — Colors, typography, imagery, design grid.
+5. **Prototyping** — Interactive prototypes for real user flows.
+6. **Review and Testing** — Usability tests, accessibility checks, stakeholder feedback.
+7. **Handoff and Documentation** — Structured delivery with style guide and specifications.
 
-### DO: Moodboards als Entscheidungswerkzeug nutzen
-- ERSTELLE mindestens 2 visuell unterschiedliche Richtungen.
-- PRAESENTIERE sie dem Auftraggeber BEVOR du ins Visual Design gehst.
-- Moodboards sind Diskussionsgrundlage, keine Endprodukte.
+### DO: Use Moodboards as a Decision-Making Tool
+- CREATE at least 2 visually distinct directions.
+- PRESENT them to the client BEFORE moving into visual design.
+- Moodboards are a basis for discussion, not final deliverables.
 
-### DO: Wireframes vor Visual Design abnehmen lassen
-- Wireframes klaeren Struktur, Hierarchie und Nutzerfluss.
-- Eine Freigabe auf Wireframe-Ebene verhindert teure Strukturaenderungen.
-- Wireframes bewusst ohne Farbe und Bilder halten.
+### DO: Get Wireframe Approval Before Visual Design
+- Wireframes clarify structure, hierarchy, and user flow.
+- Approval at the wireframe level prevents costly structural changes.
+- Deliberately keep wireframes free of color and imagery.
 
-### DON'T: Vom Briefing direkt ins Visual Design springen
-- Ohne Konzeptphase entstehen Designs, die huebsch aussehen aber strategisch nicht funktionieren.
+### DON'T: Jump from Briefing Straight to Visual Design
+- Without a concept phase, designs emerge that look attractive but fail strategically.
 
-### DON'T: Design im stillen Kaemmerlein fertigstellen
-- ZEIGE Zwischenergebnisse frueh und regelmaessig.
-- Je laenger du ohne Feedback arbeitest, desto groesser das Risiko einer Fehlentwicklung.
+### DON'T: Complete Design in Isolation
+- SHOW intermediate results early and regularly.
+- The longer you work without feedback, the greater the risk of misdirection.
 
-### DON'T: Trends blind uebernehmen
-- Dribbble- und Behance-Trends sind Inspiration, keine Blaupause.
-- Jedes Designelement muss durch Nutzerbeduernis oder Markenstrategie begruendet sein.
+### DON'T: Blindly Adopt Trends
+- Dribbble and Behance trends are inspiration, not blueprints.
+- Every design element must be justified by a user need or brand strategy.
 
-### DON'T: Handoff ohne Dokumentation
-- Ein Figma-Link allein ist kein Handoff.
-- DOKUMENTIERE: Abstaende, Interaktionsverhalten, Responsiv-Verhalten, Edge Cases, Ladestaende.
+### DON'T: Hand Off Without Documentation
+- A Figma link alone is not a handoff.
+- DOCUMENT: Spacing, interaction behavior, responsive behavior, edge cases, loading states.
 
 ## Patterns
 
-### Double-Diamond
-Fuer jedes nicht-triviale Designprojekt. Diamant 1 (Problem verstehen): Discover, dann Define. Diamant 2 (Loesung entwickeln): Develop, dann Deliver. Sicherheit, dass das richtige Problem geloest wird. Details siehe `references/double-diamond.md`.
+### Double Diamond
+For every non-trivial design project. Diamond 1 (Understand the problem): Discover, then Define. Diamond 2 (Develop the solution): Develop, then Deliver. Ensures the right problem is being solved. See `references/double-diamond.md` for details.
 
-### Design-Sprint (5 Tage)
-Wenn schnell eine validierte Loesung benoetigt wird. Mo: Verstehen, Di: Skizzieren, Mi: Entscheiden, Do: Prototypen, Fr: Testen. Ergebnis: Validierter Prototyp in einer Woche.
+### Design Sprint (5 Days)
+When a validated solution is needed quickly. Mon: Understand, Tue: Sketch, Wed: Decide, Thu: Prototype, Fri: Test. Result: Validated prototype in one week.
 
 ### Styleguide-First
-Bei umfangreichen Projekten: Zuerst das Design-System (Farben, Typografie, Spacing, Komponenten) definieren, dann Seiten daraus zusammensetzen. Ergebnis: Konsistenz, Skalierbarkeit, schnellerer Seitenaufbau.
+For large-scale projects: First define the design system (colors, typography, spacing, components), then assemble pages from it. Result: Consistency, scalability, faster page construction.
 
 ### Content-First Design
-Immer. Texte und Bildkonzepte VOR dem Layout erstellen. Design reagiert auf Inhalte, nicht umgekehrt.
+Always. Create text and image concepts BEFORE the layout. Design responds to content, not the other way around.
 
-### Stakeholder-Alignment-Workshop
-Zu Projektbeginn bei mehreren Entscheidern. 90-Minuten-Workshop mit Zielen, Zielgruppen, Erwartungen, No-Gos. Ergebnis schriftlich fixieren.
+### Stakeholder Alignment Workshop
+At project kickoff when multiple decision-makers are involved. 90-minute workshop covering goals, target audiences, expectations, and no-gos. Document the outcome in writing.
 
 ## Anti-Patterns
 
-### Das Frankenstein-Design
-Elemente verschiedener Trends und Stakeholder-Wuensche zusammengewuerfelt. Kein klares Konzept. **Loesung:** Eine visuelle Richtung definieren und konsequent durchhalten.
+### The Frankenstein Design
+Elements from various trends and stakeholder wishes thrown together. No clear concept. **Solution:** Define one visual direction and follow it consistently.
 
 ### Design by Committee
-Jeder Stakeholder darf gleichberechtigt mitgestalten. Ergebnis: Kompromiss-Design. **Loesung:** Feedback sammeln, aber eine Person entscheidet.
+Every stakeholder has equal say in shaping the design. Result: Compromise design. **Solution:** Collect feedback, but one person decides.
 
-### Pixel-Perfect-Wasserfall
-Jede Seite pixelgenau ausgestalten, bevor die naechste beginnt. **Loesung:** Erst das System bauen, dann Seiten assemblieren.
+### Pixel-Perfect Waterfall
+Every page fully designed to pixel perfection before the next one begins. **Solution:** Build the system first, then assemble pages.
 
-### Lorem-Ipsum-Design
-Layouts mit Platzhaltertexten. Reale Inhalte sprengen spaeter die Layouts. **Loesung:** Content-First mit realen oder realistischen Texten.
+### Lorem Ipsum Design
+Layouts with placeholder text. Real content later breaks the layouts. **Solution:** Content-first with real or realistic text.
 
-### Feature-Creep
-Laufend neue Anforderungen waehrend des Prozesses. **Loesung:** Scope in Phase 1 fixieren. Neue Anforderungen kommen in den Backlog.
+### Feature Creep
+Continuously adding new requirements during the process. **Solution:** Lock scope in phase 1. New requirements go into the backlog.
 
-## Checkliste
+## Checklist
 
-- [ ] Briefing vollstaendig und auf Widersprueche geprueft
-- [ ] Zielgruppen/Personas definiert
-- [ ] Wettbewerbsanalyse durchgefuehrt
-- [ ] Informationsarchitektur und Seitenstruktur festgelegt
-- [ ] Mindestens 2 Moodboard-Richtungen praesentiert
-- [ ] Wireframes erstellt und abgenommen
-- [ ] Design-System (Farben, Typografie, Spacing, Komponenten) definiert
-- [ ] Visual Design auf Basis des Systems erstellt
-- [ ] Responsives Verhalten fuer alle Breakpoints definiert
-- [ ] Interaktiver Prototyp fuer Kern-Nutzerflows erstellt
-- [ ] Usability-Test mit mindestens 3 Nutzern durchgefuehrt
-- [ ] Accessibility-Check bestanden
-- [ ] Handoff-Dokumentation erstellt
-- [ ] Styleguide-Dokumentation aktuell
+- [ ] Briefing complete and reviewed for contradictions
+- [ ] Target audiences/personas defined
+- [ ] Competitive analysis conducted
+- [ ] Information architecture and site structure established
+- [ ] At least 2 moodboard directions presented
+- [ ] Wireframes created and approved
+- [ ] Design system (colors, typography, spacing, components) defined
+- [ ] Visual design created based on the system
+- [ ] Responsive behavior defined for all breakpoints
+- [ ] Interactive prototype created for core user flows
+- [ ] Usability test conducted with at least 3 users
+- [ ] Accessibility check passed
+- [ ] Handoff documentation created
+- [ ] Style guide documentation up to date
 
-## Querverweise
+## Cross-References
 
-- `customer-journey` -- Die Journey definiert, welche Nutzerflows das Design abbilden muss
-- `ai-design-workflow` -- KI-Tools unterstuetzen mehrere Phasen des Prozesses
-- `landing-pages` -- Landingpages folgen dem gleichen Prozess mit Fokus auf Conversion
-- `website-audit` -- Audit und Relaunch starten den Designprozess mit Analyse
-- `branding-identity` -- Markenstrategie informiert das Visual Design
-- `webdesign-review` -- Review als Qualitaetssicherung am Ende des Prozesses
+- `customer-journey` — The journey defines which user flows the design must address
+- `ai-design-workflow` — AI tools support multiple phases of the process
+- `landing-pages` — Landing pages follow the same process with a focus on conversion
+- `website-audit` — Audit and relaunch initiate the design process with analysis
+- `branding-identity` — Brand strategy informs the visual design
+- `webdesign-review` — Review as quality assurance at the end of the process

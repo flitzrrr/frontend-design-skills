@@ -1,126 +1,126 @@
 ---
 name: ui-design
-description: Layouts, Komponenten, visuelle Hierarchie, Rastersysteme und Designsysteme fuer professionelle Web-Interfaces. Definiert Regeln fuer Grid-Systeme, Whitespace, Styleguides, Design Tokens und UI-Patterns.
+description: Layouts, components, visual hierarchy, grid systems, and design systems for professional web interfaces. Defines rules for grid systems, whitespace, styleguides, design tokens, and UI patterns.
 ---
 
 # UI Design
 
-> Professionelle Web-Interfaces durch systematische Layouts, klare visuelle Hierarchie und konsistente Komponenten.
+> Professional web interfaces through systematic layouts, clear visual hierarchy, and consistent components.
 
-## Anwendungsbereich
+## Scope
 
-Verwende diesen Skill wenn: Du Layouts erstellst, UI-Komponenten gestaltest, visuelle Hierarchie aufbaust, Grid-Systeme definierst, Styleguides oder Design Tokens erstellst, oder bestehende Interfaces auf visuelle Konsistenz pruefst.
+Use this skill when: You are creating layouts, designing UI components, establishing visual hierarchy, defining grid systems, building styleguides or design tokens, or auditing existing interfaces for visual consistency.
 
-## Prinzipien
+## Principles
 
-### 1. Nutzerzentriertes Design ueber Aesthetik
-Jede Gestaltungsentscheidung orientiert sich an den Beduerfnissen der Zielgruppe. Ein Interface, das visuell beeindruckt aber schlecht bedienbar ist, hat versagt.
+### 1. User-Centered Design Over Aesthetics
+Every design decision is guided by the needs of the target audience. An interface that is visually impressive but poorly usable has failed.
 
-### 2. Visuelle Hierarchie bestimmt die Wahrnehmung
-Groesse, Farbe, Kontrast und Position steuern, was Nutzer zuerst sehen. Jede Seite braucht genau EINEN primaeren Fokuspunkt.
+### 2. Visual Hierarchy Determines Perception
+Size, color, contrast, and position control what users see first. Every page needs exactly ONE primary focal point.
 
-### 3. Konsistenz erzeugt Vertrauen
-Gleiche Elemente muessen ueberall gleich aussehen und sich gleich verhalten. Inkonsistenz erhoeht die kognitive Last.
+### 3. Consistency Builds Trust
+Identical elements must look and behave identically everywhere. Inconsistency increases cognitive load.
 
-### 4. Reduktion ist Staerke
-Jedes Element ohne messbaren Zweck muss entfernt werden. Whitespace ist kein verschwendeter Platz -- er verbessert Lesbarkeit und Fokus.
+### 4. Reduction Is Strength
+Every element without a measurable purpose must be removed. Whitespace is not wasted space -- it improves readability and focus.
 
-### 5. Das Raster ist das Fundament
-Ohne Grid-System kein professionelles Layout. Das Raster erzwingt Ausrichtung, schafft Rhythmus und ermoeglicht Responsive Design.
+### 5. The Grid Is the Foundation
+Without a grid system, there is no professional layout. The grid enforces alignment, creates rhythm, and enables responsive design.
 
-## Regeln
+## Rules
 
-### Layout & Raster
+### Layout & Grid
 
-- **DO**: 12-Spalten-Grid als Basis fuer Desktop (teilbar durch 2, 3, 4, 6).
-- **DO**: 8px-Baseline-Grid fuer alle Abstaende (8, 16, 24, 32, 48, 64px).
-- **DO**: Maximale Inhaltsbreite 1200-1440px setzen.
-- **DON'T**: Verschiedene Grid-Systeme innerhalb einer Anwendung mischen.
-- **DON'T**: Mehr als 3-4 Inhaltsbloecke nebeneinander auf Desktop, auf Mobile maximal 1-2.
+- **DO**: Use a 12-column grid as the basis for desktop (divisible by 2, 3, 4, 6).
+- **DO**: Use an 8px baseline grid for all spacing (8, 16, 24, 32, 48, 64px).
+- **DO**: Set a maximum content width of 1200-1440px.
+- **DON'T**: Mix different grid systems within one application.
+- **DON'T**: Place more than 3-4 content blocks side by side on desktop, or more than 1-2 on mobile.
 
-### Visuelle Hierarchie
+### Visual Hierarchy
 
-- **DO**: Mindestens 3 Hierarchie-Stufen: primaer (Hero), sekundaer (Features), tertiaer (Details).
-- **DO**: Wichtigstes Element mindestens 1.5x groesser als das zweitwichtigste.
-- **DON'T**: Mehr als 3 verschiedene Schriftgroessen in einem Viewport-Bereich.
-- **DON'T**: Mehrere gleichwertige CTAs im selben Sichtbereich. Ein primaerer CTA pro Viewport.
+- **DO**: Establish at least 3 hierarchy levels: primary (hero), secondary (features), tertiary (details).
+- **DO**: Make the most important element at least 1.5x larger than the second most important.
+- **DON'T**: Use more than 3 different font sizes within a single viewport area.
+- **DON'T**: Place multiple equally weighted CTAs in the same viewport. One primary CTA per viewport.
 
-### Komponenten
+### Components
 
-- **DO**: Etablierte UI-Patterns fuer Standardinteraktionen verwenden.
-- **DO**: Alle Input-Elemente mit klaren Zustaenden: default, hover, focus, active, disabled, error.
-- **DO**: Fortschrittsanzeigen bei mehrstufigen Prozessen einsetzen.
-- **DON'T**: Neue Interaktionsmuster fuer Standardaufgaben erfinden.
+- **DO**: Use established UI patterns for standard interactions.
+- **DO**: Define clear states for all input elements: default, hover, focus, active, disabled, error.
+- **DO**: Include progress indicators for multi-step processes.
+- **DON'T**: Invent new interaction patterns for standard tasks.
 
-### Whitespace & Abstaende
+### Whitespace & Spacing
 
-- **DO**: Grosszuegiger Whitespace zwischen Sektionen (min. 64-96px vertikal auf Desktop).
-- **DO**: Zusammengehoerige Elemente eng, verschiedene Gruppen weit (Gestaltgesetz der Naehe).
-- **DON'T**: Freien Raum mit dekorativen Elementen fuellen.
+- **DO**: Use generous whitespace between sections (min. 64-96px vertical on desktop).
+- **DO**: Place related elements close together, separate groups far apart (Gestalt law of proximity).
+- **DON'T**: Fill empty space with decorative elements.
 
 ### Styleguide & Design Tokens
 
-- **DO**: UI-Styleguide VOR der Implementierung erstellen: Farben, Typografie, Icons, Buttons, Spacing.
-- **DO**: Design Tokens verwenden: `--color-primary`, `--spacing-lg`, `--font-heading`.
-- **DON'T**: Magic Numbers (hart kodierte Pixel-Werte) statt Token-Referenzen verwenden.
+- **DO**: Create a UI styleguide BEFORE implementation: colors, typography, icons, buttons, spacing.
+- **DO**: Use design tokens: `--color-primary`, `--spacing-lg`, `--font-heading`.
+- **DON'T**: Use magic numbers (hard-coded pixel values) instead of token references.
 
 ## Patterns
 
-Detaillierte Pattern-Beschreibungen: siehe `references/patterns.md`
+Detailed pattern descriptions: see `references/patterns.md`
 
-### Hero-Section
-Grossflaechiges Visual + praegnante Headline (max. 7 Woerter) + Subline + primaerer CTA in Kontrastfarbe. Muss in unter 3 Sekunden kommunizieren, worum es geht.
+### Hero Section
+Large-scale visual + concise headline (max. 7 words) + subline + primary CTA in a contrasting color. Must communicate the core message within 3 seconds.
 
-### Card-Layout (Bento Grid)
-Modulare Karten im Grid. Jede Karte ist eine abgeschlossene Informationseinheit. Max. 6-9 Karten im initialen Viewport auf Desktop, 2-3 auf Mobile.
+### Card Layout (Bento Grid)
+Modular cards in a grid. Each card is a self-contained information unit. Max. 6-9 cards in the initial viewport on desktop, 2-3 on mobile.
 
-### Split-Screen
-Zwei gleichwertige Haelften -- eine visuell, eine textlich. Auf Mobile untereinander stapeln.
+### Split Screen
+Two equally weighted halves -- one visual, one textual. Stack vertically on mobile.
 
-### Sticky-Navigation
-Header bleibt beim Scrollen sichtbar. Aktiver Bereich markiert. Max. Hoehe 64px.
+### Sticky Navigation
+Header remains visible on scroll. Active section is highlighted. Max. height 64px.
 
-### Modale & Overlays
-Zentriertes Overlay mit abgedunkeltem Hintergrund. Klarer Schliessen-Button. Fokus-Trap. Escape schliesst.
+### Modals & Overlays
+Centered overlay with a dimmed background. Clear close button. Focus trap. Escape closes.
 
 ## Anti-Patterns
 
-### Ueberladene Interfaces
-Zu viele Elemente, zu wenig Whitespace, konkurrierende CTAs. **Loesung**: Eine Seite = ein Hauptziel.
+### Overloaded Interfaces
+Too many elements, too little whitespace, competing CTAs. **Solution**: One page = one primary goal.
 
-### Inkonsistente Stile
-Buttons, die auf verschiedenen Seiten anders aussehen. **Loesung**: Styleguide erstellen und durchsetzen.
+### Inconsistent Styles
+Buttons that look different across pages. **Solution**: Create and enforce a styleguide.
 
 ### Dark Patterns
-Manipulative Gestaltung (versteckte Abmelde-Buttons, Confirm Shaming). **Loesung**: Jede Interaktion muss transparent und im Nutzerinteresse sein.
+Manipulative design (hidden unsubscribe buttons, confirm shaming). **Solution**: Every interaction must be transparent and in the user's interest.
 
-### Carousel als Content-Strategie
-Auto-Karussells: nur Slide 1 wird wahrgenommen (< 1% Klickrate auf Slides 2+). **Loesung**: Statischer Hero oder manuelle Tabs.
+### Carousel as Content Strategy
+Auto-carousels: only slide 1 is noticed (< 1% click rate on slides 2+). **Solution**: Static hero or manual tabs.
 
-### Scroll-Hijacking
-Uebernahme des natuerlichen Scroll-Verhaltens. **Loesung**: Natuerliches Scrollen beibehalten, Animationen nur subtil.
+### Scroll Hijacking
+Overriding native scroll behavior. **Solution**: Preserve native scrolling, keep animations subtle.
 
-## Checkliste
+## Checklist
 
-- [ ] 12-Spalten-Grid mit 8px-Baseline definiert?
-- [ ] Maximale Inhaltsbreite gesetzt (1200-1440px)?
-- [ ] Visuelle Hierarchie pruefbar: Primaer-, Sekundaer-, Tertiaer-Stufe?
-- [ ] Nur EIN primaerer CTA pro Viewport?
-- [ ] Alle Komponenten haben definierte Zustaende (default, hover, focus, active, disabled, error)?
-- [ ] Whitespace zwischen Sektionen konsistent und grosszuegig (min. 64px)?
-- [ ] Styleguide/Design Tokens vorhanden und angewendet?
-- [ ] Keine Magic Numbers -- alle Werte referenzieren Tokens?
-- [ ] Kein Scroll-Hijacking oder Auto-Carousel?
-- [ ] Dark Patterns ausgeschlossen?
-- [ ] Modale haben Fokus-Trap und Escape-Schliessen?
+- [ ] 12-column grid with 8px baseline defined?
+- [ ] Maximum content width set (1200-1440px)?
+- [ ] Visual hierarchy verifiable: primary, secondary, tertiary levels?
+- [ ] Only ONE primary CTA per viewport?
+- [ ] All components have defined states (default, hover, focus, active, disabled, error)?
+- [ ] Whitespace between sections consistent and generous (min. 64px)?
+- [ ] Styleguide/design tokens in place and applied?
+- [ ] No magic numbers -- all values reference tokens?
+- [ ] No scroll hijacking or auto-carousel?
+- [ ] Dark patterns ruled out?
+- [ ] Modals have focus trap and escape-to-close?
 
-## Querverweise
+## Cross-References
 
-- `web-typography` -- Schriftwahl und -groessen fuer die Hierarchie
-- `color-theory` -- Farbsysteme und Kontrastregeln
-- `accessibility` -- WCAG-Konformitaet aller UI-Komponenten
-- `usability` -- Heuristiken fuer Benutzerfreundlichkeit
-- `responsive-design` -- Grid-Verhalten ueber Breakpoints
-- `design-trends` -- Aktuelle preisgekroente UI-Patterns
-- `component-patterns` -- Technische Komponentenumsetzung
-- `visual-direction` -- Visuelle Richtung und Stilentscheidungen
+- `web-typography` -- Font selection and sizing for hierarchy
+- `color-theory` -- Color systems and contrast rules
+- `accessibility` -- WCAG compliance for all UI components
+- `usability` -- Heuristics for user-friendliness
+- `responsive-design` -- Grid behavior across breakpoints
+- `design-trends` -- Current award-winning UI patterns
+- `component-patterns` -- Technical component implementation
+- `visual-direction` -- Visual direction and style decisions

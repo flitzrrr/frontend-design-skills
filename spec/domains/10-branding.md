@@ -1,195 +1,195 @@
 # Domain: Branding
 
-> Markenstrategie, visuelle Identitaet, Positionierung, Konsistenz und die aktive Steuerung der Markenwahrnehmung im digitalen Raum.
+> Brand strategy, visual identity, positioning, consistency, and the active management of brand perception in the digital space.
 
-## Prinzipien
+## Principles
 
-1. **Eine Marke ist mehr als ein Logo**: Branding umfasst alle Wahrnehmungen und Erfahrungen, die Menschen mit einem Unternehmen haben. Logo, Design, Kommunikation, Service, Verhalten -- alles formt die Marke.
-2. **Konsistenz schafft Vertrauen**: Eine Marke entsteht durch kontinuierliche, konsistente Kommunikation ueber einen langen Zeitraum. Inkonsistenz zerstoert Vertrauen.
-3. **Positionierung ist Pflicht**: Jedes Unternehmen muss klar definieren, was es auszeichnet und vom Wettbewerb unterscheidet. Ohne Positionierung ist das Angebot austauschbar.
-4. **Marken entstehen in den Koepfen**: Nicht das Unternehmen definiert die Marke, sondern die Wahrnehmung der Zielgruppe. Branding steuert diese Wahrnehmung aktiv.
-5. **Branding betrifft alle**: Auch Selbstaendige und Kleinunternehmen brauchen Branding. Gerade bei ihnen geht es um Vertrauen, Sympathie und professionelles Auftreten.
-6. **Design ist Strategie, nicht Dekoration**: Das visuelle Erscheinungsbild ist ein strategisches Werkzeug. Es schafft Wiedererkennung, transportiert Werte und unterstuetzt die Geschaeftsziele.
+1. **A Brand Is More Than a Logo**: Branding encompasses all perceptions and experiences people have with a company. Logo, design, communication, service, behavior -- everything shapes the brand.
+2. **Consistency Builds Trust**: A brand is built through continuous, consistent communication over an extended period. Inconsistency destroys trust.
+3. **Positioning Is Mandatory**: Every company must clearly define what distinguishes it from the competition. Without positioning, the offering is interchangeable.
+4. **Brands Are Formed in People's Minds**: The company does not define the brand -- the target audience's perception does. Branding actively steers that perception.
+5. **Branding Applies to Everyone**: Freelancers and small businesses need branding too. For them especially, it is about trust, likability, and professional presence.
+6. **Design Is Strategy, Not Decoration**: The visual identity is a strategic tool. It creates recognition, conveys values, and supports business goals.
 
-## Regeln
+## Rules
 
-### DO: Positionierung erarbeiten
-- DEFINIERE klar, was das Unternehmen/Produkt auszeichnet.
-- ARBEITE heraus, was es von Konkurrenzangeboten unterscheidet (Qualitaet, Kommunikation, Preis, Service, Verfuegbarkeit).
-- FORMULIERE eine Positionierungs-Aussage in einem Satz: "Wir sind [was] fuer [wen], die [Beduerfnis haben], weil [Unterscheidungsmerkmal]."
-- **Rationale**: Ohne klare Positionierung ist jede Designentscheidung ein Ratespiel.
+### DO: Develop Positioning
+- DEFINE clearly what distinguishes the company/product.
+- IDENTIFY what differentiates it from competitors (quality, communication, price, service, availability).
+- FORMULATE a positioning statement in one sentence: "We are [what] for [whom], who [need], because [differentiator]."
+- **Rationale**: Without clear positioning, every design decision is guesswork.
 
-### DO: Markenkern definieren
-- DEFINIERE 3-5 Kernwerte, die die Marke repraesentiert.
-- FORMULIERE eine Brand Story: Warum gibt es das Unternehmen? Welches Problem loest es?
-- BESCHREIBE die Markenpersoenlichkeit: Wenn die Marke eine Person waere, wie wuerde sie sprechen, sich verhalten, auftreten?
-- **Rationale**: Der Markenkern ist die Grundlage fuer alle Design- und Kommunikationsentscheidungen.
+### DO: Define the Brand Core
+- DEFINE 3-5 core values that the brand represents.
+- FORMULATE a brand story: Why does the company exist? What problem does it solve?
+- DESCRIBE the brand personality: If the brand were a person, how would it speak, behave, present itself?
+- **Rationale**: The brand core is the foundation for all design and communication decisions.
 
-### DO: Corporate Design konsistent umsetzen
-- ERSTELLE ein Design-System mit definierten Farben, Schriften, Abstaenden und Komponenten.
-- VERWENDE das Logo in vordefinierten Varianten (Farbversion, Schwarz-Weiss, Icon-Only, mit/ohne Claim).
-- DEFINIERE Regeln fuer Logo-Platzierung, Schutzzone und Mindestgroesse.
-- HALTE die Farbpalette auf maximal 5-7 Farben (Primaer, Sekundaer, Akzent, Neutral, Status).
-- WAEHLE maximal 2 Schriftfamilien (eine fuer Headlines, eine fuer Fliesstext).
-- **Rationale**: Konsistenz ist der Mechanismus, durch den Wiedererkennung entsteht.
+### DO: Implement Corporate Design Consistently
+- CREATE a design system with defined colors, fonts, spacing, and components.
+- USE the logo in predefined variants (color version, black and white, icon-only, with/without tagline).
+- DEFINE rules for logo placement, clear space, and minimum size.
+- LIMIT the color palette to a maximum of 5-7 colors (primary, secondary, accent, neutral, status).
+- SELECT a maximum of 2 font families (one for headlines, one for body text).
+- **Rationale**: Consistency is the mechanism through which recognition is created.
 
-### DO: Alle Touchpoints gestalten
-- GESTALTE jeden Beruehrungspunkt mit der Zielgruppe bewusst: Website, E-Mail, Social Media, Drucksachen, Rechnungen, Kundenkommunikation.
-- STELLE SICHER, dass alle Touchpoints die gleiche Markenbotschaft transportieren.
-- DEFINIERE Tone of Voice: Wie spricht die Marke? Formell/informell, humorvoll/sachlich, duzen/siezen?
-- **Rationale**: Jeder Kontaktpunkt beeinflusst die Markenwahrnehmung. Branding ist die Klammer ueber alle.
+### DO: Design All Touchpoints
+- DESIGN every point of contact with the target audience intentionally: website, email, social media, printed materials, invoices, customer communication.
+- ENSURE all touchpoints convey the same brand message.
+- DEFINE tone of voice: How does the brand speak? Formal/informal, humorous/factual, formal/casual address?
+- **Rationale**: Every contact point influences brand perception. Branding is the unifying framework across all of them.
 
-### DO: Authentizitaet priorisieren
-- ZEIGE echte Menschen, echte Arbeit, echte Ergebnisse.
-- UEBERTREIBE nicht: Stelle dich nicht groesser dar, als du bist.
-- WENN du als Einzelperson oder kleines Team arbeitest, zeige das offen und persoenlich.
-- **Rationale**: Authentizitaet schafft Vertrauen. Unaufrichtige Darstellungen fuehren zu Enttaeuschung.
+### DO: Prioritize Authenticity
+- SHOW real people, real work, real results.
+- DO NOT exaggerate: do not present yourself as larger than you are.
+- IF you work as an individual or small team, show that openly and personally.
+- **Rationale**: Authenticity builds trust. Inauthentic presentations lead to disappointment.
 
-### DO: Portfolio als Marken-Aushängeschild nutzen
-- BEHANDLE jede Projektseite wie ein eigenes kleines Projekt.
-- ZEIGE nur die besten und repraesentativsten Arbeiten (Qualitaet vor Quantitaet).
-- BESCHREIBE fuer jedes Projekt: Ausgangssituation, Aufgabe, Herangehensweise, Loesung, Ergebnis und Mehrwert.
-- NUTZE hochwertige, grossformatige Bilder und Mockups.
-- INTEGRIERE Kundenstimmen/Testimonials als sozialen Beweis.
-- AKTUALISIERE das Portfolio regelmaessig.
-- **Rationale**: Das Portfolio ist die beste Werbung. Es muss denselben Qualitaetsanspruch zeigen wie die Kundenarbeit.
+### DO: Use the Portfolio as a Brand Showcase
+- TREAT every project page like its own small project.
+- SHOW only the best and most representative work (quality over quantity).
+- DESCRIBE for each project: initial situation, challenge, approach, solution, outcome, and added value.
+- USE high-quality, large-format images and mockups.
+- INTEGRATE client testimonials as social proof.
+- UPDATE the portfolio regularly.
+- **Rationale**: The portfolio is the best advertisement. It must demonstrate the same quality standard as the client work.
 
-### DO: Ueber-mich/Ueber-uns-Seite persoenlich gestalten
-- ZEIGE dich/das Team mit authentischen Fotos.
-- ERZAEHLE die Geschichte hinter dem Unternehmen.
-- ERKLAERE den Arbeitsprozess und die Zusammenarbeit.
-- BIETE mehrere Kontaktmoeglichkeiten prominent an.
-- **Rationale**: Kunden arbeiten mit Menschen zusammen, nicht mit anonymen Firmen. Naehe schafft Vertrauen.
+### DO: Design the About Page Personally
+- SHOW yourself/the team with authentic photos.
+- TELL the story behind the company.
+- EXPLAIN the work process and collaboration approach.
+- OFFER multiple contact options prominently.
+- **Rationale**: Clients work with people, not anonymous companies. Proximity builds trust.
 
-### DON'T: Branding mit Logo-Design gleichsetzen
-- REDUZIERE Branding nicht auf das Logo oder das visuelle Erscheinungsbild.
-- BERUECKSICHTIGE Kommunikation, Service, Verhalten und alle Beruehrungspunkte.
-- **Rationale**: Ein tolles Logo rettet keine schlechte Kundenkommunikation. Branding ist ganzheitlich.
+### DON'T: Equate Branding with Logo Design
+- DO NOT reduce branding to the logo or visual identity.
+- CONSIDER communication, service, behavior, and all touchpoints.
+- **Rationale**: A great logo cannot save poor client communication. Branding is holistic.
 
-### DON'T: Inkonsistente Markensignale senden
-- VERWENDE nicht verschiedene Farbschemata auf verschiedenen Kanaelen.
-- WECHSLE nicht den Kommunikationsstil je nach Medium.
-- AENDERE das visuelle Erscheinungsbild nicht ohne strategischen Grund.
-- **Rationale**: Inkonsistenz verwirrt die Zielgruppe und verhindert Vertrauensbildung.
+### DON'T: Send Inconsistent Brand Signals
+- DO NOT use different color schemes across different channels.
+- DO NOT change communication style depending on the medium.
+- DO NOT alter the visual identity without strategic justification.
+- **Rationale**: Inconsistency confuses the target audience and prevents trust building.
 
-### DON'T: Markenidentitaet vom Trend diktieren lassen
-- FOLGE nicht jedem Designtrend, wenn er nicht zur Marke passt.
-- BEWAHRE die Kernidentitaet ueber Trends hinweg.
-- ENTWICKLE die Marke evolutionaer weiter, nicht revolutionaer (ausser bei strategischem Relaunch).
-- **Rationale**: Trends kommen und gehen. Markenidentitaet muss langfristig stabil sein.
+### DON'T: Let Trends Dictate Brand Identity
+- DO NOT follow every design trend if it does not fit the brand.
+- PRESERVE the core identity across trends.
+- EVOLVE the brand gradually, not radically (unless undertaking a strategic relaunch).
+- **Rationale**: Trends come and go. Brand identity must remain stable long-term.
 
 ## Patterns
 
 ### Pattern: Brand Style Guide
-**Wann**: Fuer jedes Unternehmen, das konsistent kommunizieren will.
-**Was**: Dokumentiertes Regelwerk mit Logo-Spezifikationen, Farbpalette (Hex, RGB, CMYK), Typografie-Regeln, Bildsprache, Tone of Voice, Abstaende und Grid-System. Dient als verbindliche Referenz fuer alle, die im Namen der Marke gestalten.
+**When**: For every company that wants to communicate consistently.
+**What**: Documented rulebook containing logo specifications, color palette (Hex, RGB, CMYK), typography rules, visual language, tone of voice, spacing, and grid system. Serves as the authoritative reference for anyone designing on behalf of the brand.
 
-### Pattern: Portfolio-Projektseite (Case Study)
-**Wann**: Fuer jedes praesentierte Projekt im Portfolio.
-**Was**: Strukturierter Aufbau:
-1. Projekttitel und Kurzbeschreibung
-2. Ausgangssituation und Herausforderung
-3. Herangehensweise und Prozess
-4. Visuelle Ergebnisse (grossformatige Screenshots/Mockups)
-5. Messbarer Mehrwert/Ergebnis
-6. Kundenstimme/Testimonial
+### Pattern: Portfolio Project Page (Case Study)
+**When**: For every presented project in the portfolio.
+**What**: Structured layout:
+1. Project title and brief description
+2. Initial situation and challenge
+3. Approach and process
+4. Visual results (large-format screenshots/mockups)
+5. Measurable added value/outcome
+6. Client testimonial
 
-### Pattern: Markenpersoenlichkeit-Spektrum
-**Wann**: Bei der Definition des Tone of Voice.
-**Was**: Definiere die Markenpersoenlichkeit auf Skalen:
-- Formell <------> Informell
-- Sachlich <------> Emotional
-- Serioes <------> Humorvoll
-- Zurueckhaltend <------> Selbstbewusst
+### Pattern: Brand Personality Spectrum
+**When**: When defining the tone of voice.
+**What**: Define the brand personality on scales:
+- Formal <------> Informal
+- Factual <------> Emotional
+- Serious <------> Humorous
+- Reserved <------> Confident
 
-Jede Skala hat einen definierten Wert. Daraus leiten sich konkrete Sprachbeispiele ab.
+Each scale has a defined value. Concrete language examples are derived from these.
 
-### Pattern: Visuelles Differenzierungsmerkmal
-**Wann**: Wenn die Marke sich visuell vom Wettbewerb abheben muss.
-**Was**: Identifiziere ein oder zwei visuelle Elemente, die einzigartig fuer die Marke sind. Das kann eine charakteristische Farbe sein, ein besonderer Illustrationsstil, eine markante Schrift oder ein wiederkehrendes grafisches Motiv. Dieses Element taucht konsequent an allen Touchpoints auf.
+### Pattern: Visual Differentiator
+**When**: When the brand must visually stand out from competitors.
+**What**: Identify one or two visual elements that are unique to the brand. This can be a distinctive color, a particular illustration style, a striking typeface, or a recurring graphic motif. This element appears consistently across all touchpoints.
 
-### Pattern: Before/After-Showcase
-**Wann**: Bei Relaunch-Projekten oder Design-Verbesserungen im Portfolio.
-**Was**: Vorher-Nachher-Vergleich als visueller Beweis fuer den Mehrwert der Arbeit. Interaktiver Slider oder Side-by-Side-Darstellung. Ergaenze messbare Ergebnisse (Conversion-Steigerung, Ladezeit-Verbesserung).
+### Pattern: Before/After Showcase
+**When**: For relaunch projects or design improvements in the portfolio.
+**What**: Before-and-after comparison as visual proof of the work's value. Interactive slider or side-by-side presentation. Supplement with measurable results (conversion increase, load time improvement).
 
 ## Anti-Patterns
 
-### Anti-Pattern: Logo-Only-Branding
-**Problem**: Branding wird auf Logo-Design reduziert. Keine Strategie, kein Markenkern, keine konsistente Anwendung.
-**Warum schlecht**: Ein Logo allein schafft keine Markenwahrnehmung. Es braucht das Gesamtpaket.
-**Loesung**: Positionierung, Werte, Tone of Voice und visuelles System als Grundlage vor dem Logo-Design.
+### Anti-Pattern: Logo-Only Branding
+**Problem**: Branding is reduced to logo design. No strategy, no brand core, no consistent application.
+**Why it's bad**: A logo alone does not create brand perception. The complete package is required.
+**Solution**: Positioning, values, tone of voice, and visual system as the foundation before logo design.
 
-### Anti-Pattern: Anonymes Portfolio
-**Problem**: Portfolio zeigt Arbeiten, aber keine Person, keinen Prozess, keinen Kontext.
-**Warum schlecht**: Kunden wissen nicht, wer dahinter steckt und wie eine Zusammenarbeit ablaeuft.
-**Loesung**: Persoenliche Ueber-mich-Seite, Prozessbeschreibung, Kundenstimmen, klare Kontaktmoeglichkeiten.
+### Anti-Pattern: Anonymous Portfolio
+**Problem**: Portfolio shows work but no person, no process, no context.
+**Why it's bad**: Clients do not know who is behind it or how a collaboration would work.
+**Solution**: Personal about page, process description, client testimonials, clear contact options.
 
-### Anti-Pattern: Trendjaeger-Design
-**Problem**: Visuelles Erscheinungsbild wird mit jedem neuen Designtrend komplett ueberarbeitet.
-**Warum schlecht**: Ständige visuelle Veraenderung verhindert Wiedererkennung und Vertrauensbildung.
-**Loesung**: Kernidentitaet stabil halten. Trends nur adoptieren, wenn sie zur Marke passen. Evolutionaere Weiterentwicklung.
+### Anti-Pattern: Trend-Chaser Design
+**Problem**: Visual identity is completely overhauled with every new design trend.
+**Why it's bad**: Constant visual change prevents recognition and trust building.
+**Solution**: Keep core identity stable. Adopt trends only when they fit the brand. Evolutionary development.
 
-### Anti-Pattern: Groesser-machen-als-man-ist
-**Problem**: Einzelperson tut so, als waere sie eine grosse Agentur. Unpersoenliches "Wir" auf der Website.
-**Warum schlecht**: Kunden merken den Unterschied spaetestens beim ersten Gespraech. Vertrauensbruch.
-**Loesung**: Authentisch auftreten. Persoenlichkeit zeigen. Die Staerken eines kleinen Teams kommunizieren.
+### Anti-Pattern: Appearing Larger Than You Are
+**Problem**: An individual pretends to be a large agency. Impersonal "We" on the website.
+**Why it's bad**: Clients notice the discrepancy at the latest during the first conversation. Breach of trust.
+**Solution**: Present authentically. Show personality. Communicate the strengths of a small team.
 
-### Anti-Pattern: Portfolio-Ueberladung
-**Problem**: Zu viele Projekte, kleine Screenshots, kein Kontext, keine Priorisierung.
-**Warum schlecht**: Wirkt wie Massenware. Nutzer koennen sich kein Bild von der Qualitaet machen.
-**Loesung**: 5-10 beste Projekte auswaehlen. Jedes mit grossformatigen Bildern und Case-Study-Beschreibung.
+### Anti-Pattern: Portfolio Overload
+**Problem**: Too many projects, small screenshots, no context, no prioritization.
+**Why it's bad**: Appears like mass production. Users cannot form an impression of quality.
+**Solution**: Select 5-10 best projects. Each with large-format images and a case study description.
 
-## Checkliste
+## Checklist
 
-### Strategie
-- [ ] Positionierung in einem Satz formuliert
-- [ ] 3-5 Kernwerte definiert
-- [ ] Zielgruppe beschrieben (Persona oder Profil)
-- [ ] Markenpersoenlichkeit und Tone of Voice definiert
-- [ ] Differenzierungsmerkmale zum Wettbewerb identifiziert
+### Strategy
+- [ ] Positioning formulated in one sentence
+- [ ] 3-5 core values defined
+- [ ] Target audience described (persona or profile)
+- [ ] Brand personality and tone of voice defined
+- [ ] Differentiators from competitors identified
 
-### Visuelles System
-- [ ] Logo in allen noetigen Varianten vorhanden
-- [ ] Farbpalette definiert (max. 5-7 Farben mit Hex/RGB)
-- [ ] Typografie festgelegt (max. 2 Schriftfamilien)
-- [ ] Icon-Stil definiert und konsistent
-- [ ] Bildsprache und Bildstil dokumentiert
-- [ ] Brand Style Guide erstellt und zugaenglich
+### Visual System
+- [ ] Logo available in all necessary variants
+- [ ] Color palette defined (max. 5-7 colors with Hex/RGB)
+- [ ] Typography established (max. 2 font families)
+- [ ] Icon style defined and consistent
+- [ ] Visual language and image style documented
+- [ ] Brand style guide created and accessible
 
 ### Touchpoints
-- [ ] Website spiegelt Markenidentitaet wider
-- [ ] Social-Media-Profile visuell konsistent
-- [ ] E-Mail-Vorlagen im Markendesign
-- [ ] Drucksachen (Visitenkarten, Briefpapier) konsistent
-- [ ] Tone of Voice in allen Texten einheitlich
+- [ ] Website reflects brand identity
+- [ ] Social media profiles visually consistent
+- [ ] Email templates in brand design
+- [ ] Printed materials (business cards, stationery) consistent
+- [ ] Tone of voice uniform across all text
 
 ### Portfolio
-- [ ] Nur beste und repraesentativste Arbeiten gezeigt
-- [ ] Jedes Projekt mit Kontext und Beschreibung
-- [ ] Hochwertige, grossformatige Bilder/Mockups
-- [ ] Kundenstimmen/Testimonials integriert
-- [ ] Ueber-mich/Ueber-uns-Seite mit persoenlichem Foto
-- [ ] Prozess und Zusammenarbeit erklaert
-- [ ] Mehrere Kontaktmoeglichkeiten prominent sichtbar
-- [ ] Portfolio regelmaessig aktualisiert
+- [ ] Only best and most representative work shown
+- [ ] Every project with context and description
+- [ ] High-quality, large-format images/mockups
+- [ ] Client testimonials integrated
+- [ ] About page with personal photo
+- [ ] Process and collaboration explained
+- [ ] Multiple contact options prominently visible
+- [ ] Portfolio regularly updated
 
-### Konsistenz
-- [ ] Alle Touchpoints visuell einheitlich
-- [ ] Kommunikationsstil durchgaengig gleich
-- [ ] Keine widersprüchlichen Markensignale
-- [ ] Brand Style Guide wird aktiv verwendet und gepflegt
+### Consistency
+- [ ] All touchpoints visually uniform
+- [ ] Communication style consistent throughout
+- [ ] No contradictory brand signals
+- [ ] Brand style guide actively used and maintained
 
-## Querverweise
+## Cross-References
 
-- [04-color-theory.md](04-color-theory.md) -- Farbpsychologie und Markenfarbwahl
-- [03-typography.md](03-typography.md) -- Schriftwahl als Markenidentitaetselement
-- [09-images-media.md](09-images-media.md) -- Bildstrategie als Teil der Markenidentitaet
-- [01-ui-design.md](01-ui-design.md) -- UI-Design als visueller Ausdruck der Marke
-- [06-usability.md](06-usability.md) -- Usability als Markenversprechen (gute Bedienbarkeit = Qualitaetssignal)
+- [04-color-theory.md](04-color-theory.md) -- Color psychology and brand color selection
+- [03-typography.md](03-typography.md) -- Font selection as a brand identity element
+- [09-images-media.md](09-images-media.md) -- Image strategy as part of brand identity
+- [01-ui-design.md](01-ui-design.md) -- UI design as the visual expression of the brand
+- [06-usability.md](06-usability.md) -- Usability as a brand promise (good usability = quality signal)
 
-## Quellen
+## Sources
 
-- webdesign-journal.de: "Branding" (Hauptquelle fuer Markenbildung, Positionierung, Touchpoints, Branding-Bausteine, Ziele)
-- webdesign-journal.de: "Portfolio erstellen in 5 Schritten -- der Aufbau der Projektseiten" (Portfolio-Strategie, Dos/Don'ts, Projektseiten-Struktur, Selbstvermarktung)
-- Seth Godin (referenziert in WDJ: Markendefinition als Erwartungen, Erinnerungen, Geschichten)
-- Jeff Bezos (referenziert in WDJ: Marke als Reputation)
+- webdesign-journal.de: "Branding" (primary source for brand building, positioning, touchpoints, branding components, objectives)
+- webdesign-journal.de: "Building a Portfolio in 5 Steps -- Project Page Structure" (portfolio strategy, dos/don'ts, project page structure, self-marketing)
+- Seth Godin (referenced in WDJ: brand defined as expectations, memories, stories)
+- Jeff Bezos (referenced in WDJ: brand as reputation)

@@ -1,162 +1,162 @@
 ---
 name: responsive-design
-description: Mobile-First-Strategie, Breakpoints, fluide Layouts, Content-Choreographie und geraeteuebergreifende Optimierung mit CSS Grid, Flexbox und modernen responsive Techniken.
+description: Mobile-first strategy, breakpoints, fluid layouts, content choreography, and cross-device optimization with CSS Grid, Flexbox, and modern responsive techniques.
 ---
 
 # Responsive Design
 
-> Beginne mit dem kleinsten Viewport und dem wichtigsten Inhalt. Erweitere progressiv. Was auf 320px nicht funktioniert, hat auf 1920px nichts verloren.
+> Start with the smallest viewport and the most important content. Enhance progressively. If it doesn't work at 320px, it has no place at 1920px.
 
-## Anwendungsbereich
+## Scope
 
-Verwende diesen Skill wenn du:
-- Ein Layout fuer verschiedene Viewports und Geraete entwirfst
-- Breakpoints definierst oder ueberpruefst
-- Mobile-First CSS-Strategien umsetzt
-- Responsive Images und Medien implementierst
-- Touch-Optimierung sicherstellen musst
-- Responsive Typografie einrichtest
+Use this skill when you:
+- Design a layout for different viewports and devices
+- Define or review breakpoints
+- Implement mobile-first CSS strategies
+- Implement responsive images and media
+- Need to ensure touch optimization
+- Set up responsive typography
 
-## Prinzipien
+## Principles
 
 ### 1. Mobile First, Content First
-Beginne mit dem kleinsten Viewport und dem wichtigsten Inhalt. Erweitere progressiv fuer groessere Screens.
+Start with the smallest viewport and the most important content. Enhance progressively for larger screens.
 
-### 2. Inhalt bestimmt Breakpoints
-Setze Breakpoints dort, wo das Design bricht -- nicht bei Geraetebreiten. "Start with the small screen first, then expand until it looks like shit. Time for a breakpoint!" (Stephen Hay).
+### 2. Content Determines Breakpoints
+Set breakpoints where the design breaks — not at device widths. "Start with the small screen first, then expand until it looks like shit. Time for a breakpoint!" (Stephen Hay).
 
-### 3. Flexibilitaet ueber Perfektion
-Websites muessen nicht pixelgenau sein. Sie muessen auf jedem Geraet gut aussehen und gut bedienbar sein.
+### 3. Flexibility Over Perfection
+Websites don't need to be pixel-perfect. They need to look good and be usable on every device.
 
-### 4. Vier Bausteine
-Responsive Design besteht aus flexiblem Layout, Media Queries, flexiblen Medien und flexibler Typografie.
+### 4. Four Building Blocks
+Responsive design consists of flexible layout, media queries, flexible media, and flexible typography.
 
-### 5. Content-Choreographie
-Inhalte passen sich nicht nur in der Groesse, sondern in Anordnung, Priorisierung und Praesentation an den Viewport an.
+### 5. Content Choreography
+Content adapts not only in size but in arrangement, prioritization, and presentation to match the viewport.
 
 ### 6. Progressive Enhancement
-Baue eine solide Basis fuer alle Geraete und erweitere progressiv fuer leistungsfaehigere Systeme.
+Build a solid foundation for all devices and enhance progressively for more capable systems.
 
-## Regeln
+## Rules
 
-### DO: Fluides Grid verwenden
-- VERWENDE prozentuale Breiten statt fixer Pixelwerte.
-- NUTZE CSS Grid fuer zweidimensionale Layouts, Flexbox fuer eindimensionale.
-- SETZE eine max-width fuer den Gesamtcontainer (z.B. 1200-1440px).
-- BEVORZUGE ein 12-Spalten-Rastersystem als Ausgangsbasis.
+### DO: Use a Fluid Grid
+- USE percentage-based widths instead of fixed pixel values.
+- USE CSS Grid for two-dimensional layouts, Flexbox for one-dimensional layouts.
+- SET a max-width for the overall container (e.g., 1200-1440px).
+- PREFER a 12-column grid system as the starting point.
 
-### DO: Mobile-First im CSS umsetzen
-- SCHREIBE Basis-CSS fuer den kleinsten Viewport.
-- ERWEITERE mit `min-width` Media Queries fuer groessere Screens.
-- VERMEIDE `max-width` Media Queries als primaere Strategie (das ist Desktop-First).
+### DO: Implement Mobile-First in CSS
+- WRITE base CSS for the smallest viewport.
+- EXTEND with `min-width` media queries for larger screens.
+- AVOID `max-width` media queries as the primary strategy (that is desktop-first).
 
-### DO: Responsive Images implementieren
-- VERWENDE `srcset` mit mindestens 3 Bildgroessen (400px, 800px, 1200px).
-- NUTZE das `picture`-Element fuer Art-Direction.
-- SETZE `width` und `height` Attribute fuer CLS-Vermeidung.
-- IMPLEMENTIERE `loading="lazy"` fuer Bilder unterhalb des Folds.
-- KOMPRIMIERE in WebP oder AVIF.
+### DO: Implement Responsive Images
+- USE `srcset` with at least 3 image sizes (400px, 800px, 1200px).
+- USE the `picture` element for art direction.
+- SET `width` and `height` attributes to prevent CLS.
+- IMPLEMENT `loading="lazy"` for images below the fold.
+- COMPRESS in WebP or AVIF.
 
-### DO: Breakpoints sinnvoll setzen
-- DEFINIERE Breakpoints anhand des Inhalts, nicht anhand spezifischer Geraete.
-- Orientierung: 320-480px (Smartphone), 768px (Tablet), 1024px (Desktop), 1440px+ (Widescreen).
-- TESTE zwischen den Breakpoints, ob das Layout stabil bleibt.
-- SETZE maximal 4-5 Haupt-Breakpoints.
+### DO: Set Breakpoints Thoughtfully
+- DEFINE breakpoints based on content, not specific devices.
+- Orientation: 320-480px (smartphone), 768px (tablet), 1024px (desktop), 1440px+ (widescreen).
+- TEST between breakpoints to ensure the layout remains stable.
+- SET a maximum of 4-5 main breakpoints.
 
-### DO: Touch-Optimierung sicherstellen
-- DIMENSIONIERE Touch-Targets auf mindestens 44x44px.
-- HALTE mindestens 8px Abstand zwischen klickbaren Elementen.
-- ERSETZE Hover-Interaktionen durch Tap/Click-Alternativen auf Touch-Geraeten.
-- VERMEIDE Drag-and-Drop als einzige Interaktion.
+### DO: Ensure Touch Optimization
+- SIZE touch targets to a minimum of 44x44px.
+- MAINTAIN at least 8px spacing between tappable elements.
+- REPLACE hover interactions with tap/click alternatives on touch devices.
+- AVOID drag-and-drop as the sole interaction method.
 
-### DO: Responsive Typografie einsetzen
-- VERWENDE relative Einheiten (rem, em, `clamp()`).
-- IMPLEMENTIERE fluid typography mit `clamp()` fuer stufenlose Skalierung.
-- PASSE Zeilenlaenge an den Viewport an (optimal: 45-75 Zeichen pro Zeile).
+### DO: Use Responsive Typography
+- USE relative units (rem, em, `clamp()`).
+- IMPLEMENT fluid typography with `clamp()` for seamless scaling.
+- ADAPT line length to the viewport (optimal: 45-75 characters per line).
 
-### DON'T: Inhalte fuer Mobile einfach ausblenden
-- VERSTECKE keine Inhalte per `display:none` nur fuer Mobile.
-- PASSE stattdessen die Darstellung an: kuerzere Texte, andere Anordnung, kompaktere Komponenten.
+### DON'T: Simply Hide Content on Mobile
+- DO NOT hide content via `display:none` solely for mobile.
+- ADAPT the presentation instead: shorter text, different arrangement, more compact components.
 
-### DON'T: Horizontal scrollen erzwingen
-- STELLE SICHER, dass kein Element breiter als der Viewport ist.
-- TESTE auf 320px Breite als Minimum.
-- VERWENDE `overflow-x: hidden` nur als letzte Notloesung.
+### DON'T: Force Horizontal Scrolling
+- ENSURE that no element is wider than the viewport.
+- TEST at 320px width as the minimum.
+- USE `overflow-x: hidden` only as a last resort.
 
-### DON'T: Hamburger-Menu auf Desktop verwenden
-- ZEIGE die Hauptnavigation auf grossen Bildschirmen sichtbar an.
-- RESERVIERE das Hamburger-Icon fuer Viewports, wo die Navigation nicht horizontal passt.
+### DON'T: Use Hamburger Menu on Desktop
+- DISPLAY the main navigation visibly on large screens.
+- RESERVE the hamburger icon for viewports where the navigation does not fit horizontally.
 
 ## Patterns
 
 ### Responsive Layout (Fluid Grid)
-12-Spalten-Grid mit prozentualen Breiten. CSS Grid fuer Seitenstruktur, Flexbox fuer Komponentenlayout. Breakpoints bei 768px und 1024px als Minimum. Details und Code-Beispiele siehe `references/fluid-grid.md`.
+12-column grid with percentage-based widths. CSS Grid for page structure, Flexbox for component layout. Breakpoints at 768px and 1024px as a minimum. For details and code examples, see `references/fluid-grid.md`.
 
-### Content-Choreographie
-Definiere fuer jede Seite die Inhaltsreihenfolge pro Viewport. Mobile zeigt das Wichtigste zuerst. Desktop nutzt Spalten-Layouts fuer Sekundaerinhalte neben Primaerinhalt.
+### Content Choreography
+Define the content order per viewport for each page. Mobile shows the most important content first. Desktop uses column layouts for secondary content alongside primary content.
 
-### Card-Layout
-Fuer gleichwertige Inhaltseinheiten (Blog-Beitraege, Produkte, Team). Cards in flexiblem Grid, das automatisch von 3+ Spalten auf 1 Spalte umbricht. Jede Card hat identische Struktur (Bild, Titel, Kurztext, CTA).
+### Card Layout
+For equivalent content units (blog posts, products, team members). Cards in a flexible grid that automatically reflows from 3+ columns to 1 column. Each card has an identical structure (image, title, excerpt, CTA).
 
-### Sticky Header mit Scroll-Verhalten
-Bei Seiten mit viel Scroll-Tiefe: Header bei Scroll nach unten ausblenden, bei Scroll nach oben wieder einblenden. Auf Mobile: kompakte Version (Logo + Hamburger). Auf Desktop: volle Navigation.
+### Sticky Header with Scroll Behavior
+For pages with significant scroll depth: hide the header on scroll down, reveal it on scroll up. On mobile: compact version (logo + hamburger). On desktop: full navigation.
 
 ### Responsive Navigation
-Volle horizontale Navigation auf Desktop. Hamburger-Icon mit Slide-in oder Fullscreen-Overlay auf Mobile. Breakpoint dort, wo die Navigation umbricht.
+Full horizontal navigation on desktop. Hamburger icon with slide-in or fullscreen overlay on mobile. Breakpoint where the navigation wraps.
 
 ## Anti-Patterns
 
-### Device-Targeting statt Content-Breakpoints
-Breakpoints auf exakte Geraetebreiten (375px fuer iPhone, 768px fuer iPad). Die Geraetelandschaft ist zu fragmentiert. **Loesung:** Breakpoints dort setzen, wo das Layout bricht.
+### Device Targeting Instead of Content Breakpoints
+Breakpoints set to exact device widths (375px for iPhone, 768px for iPad). The device landscape is too fragmented. **Solution:** Set breakpoints where the layout breaks.
 
-### Desktop-Design nachtraeglich responsive machen
-Ein Desktop-Design wird nachtraeglich mit Media Queries angepasst. Fuehrt zu versteckten Inhalten und Kompromiss-Loesungen. **Loesung:** Von Anfang an responsive und Mobile-First denken.
+### Retrofitting Responsive Design onto a Desktop Layout
+A desktop design is retrofitted with media queries after the fact. Leads to hidden content and compromised solutions. **Solution:** Think responsive and mobile-first from the start.
 
-### Fixe Pixel-Layouts
-Spaltenbreiten und Abstaende in fixen Pixelwerten. Layout bricht bei unerwarteten Viewports. **Loesung:** Prozentuale Breiten, rem/em, `clamp()`.
+### Fixed Pixel Layouts
+Column widths and spacing in fixed pixel values. Layout breaks at unexpected viewports. **Solution:** Percentage-based widths, rem/em, `clamp()`.
 
-### Viewport-Meta-Tag fehlt
-Kein `<meta name="viewport" content="width=device-width, initial-scale=1">`. Mobile Browser rendern in Desktop-Breite. **Loesung:** Viewport-Meta-Tag in jedes HTML-Dokument.
+### Missing Viewport Meta Tag
+No `<meta name="viewport" content="width=device-width, initial-scale=1">`. Mobile browsers render at desktop width. **Solution:** Include the viewport meta tag in every HTML document.
 
-## Checkliste
+## Checklist
 
 ### Layout
-- [ ] Flexibles Rastersystem (12-Spalten oder gleichwertig)
-- [ ] Prozentuale Spaltenbreiten, keine fixen Pixel
-- [ ] max-width fuer Container gesetzt
-- [ ] Kein horizontales Scrollen auf irgendeinem Viewport
+- [ ] Flexible grid system (12-column or equivalent)
+- [ ] Percentage-based column widths, no fixed pixels
+- [ ] max-width set for container
+- [ ] No horizontal scrolling on any viewport
 
 ### Breakpoints
-- [ ] Mobile-First-Ansatz (min-width Media Queries)
-- [ ] Mindestens 3 Breakpoints (Mobile, Tablet, Desktop)
-- [ ] Breakpoints vom Inhalt bestimmt, nicht von Geraeten
-- [ ] Layout zwischen Breakpoints stabil
+- [ ] Mobile-first approach (min-width media queries)
+- [ ] At least 3 breakpoints (mobile, tablet, desktop)
+- [ ] Breakpoints determined by content, not devices
+- [ ] Layout stable between breakpoints
 
-### Bilder und Medien
-- [ ] srcset mit mindestens 3 Groessen
-- [ ] WebP oder AVIF als primaeres Format
-- [ ] loading="lazy" unterhalb des Folds
-- [ ] width und height Attribute gesetzt
+### Images and Media
+- [ ] srcset with at least 3 sizes
+- [ ] WebP or AVIF as primary format
+- [ ] loading="lazy" below the fold
+- [ ] width and height attributes set
 
-### Typografie
-- [ ] Schriftgroessen in rem oder clamp()
-- [ ] Zeilenlaenge 45-75 Zeichen auf allen Viewports
+### Typography
+- [ ] Font sizes in rem or clamp()
+- [ ] Line length 45-75 characters across all viewports
 
-### Navigation und Touch
-- [ ] Sichtbare Navigation auf Desktop
-- [ ] Touch-Targets mindestens 44x44px
-- [ ] Ausreichend Abstand zwischen klickbaren Elementen
+### Navigation and Touch
+- [ ] Visible navigation on desktop
+- [ ] Touch targets at least 44x44px
+- [ ] Sufficient spacing between tappable elements
 
-### Performance und Testing
-- [ ] Lighthouse Mobile-Score ueber 90
-- [ ] Viewport-Meta-Tag vorhanden
-- [ ] Getestet auf 320px, 768px, 1024px, 1440px
-- [ ] Getestet mit echten Geraeten
+### Performance and Testing
+- [ ] Lighthouse mobile score above 90
+- [ ] Viewport meta tag present
+- [ ] Tested at 320px, 768px, 1024px, 1440px
+- [ ] Tested on real devices
 
-## Querverweise
+## Cross-References
 
-- `usability` -- Usability-Anforderungen, die responsive erfuellt werden muessen
-- `navigation-design` -- Responsive Navigation im Detail
-- `images-media` -- Bildoptimierung und responsive Bildstrategien
-- `web-typography` -- Responsive Typografie-Regeln
-- `accessibility` -- Touch-Optimierung und mobile Barrierefreiheit
+- `usability` -- Usability requirements that must be met responsively
+- `navigation-design` -- Responsive navigation in detail
+- `images-media` -- Image optimization and responsive image strategies
+- `web-typography` -- Responsive typography rules
+- `accessibility` -- Touch optimization and mobile accessibility

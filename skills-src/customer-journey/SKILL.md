@@ -1,141 +1,141 @@
 ---
 name: customer-journey
-description: Personas, Touchpoint-Mapping, Phasenmodell, Onboarding, Kundenbindung und datenbasierte Journey-Analyse fuer nutzerzentriertes Webdesign.
+description: Personas, touchpoint mapping, phase models, onboarding, customer retention, and data-driven journey analysis for user-centered web design.
 ---
 
 # Customer Journey
 
-> Jede Designentscheidung beginnt beim Bedarf, der Motivation und den Fragen des Nutzers -- nicht bei der internen Organisationsstruktur des Unternehmens.
+> Every design decision begins with the user's needs, motivations, and questions — not with the company's internal organizational structure.
 
-## Anwendungsbereich
+## Scope
 
-Verwende diesen Skill wenn du:
-- Personas fuer ein Webprojekt erstellst oder validierst
-- Eine Customer Journey Map visualisierst
-- Touchpoints identifizierst und priorisierst
-- Onboarding-Sequenzen gestaltest
-- Content einer Journey-Phase zuordnest
-- Kundenbindungsmassnahmen nach dem Kauf planst
+Use this skill when you:
+- Create or validate personas for a web project
+- Visualize a customer journey map
+- Identify and prioritize touchpoints
+- Design onboarding sequences
+- Assign content to a journey phase
+- Plan post-purchase customer retention measures
 
-## Prinzipien
+## Principles
 
-### 1. Kundenperspektive vor Unternehmensperspektive
-Jede Designentscheidung beginnt beim Nutzer, nicht bei der internen Struktur.
+### 1. Customer Perspective Before Company Perspective
+Every design decision begins with the user, not with the internal structure.
 
-### 2. Touchpoints sind Erlebnis-Momente
-Jeder Beruehrungspunkt erzeugt Emotionen und beeinflusst die Kaufentscheidung. Kein Touchpoint darf dem Zufall ueberlassen werden.
+### 2. Touchpoints Are Experience Moments
+Every point of contact generates emotions and influences the purchase decision. No touchpoint should be left to chance.
 
-### 3. Die Journey ist nicht linear
-Nutzer springen zwischen Phasen, ueberspringen Schritte und kehren zurueck. Designs muessen diese Nicht-Linearitaet abbilden.
+### 3. The Journey Is Not Linear
+Users jump between phases, skip steps, and return. Designs must account for this non-linearity.
 
-### 4. Daten vor Annahmen
-Personas und Journey-Maps basieren auf Recherche (Analytics, Interviews, Umfragen) -- nicht auf Bauchgefuehl.
+### 4. Data Before Assumptions
+Personas and journey maps are based on research (analytics, interviews, surveys) — not on gut feeling.
 
-### 5. Die Journey endet nicht beim Kauf
-Kundenbindung, Weiterempfehlung und Rueckgewinnung sind feste Bestandteile.
+### 5. The Journey Does Not End at Purchase
+Customer retention, referral, and win-back are integral components.
 
-### 6. Ein Ziel pro Touchpoint
-Jeder Kontaktpunkt verfolgt genau eine primaere Handlungsaufforderung.
+### 6. One Goal per Touchpoint
+Each point of contact pursues exactly one primary call to action.
 
-## Regeln
+## Rules
 
-### DO: Personas datenbasiert erstellen
-- KOMBINIERE Web-Analytics, CRM-Daten, Support-Anfragen und Nutzerinterviews.
-- DEFINIERE pro Persona: demografische Eckdaten, Ziele, Schmerzpunkte, bevorzugte Kanaele, Entscheidungskriterien.
-- PRUEFE Personas regelmaessig gegen reale Nutzerdaten und aktualisiere mindestens jaehrlich.
+### DO: Create Data-Driven Personas
+- COMBINE web analytics, CRM data, support inquiries, and user interviews.
+- DEFINE per persona: demographic key data, goals, pain points, preferred channels, decision criteria.
+- VALIDATE personas regularly against real user data and update at least annually.
 
-### DO: Die 5+1 Phasen explizit abbilden
-1. **Bewusstwerdung** -- Der Nutzer erkennt ein Beduerfnis oder Problem.
-2. **Interesse** -- Er sucht aktiv nach Informationen und Loesungen.
-3. **Bewertung** -- Er vergleicht Optionen, liest Rezensionen, fragt sein Netzwerk.
-4. **Kaufentscheidung** -- Er waehlt ein Angebot und fuehrt die Transaktion aus.
-5. **Kundenerfahrung** -- Er nutzt das Produkt und bildet sich ein Urteil.
-6. **Bindung** -- Das Unternehmen baut eine langfristige Beziehung auf.
+### DO: Explicitly Map the 5+1 Phases
+1. **Awareness** — The user recognizes a need or problem.
+2. **Interest** — They actively search for information and solutions.
+3. **Evaluation** — They compare options, read reviews, consult their network.
+4. **Purchase Decision** — They select an offer and complete the transaction.
+5. **Customer Experience** — They use the product and form an opinion.
+6. **Retention** — The company builds a long-term relationship.
 
-### DO: Touchpoints nach EPOMS kategorisieren
-- **Earned:** Bewertungen, Empfehlungen, Presseberichte.
-- **Paid:** Anzeigen, Sponsored Posts, Bannerwerbung.
-- **Owned:** Website, Blog, Newsletter, Ladengeschaeft.
-- **Managed:** Social-Media-Kanaele, App-Store-Praesenz.
-- **Shared:** Foreneintraege, geteilte Social-Media-Inhalte.
+### DO: Categorize Touchpoints Using EPOMS
+- **Earned:** Reviews, referrals, press coverage.
+- **Paid:** Ads, sponsored posts, banner advertising.
+- **Owned:** Website, blog, newsletter, physical store.
+- **Managed:** Social media channels, app store presence.
+- **Shared:** Forum posts, shared social media content.
 
-### DO: Emotional Journey Mapping einsetzen
-- ERFASSE zu jedem Touchpoint die emotionale Verfassung des Nutzers.
-- MARKIERE kritische Punkte, an denen negative Emotionen zum Abbruch fuehren.
-- DEFINIERE Massnahmen, um negative Emotionen in positive zu wandeln.
+### DO: Use Emotional Journey Mapping
+- CAPTURE the user's emotional state at each touchpoint.
+- FLAG critical points where negative emotions lead to abandonment.
+- DEFINE measures to transform negative emotions into positive ones.
 
-### DO: Interne Datenquellen vollstaendig ausschoepfen
-- Web Analytics (Nutzerfluss, Absprungraten, Conversion-Pfade)
-- Social-Media-Monitoring (Stimmung, Fragen, Beschwerden)
-- E-Mail-Marketing-Analytics (Oeffnungsraten, Klickraten)
-- Supportanfragen und Reklamationen
-- Verkaufsstatistiken
-- Feedback aus Marketing, Vertrieb und Service
+### DO: Fully Leverage Internal Data Sources
+- Web analytics (user flow, bounce rates, conversion paths)
+- Social media monitoring (sentiment, questions, complaints)
+- Email marketing analytics (open rates, click-through rates)
+- Support inquiries and complaints
+- Sales statistics
+- Feedback from marketing, sales, and service teams
 
-### DON'T: Personas aus Annahmen erfinden
-- NIEMALS Personas ohne Datengrundlage erstellen. Fiktive Personas fuehren zu Designentscheidungen, die an der Realitaet vorbeigehen.
+### DON'T: Invent Personas Based on Assumptions
+- NEVER create personas without a data foundation. Fictional personas lead to design decisions that miss reality.
 
-### DON'T: Touchpoints isoliert betrachten
-- Ein Touchpoint ist immer Teil der Gesamtreise. Optimiere nie einen Kontaktpunkt, ohne Auswirkungen auf vor- und nachgelagerte Punkte zu pruefen.
+### DON'T: View Touchpoints in Isolation
+- A touchpoint is always part of the overall journey. Never optimize a contact point without examining the impact on upstream and downstream points.
 
-### DON'T: B2B und B2C gleichsetzen
-- B2B-Journeys haben laengere Entscheidungszyklen, mehr Entscheider und staerker rationale Kriterien. Nutze separate Journey-Maps.
+### DON'T: Treat B2B and B2C as Identical
+- B2B journeys have longer decision cycles, more decision-makers, and more heavily rational criteria. Use separate journey maps.
 
-### DON'T: Die Journey nur einmal erstellen
-- Pruefe die Map mindestens halbjaehrlich gegen aktuelle Analytics-Daten und Kunden-Feedback.
+### DON'T: Create the Journey Only Once
+- Validate the map at least semi-annually against current analytics data and customer feedback.
 
 ## Patterns
 
-### Customer Journey Map (Visualisierung)
-Zu Projektbeginn und vor jedem Relaunch. Horizontale Achse = Phasen, vertikale Achse = Touchpoints, Emotionen, Kanaele, Pain Points, Opportunities. Ergebnis: Visuelles Artefakt fuer gemeinsames Verstaendnis. Details siehe `references/journey-map-template.md`.
+### Customer Journey Map (Visualization)
+At project kickoff and before every relaunch. Horizontal axis = phases, vertical axis = touchpoints, emotions, channels, pain points, opportunities. Result: Visual artifact for shared understanding. See `references/journey-map-template.md` for details.
 
-### Onboarding-Sequenz
-Nach Kaufentscheidung oder Registrierung: 1. Willkommens-Nachricht mit klarem naechsten Schritt, 2. Schrittweise Einfuehrung (max. 3 Schritte), 3. Erster Erfolg innerhalb von 60 Sekunden, 4. Follow-up nach 24h und 7 Tagen.
+### Onboarding Sequence
+After purchase decision or registration: 1. Welcome message with a clear next step, 2. Step-by-step introduction (max. 3 steps), 3. First success within 60 seconds, 4. Follow-up after 24 hours and 7 days.
 
-### Micro-Conversion-Kette
-Wenn die Haupt-Conversion zu weit vom Erstkontakt entfernt liegt: Definiere 3-5 Zwischenziele (Newsletter, Whitepaper, Webinar), die den Nutzer schrittweise naeher an die Haupt-Conversion fuehren.
+### Micro-Conversion Chain
+When the primary conversion is too far from first contact: Define 3–5 intermediate goals (newsletter, whitepaper, webinar) that progressively guide the user closer to the primary conversion.
 
-### Re-Engagement-Loop
-Bei inaktiven Bestandskunden: Trigger-basierte Kommunikation (z.B. 30 Tage Inaktivitaet), personalisiertes Angebot, einfacher Wiedereinstieg, Feedback-Abfrage.
+### Re-Engagement Loop
+For inactive existing customers: Trigger-based communication (e.g., 30 days of inactivity), personalized offer, easy re-entry, feedback request.
 
-### Persona-Validation-Loop
-Wenn Personas auf Annahmen basieren oder aelter als 6 Monate sind: 1. Hypothesen in Interview-Leitfaden uebersetzen, 2. 5-8 Interviews fuehren, 3. Gegen Analytics abgleichen, 4. Persona aktualisieren oder verwerfen.
+### Persona Validation Loop
+When personas are based on assumptions or are older than 6 months: 1. Translate hypotheses into an interview guide, 2. Conduct 5–8 interviews, 3. Cross-reference with analytics, 4. Update or discard the persona.
 
-### Touchpoint-Audit
-Vor Relaunch oder bei sinkenden Conversions: 1. Alle Touchpoints in Matrix erfassen, 2. Aus Nutzersicht durchlaufen und bewerten, 3. Luecken identifizieren, 4. Top-3-Optimierungen priorisieren.
+### Touchpoint Audit
+Before a relaunch or when conversions are declining: 1. Capture all touchpoints in a matrix, 2. Walk through and evaluate from the user's perspective, 3. Identify gaps, 4. Prioritize the top 3 optimizations.
 
 ## Anti-Patterns
 
-### Die Unternehmens-Org-Chart-Website
-Website-Struktur spiegelt die Abteilungsstruktur wider statt die Customer Journey. Nutzer muessen die Unternehmenslogik verstehen. **Loesung:** Strukturiere entlang der Nutzerbeduerfnisse und Journey-Phasen.
+### The Company Org-Chart Website
+The website structure mirrors the departmental structure instead of the customer journey. Users must understand the company's internal logic. **Solution:** Structure along user needs and journey phases.
 
-### Der Touchpoint-Overkill
-Zu viele Kontaktpunkte gleichzeitig, ohne Prioritaeten. Inkonsistente Markenerfahrung. **Loesung:** Lieber 5 exzellente als 20 mittelmaeessige Touchpoints.
+### Touchpoint Overkill
+Too many contact points at once, without priorities. Inconsistent brand experience. **Solution:** Better to have 5 excellent than 20 mediocre touchpoints.
 
-### Die vergessene Post-Purchase-Phase
-Alle Energie fliesst in Akquise, Kundenerfahrung nach dem Kauf wird vernachlaessigt. **Loesung:** Mindestens 30% des Journey-Designs auf Phasen 5 und 6 verwenden.
+### The Forgotten Post-Purchase Phase
+All energy flows into acquisition; the customer experience after purchase is neglected. **Solution:** Allocate at least 30% of journey design effort to phases 5 and 6.
 
-### Copy-Paste-Personas
-Generische Personas aus Templates ohne projektspezifische Daten. **Loesung:** Jede Persona braucht mindestens 3 projektspezifische Datenpunkte.
+### Copy-Paste Personas
+Generic personas from templates without project-specific data. **Solution:** Every persona needs at least 3 project-specific data points.
 
-## Checkliste
+## Checklist
 
-- [ ] Mindestens 2 datenbasierte Personas definiert
-- [ ] Alle 5+1 Journey-Phasen dokumentiert
-- [ ] Touchpoints nach EPOMS kategorisiert
-- [ ] Emotionale Zustaende pro Phase erfasst
-- [ ] Pain Points und Opportunities pro Touchpoint identifiziert
-- [ ] Klare Handlungsaufforderung pro Touchpoint definiert
-- [ ] Onboarding-Sequenz fuer Neukunden gestaltet
-- [ ] Kundenbindungsmassnahmen fuer Post-Purchase-Phase geplant
-- [ ] Journey-Map als visuelles Artefakt erstellt
-- [ ] KPIs pro Phase definiert
-- [ ] Journey gegen reale Analytics-Daten validiert
+- [ ] At least 2 data-driven personas defined
+- [ ] All 5+1 journey phases documented
+- [ ] Touchpoints categorized using EPOMS
+- [ ] Emotional states captured per phase
+- [ ] Pain points and opportunities identified per touchpoint
+- [ ] Clear call to action defined per touchpoint
+- [ ] Onboarding sequence designed for new customers
+- [ ] Customer retention measures planned for post-purchase phase
+- [ ] Journey map created as a visual artifact
+- [ ] KPIs defined per phase
+- [ ] Journey validated against real analytics data
 
-## Querverweise
+## Cross-References
 
-- `design-process` -- Die Customer Journey informiert Briefing und Konzeptphase
-- `landing-pages` -- Landingpages sind zentrale Touchpoints in der Journey
-- `website-audit` -- Die Journey-Analyse ist Kernbestandteil jedes Relaunch-Audits
-- `ux-design` -- UX-Design als Rahmen fuer nutzerzentrierte Journey-Gestaltung
-- `ai-design-workflow` -- KI kann Persona-Entwicklung und Touchpoint-Analyse beschleunigen
+- `design-process` — The customer journey informs the briefing and concept phase
+- `landing-pages` — Landing pages are central touchpoints in the journey
+- `website-audit` — Journey analysis is a core component of every relaunch audit
+- `ux-design` — UX design as the framework for user-centered journey design
+- `ai-design-workflow` — AI can accelerate persona development and touchpoint analysis

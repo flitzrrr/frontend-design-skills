@@ -1,130 +1,130 @@
 ---
 name: webdesign-review
-description: Meta-Skill fuer umfassende Webdesign-Reviews. Orchestriert alle 20 Domain-Skills fuer systematische Analyse von Websites, Designs und Prototypen nach Enterprise-Design-Standards.
+description: Meta-skill for comprehensive web design reviews. Orchestrates all 20 domain skills for systematic analysis of websites, designs, and prototypes against enterprise design standards.
 ---
 
 # Webdesign-Review
 
-> Systematische Design-Reviews durch orchestrierte Anwendung aller Domain-Skills.
+> Systematic design reviews through orchestrated application of all domain skills.
 
-## Anwendungsbereich
+## Scope
 
-Verwende diesen Skill wenn: Du ein umfassendes Design-Review einer Website, eines Prototypen oder eines Designs durchfuehrst. Dieser Meta-Skill koordiniert die Analyse ueber alle relevanten Design-Domains hinweg und stellt sicher, dass keine Dimension uebersehen wird.
+Use this skill when: You are conducting a comprehensive design review of a website, prototype, or design. This meta-skill coordinates the analysis across all relevant design domains and ensures that no dimension is overlooked.
 
-## Prinzipien
+## Principles
 
-### 1. Systematik ueber Bauchgefuehl
-Ein Design-Review folgt einer definierten Struktur, nicht persoenlichen Vorlieben. Jede Bewertung muss durch eine konkrete Regel oder ein Prinzip aus den Domain-Skills begruendet sein.
+### 1. Rigor Over Gut Feeling
+A design review follows a defined structure, not personal preferences. Every assessment must be substantiated by a specific rule or principle from the domain skills.
 
-### 2. Priorisierung nach Wirkung
-Nicht alle Maengel wiegen gleich. Priorisiere: Barrierefreiheit und Usability vor Aesthetik. Funktionale Fehler vor stilistischen Praeferenzen.
+### 2. Prioritize by Impact
+Not all issues carry equal weight. Prioritize: accessibility and usability before aesthetics. Functional defects before stylistic preferences.
 
-### 3. Konstruktive Kritik mit Loesungsvorschlag
-Jede identifizierte Schwaeche wird mit einem konkreten Verbesserungsvorschlag begleitet. "Das ist schlecht" ist kein Review -- "Das verletzt Regel X, besser waere Y" ist ein Review.
+### 3. Constructive Criticism With Actionable Solutions
+Every identified weakness is accompanied by a concrete improvement recommendation. "This is bad" is not a review -- "This violates rule X; a better approach would be Y" is a review.
 
-### 4. Vollstaendigkeit durch Checklisten
-Die Checklisten der einzelnen Domain-Skills bilden die Grundlage des Reviews. Kein Punkt wird uebersprungen.
+### 4. Completeness Through Checklists
+The checklists from individual domain skills form the foundation of the review. No item is skipped.
 
-## Regeln
+## Rules
 
-### Review-Ablauf
+### Review Workflow
 
-- **DO**: Beginne IMMER mit einer Gesamtbetrachtung, bevor du in Details gehst.
-- **DO**: Arbeite die Domains in dieser Reihenfolge ab (nach Prioritaet):
-  1. `accessibility` -- Barrierefreiheit (rechtliche Pflicht, BFSG)
-  2. `usability` -- Benutzerfreundlichkeit
-  3. `ux-design` -- Nutzererlebnis und Flows
-  4. `ui-design` -- Layout, Hierarchie, Komponenten
-  5. `web-typography` -- Schrift, Lesbarkeit, Skala
-  6. `color-theory` -- Farben, Kontraste, Schema
-  7. `responsive-design` -- Verhalten ueber Breakpoints
-  8. `navigation-design` -- Navigationsstruktur und -klarheit
-  9. `images-media` -- Bilder, Videos, Performance
-  10. `branding-identity` -- Markenkonsistenz
-  11. `landing-pages` -- Conversion-Optimierung (wenn Landing Page)
-  12. `customer-journey` -- Nutzerreise und Touchpoints
-  13. `component-patterns` -- Komponentenarchitektur
-  14. `ui-patterns` -- Interaktionsmuster
-  15. `visual-direction` -- Visuelle Richtung und Trends
-  16. `design-trends` -- Aktualitaet und Zeitgemaessheit
-  17. `design-process` -- Prozessqualitaet
-  18. `ai-design-workflow` -- KI-Einsatz im Design
-  19. `website-audit` -- Technische Qualitaet
-  20. `agent-ui-design` -- Agent-Interfaces (wenn relevant)
-- **DO**: Fuer jede Domain die entsprechende Checkliste durchgehen.
-- **DO**: Befunde nach Schweregrad kategorisieren: Kritisch / Wichtig / Empfehlung.
-- **DON'T**: Domains ueberspringen, nur weil sie "wahrscheinlich okay" sind.
-- **DON'T**: Subjektive Meinungen ohne Regelreferenz als Befund aufnehmen.
+- **DO**: ALWAYS begin with an overall assessment before drilling into details.
+- **DO**: Work through the domains in the following order (by priority):
+  1. `accessibility` -- Accessibility (legal obligation, BFSG)
+  2. `usability` -- Usability
+  3. `ux-design` -- User experience and flows
+  4. `ui-design` -- Layout, hierarchy, components
+  5. `web-typography` -- Typography, readability, scale
+  6. `color-theory` -- Color, contrast, scheme
+  7. `responsive-design` -- Behavior across breakpoints
+  8. `navigation-design` -- Navigation structure and clarity
+  9. `images-media` -- Images, video, performance
+  10. `branding-identity` -- Brand consistency
+  11. `landing-pages` -- Conversion optimization (if landing page)
+  12. `customer-journey` -- User journey and touchpoints
+  13. `component-patterns` -- Component architecture
+  14. `ui-patterns` -- Interaction patterns
+  15. `visual-direction` -- Visual direction and trends
+  16. `design-trends` -- Currency and contemporaneity
+  17. `design-process` -- Process quality
+  18. `ai-design-workflow` -- AI integration in design
+  19. `website-audit` -- Technical quality
+  20. `agent-ui-design` -- Agent interfaces (if applicable)
+- **DO**: Walk through the corresponding checklist for each domain.
+- **DO**: Categorize findings by severity: Critical / Important / Recommendation.
+- **DON'T**: Skip domains just because they are "probably fine."
+- **DON'T**: Record subjective opinions without a rule reference as findings.
 
-### Bewertungsstruktur
+### Assessment Structure
 
-- **DO**: Jeden Befund strukturieren: Domain > Regel > Befund > Schweregrad > Loesung.
-- **DO**: Screenshots oder Codebeispiele als Beleg anfuegen wenn moeglich.
-- **DO**: Positive Aspekte explizit benennen -- nicht nur Maengel.
-- **DON'T**: Mehr als 20 Befunde pro Domain. Priorisiere die wichtigsten.
+- **DO**: Structure every finding as: Domain > Rule > Finding > Severity > Solution.
+- **DO**: Attach screenshots or code examples as evidence where possible.
+- **DO**: Explicitly call out positive aspects -- not just deficiencies.
+- **DON'T**: Exceed 20 findings per domain. Prioritize the most impactful ones.
 
-### Schweregrade
+### Severity Levels
 
-- **Kritisch**: Barrierefreiheits-Verstoesse (BFSG), funktionale Fehler, Sicherheitsprobleme. MUSS sofort behoben werden.
-- **Wichtig**: Usability-Probleme, Inkonsistenzen, Performance-Maengel. SOLLTE vor Launch behoben werden.
-- **Empfehlung**: Stilistische Verbesserungen, Optimierungen, Best Practices. KANN in zukuenftigen Iterationen umgesetzt werden.
+- **Critical**: Accessibility violations (BFSG), functional defects, security issues. MUST be resolved immediately.
+- **Important**: Usability problems, inconsistencies, performance deficiencies. SHOULD be resolved before launch.
+- **Recommendation**: Stylistic improvements, optimizations, best practices. CAN be addressed in future iterations.
 
 ## Patterns
 
-### Quick Review (30 Minuten)
-Fokus auf die Top-6-Domains: accessibility, usability, ux-design, ui-design, web-typography, color-theory. Checklisten-Durchlauf ohne Tiefenanalyse.
+### Quick Review (30 Minutes)
+Focus on the top 6 domains: accessibility, usability, ux-design, ui-design, web-typography, color-theory. Checklist pass without deep analysis.
 
-### Standard Review (2 Stunden)
-Alle 20 Domains. Checklisten vollstaendig. Befunde dokumentiert mit Schweregrad und Loesung. Zusammenfassung mit Top-5-Prioritaeten.
+### Standard Review (2 Hours)
+All 20 domains. Checklists completed in full. Findings documented with severity and solution. Summary with top 5 priorities.
 
-### Deep Audit (1 Tag)
-Vollstaendiger Review plus: Screenreader-Test, Lighthouse-Analyse, Performance-Messung, Cross-Browser-Test, Mobile-Device-Test. Detaillierter Report mit priorisierten Massnahmen.
+### Deep Audit (1 Day)
+Full review plus: screen reader testing, Lighthouse analysis, performance measurement, cross-browser testing, mobile device testing. Detailed report with prioritized action items.
 
-### Vergleichendes Review
-Website gegen Wettbewerber analysieren. Pro Domain die staerkste Loesung identifizieren. Empfehlungen fuer Differenzierung und Verbesserung.
+### Comparative Review
+Analyze a website against competitors. Identify the strongest solution per domain. Provide recommendations for differentiation and improvement.
 
 ## Anti-Patterns
 
 ### Cherry-Picking
-Nur die offensichtlichen Probleme benennen, systematische Maengel uebersehen. **Loesung**: Checklisten vollstaendig abarbeiten.
+Only flagging the obvious issues while overlooking systemic deficiencies. **Solution**: Work through checklists in full.
 
-### Aesthetik-Bias
-Schoen gestaltete Websites milder bewerten, obwohl Usability oder Accessibility mangelhaft. **Loesung**: Barrierefreiheit und Usability IMMER zuerst.
+### Aesthetics Bias
+Rating well-designed websites more leniently despite poor usability or accessibility. **Solution**: ALWAYS evaluate accessibility and usability first.
 
-### Ohne Kontext bewerten
-Design bewerten ohne Zielgruppe, Geschaeftsziele oder Branche zu kennen. **Loesung**: Zuerst Kontext erfragen, dann bewerten.
+### Reviewing Without Context
+Evaluating a design without understanding the target audience, business goals, or industry. **Solution**: Gather context first, then evaluate.
 
-### Loesung vergessen
-Probleme auflisten ohne Verbesserungsvorschlaege. **Loesung**: Jeder Befund braucht mindestens einen konkreten Vorschlag.
+### Forgetting the Solution
+Listing problems without improvement recommendations. **Solution**: Every finding requires at least one concrete suggestion.
 
-## Checkliste
+## Checklist
 
-### Vor dem Review
-- [ ] Zielgruppe und Geschaeftsziele bekannt?
-- [ ] Branche und Wettbewerber identifiziert?
-- [ ] Zu pruefende Seiten/Screens definiert?
-- [ ] Review-Tiefe festgelegt (Quick / Standard / Deep)?
+### Before the Review
+- [ ] Target audience and business goals known?
+- [ ] Industry and competitors identified?
+- [ ] Pages/screens to review defined?
+- [ ] Review depth determined (Quick / Standard / Deep)?
 
-### Waehrend des Reviews
-- [ ] Alle relevanten Domains abgearbeitet?
-- [ ] Domain-Checklisten vollstaendig durchgegangen?
-- [ ] Befunde nach Schweregrad kategorisiert?
-- [ ] Loesungsvorschlaege zu jedem Befund?
-- [ ] Positive Aspekte benannt?
+### During the Review
+- [ ] All relevant domains covered?
+- [ ] Domain checklists completed in full?
+- [ ] Findings categorized by severity?
+- [ ] Solution recommendations for every finding?
+- [ ] Positive aspects acknowledged?
 
-### Nach dem Review
-- [ ] Zusammenfassung mit Top-5-Prioritaeten erstellt?
-- [ ] Kritische Befunde klar markiert?
-- [ ] Naechste Schritte definiert?
+### After the Review
+- [ ] Summary with top 5 priorities prepared?
+- [ ] Critical findings clearly flagged?
+- [ ] Next steps defined?
 
-## Querverweise
+## Cross-References
 
-Dieser Meta-Skill orchestriert alle 20 Domain-Skills:
+This meta-skill orchestrates all 20 domain skills:
 
-**Kern-Design**: `ui-design`, `ux-design`, `web-typography`, `color-theory`, `accessibility`
-**Struktur & Navigation**: `usability`, `responsive-design`, `navigation-design`
-**Inhalte & Medien**: `images-media`, `branding-identity`
-**Strategie & Prozess**: `customer-journey`, `design-process`, `ai-design-workflow`
-**Seiten & Audit**: `landing-pages`, `website-audit`
+**Core Design**: `ui-design`, `ux-design`, `web-typography`, `color-theory`, `accessibility`
+**Structure & Navigation**: `usability`, `responsive-design`, `navigation-design`
+**Content & Media**: `images-media`, `branding-identity`
+**Strategy & Process**: `customer-journey`, `design-process`, `ai-design-workflow`
+**Pages & Audit**: `landing-pages`, `website-audit`
 **Patterns & Trends**: `design-trends`, `ui-patterns`, `visual-direction`, `component-patterns`
-**Spezialisiert**: `agent-ui-design`
+**Specialized**: `agent-ui-design`
