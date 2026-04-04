@@ -1,11 +1,14 @@
 # Frontend Design Skills — Lovable Project Instructions
-# 21 opinionated web design skills from 12 curated sources.
+# This file makes skills available in Lovable AI.
 
-This repository contains 21 German-language web design skills covering UI/UX, typography, color, accessibility, branding, and modern design trends — distilled from 809 pages across 12 curated sources.
+This repository contains 21 opinionated web design skills from 12 curated sources,
+covering UI/UX, typography, color, accessibility, branding, and modern design trends.
 
 ## How to Use
 
-Each skill is a self-contained folder under `skills-src/` containing a `SKILL.md` file with detailed instructions and a `references/` directory with patterns and code examples. When a task matches a skill's domain, read and follow the corresponding `SKILL.md`.
+Each skill is a self-contained folder under `skills-src/` containing a `SKILL.md` file
+with detailed instructions and a `references/` directory. When a task matches a skill's
+domain, read and follow the corresponding `SKILL.md`.
 
 ## Key Skills for Lovable Projects
 
@@ -14,17 +17,15 @@ Each skill is a self-contained folder under `skills-src/` containing a `SKILL.md
 - `skills-src/ux-design/SKILL.md` — Nutzerforschung, Informationsarchitektur
 - `skills-src/responsive-design/SKILL.md` — Mobile-First, Breakpoints, Fluid Grids
 - `skills-src/component-patterns/SKILL.md` — Compound Components, Design Tokens, Theming
+- `skills-src/agent-ui-design/SKILL.md` — Chat-Interfaces, Streaming UI, Agent UX
 
 ### Visual Design
 - `skills-src/web-typography/SKILL.md` — Schriftwahl, Paarung, Fluid Typography
 - `skills-src/color-theory/SKILL.md` — Farbschemata, 60-30-10, Dark Mode
 - `skills-src/visual-direction/SKILL.md` — Farbpaletten-Archetypen, Trends
 
-### Quality
+### Quality & Conversion
 - `skills-src/accessibility/SKILL.md` — WCAG, BFSG, semantisches HTML, ARIA
-- `skills-src/usability/SKILL.md` — Nielsen-Heuristiken, Formulardesign
-- `skills-src/webdesign-review/SKILL.md` — Comprehensive design review (orchestrates all skills)
-
-### Landing Pages & Conversion
+- `skills-src/usability/SKILL.md` — Nielsen-Heuristiken, Formulardesign, Conversion
 - `skills-src/landing-pages/SKILL.md` — Conversion-Struktur, CTA, A/B-Testing
-- `skills-src/branding-identity/SKILL.md` — Positionierung, Corporate Design
+- `skills-src/webdesign-review/SKILL.md` — Comprehensive design review (all 20 domains)

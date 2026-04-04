@@ -1,7 +1,7 @@
 # Frontend Design Skills — VS Code / GitHub Copilot
 
-This repository contains 21 opinionated web design skills from 12 curated sources.
-Each skill is a self-contained folder under `skills-src/` with a `SKILL.md` file and a `references/` directory.
+This repository contains 21 opinionated web design skills from 12 sources.
+Each skill is a self-contained folder under `skills-src/` with a `SKILL.md` file.
 
 ## How to Use Skills
 
@@ -11,39 +11,37 @@ When a task involves web design, read the corresponding `SKILL.md`:
 skills-src/<skill-name>/SKILL.md
 ```
 
-For a comprehensive design review, start with `webdesign-review` which orchestrates all domain skills.
-
-## Skill Categories
-
-### Meta
-- `skills-src/webdesign-review/` — Comprehensive design review (orchestrates all 20 domain skills)
+## Key Skill Categories
 
 ### Core Design
-- `skills-src/ui-design/` — Layout, Raster, visuelle Hierarchie, Komponenten
-- `skills-src/ux-design/` — Nutzerforschung, Informationsarchitektur, Interaktionsmuster
+- `skills-src/ui-design/` — Layout, grids, visual hierarchy, components
+- `skills-src/ux-design/` — User research, IA, interaction patterns
 
-### Detail
-- `skills-src/web-typography/` — Schriftwahl, Paarung, Skalen, Fluid Typography
-- `skills-src/color-theory/` — Farbschemata, 60-30-10, Kontrast, Dark Mode
-- `skills-src/accessibility/` — WCAG, BFSG, semantisches HTML, ARIA, Tastaturnavigation
+### Typography, Color & Accessibility
+- `skills-src/web-typography/` — Font selection, pairing, fluid typography
+- `skills-src/color-theory/` — Color schemes, contrast, dark mode
+- `skills-src/accessibility/` — WCAG, BFSG, semantic HTML, ARIA
 
 ### Implementation
-- `skills-src/usability/` — Nielsen-Heuristiken, Formulardesign, Conversion
-- `skills-src/responsive-design/` — Mobile-First, Breakpoints, Fluid Grids
-- `skills-src/navigation-design/` — Menuemuster, Breadcrumbs, Informationsarchitektur
-- `skills-src/images-media/` — Bildoptimierung, WebP/AVIF, SVG, Lazy Loading
-- `skills-src/branding-identity/` — Positionierung, Corporate Design, Tone of Voice
+- `skills-src/usability/` — Heuristic evaluation, forms, conversion
+- `skills-src/responsive-design/` — Mobile-first, breakpoints, fluid grids
+- `skills-src/navigation-design/` — Menu patterns, breadcrumbs, IA
+- `skills-src/images-media/` — Image optimization, SVG, lazy loading
+- `skills-src/branding-identity/` — Brand strategy, corporate design
 
-### Strategy
-- `skills-src/customer-journey/` — Personas, Touchpoints, Onboarding
-- `skills-src/design-process/` — Briefing, Wireframing, Prototyping, Handoff
-- `skills-src/ai-design-workflow/` — KI-Integration pro Designphase
-- `skills-src/landing-pages/` — Conversion-Struktur, CTA, A/B-Testing
-- `skills-src/website-audit/` — Analyse, Relaunch-Planung, SEO-Migration
+### Strategy & Process
+- `skills-src/customer-journey/` — Personas, touchpoints, onboarding
+- `skills-src/design-process/` — Briefing, wireframing, prototyping
+- `skills-src/ai-design-workflow/` — AI/KI integration in design
+- `skills-src/landing-pages/` — Conversion structure, CTAs
+- `skills-src/website-audit/` — Site analysis, relaunch planning
 
-### Trends & Patterns
-- `skills-src/design-trends/` — Award-winning Patterns, Motion, Typografie-Trends
-- `skills-src/ui-patterns/` — Hero, Cards, Navigation, Pricing, Testimonials
-- `skills-src/visual-direction/` — Farbpaletten-Archetypen, Font-Pairings
-- `skills-src/component-patterns/` — Compound Components, Design Tokens, Theming
-- `skills-src/agent-ui-design/` — Chat-Interfaces, Streaming UI, Tool-Visualisierung
+### Trends & Modern Patterns
+- `skills-src/design-trends/` — Award-winning patterns, motion, trends
+- `skills-src/ui-patterns/` — Hero, cards, navigation, pricing
+- `skills-src/visual-direction/` — Color/typography/layout trends
+- `skills-src/component-patterns/` — Compound components, tokens, theming
+- `skills-src/agent-ui-design/` — Chat interfaces, streaming UI, agent UX
+
+### Design Review
+- `skills-src/webdesign-review/` — Comprehensive review (orchestrates all 20 domain skills)
