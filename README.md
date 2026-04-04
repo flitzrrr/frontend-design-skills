@@ -111,89 +111,60 @@ All skills are written in **German** (matching source material). Frontmatter nam
 ## Architecture
 
 ```mermaid
-graph TD
-    subgraph Sources["12 Web Design Sources"]
-        T1["Tier 1: webdesign-journal.de + 21st.dev"]
-        T2["Tier 2: Awwwards + CSSDA + CSS Winner"]
-        T3["Tier 3: Godly + SiteInspire + Lapa.ninja + Land-book"]
-        T4["Tier 4: Dribbble + Behance + Mobbin"]
+graph LR
+    subgraph Sources
+        direction TB
+        T1[Tier 1 — Deep]
+        T2[Tier 2 — Awards]
+        T3[Tier 3 — Galleries]
+        T4[Tier 4 — Community]
     end
 
-    subgraph Scraping["Scraping & Diffing"]
-        S[scrape.py]
-        D[diff-content.py]
-        M[manifest.json]
+    subgraph Pipeline
+        direction TB
+        scrape[scrape.py]
+        diff[diff-content.py]
+        spec[19 Domain Specs]
+        skills[SKILL.md x 21]
+        build[build-skills.py]
     end
 
-    subgraph Spec["Enterprise Design Specification"]
-        CM[content-map.json]
-        DS[19 Domain Files]
+    subgraph Platforms
+        direction TB
+        claude[Claude Code]
+        cursor[Cursor]
+        windsurf[Windsurf]
+        copilot[Copilot]
+        codex[Codex]
+        aider[Aider]
     end
 
-    subgraph Skills["Canonical Skills"]
-        SK[21 SKILL.md + references/]
-    end
-
-    subgraph Build["Build Pipeline"]
-        B[build-skills.py]
-    end
-
-    subgraph Output["Tool-Specific Outputs"]
-        CC[Claude Code]
-        CU[Cursor]
-        WS[Windsurf]
-        GE[Gemini]
-        CO[Codex]
-        AI[Aider]
-    end
-
-    Sources --> S
-    S --> M
-    M --> D
-    D --> CM
-    CM --> DS
-    DS -->|"AI Synthesis"| SK
-    SK --> B
-    B --> CC
-    B --> CU
-    B --> WS
-    B --> GE
-    B --> CO
-    B --> AI
+    Sources --> scrape --> diff --> spec -->|AI Synthesis| skills --> build --> Platforms
 ```
 
 ### Evolution Pipeline
 
 ```mermaid
-sequenceDiagram
-    participant Cron as Weekly Cron
-    participant Scraper as scrape.py
-    participant Differ as diff-content.py
-    participant Map as content-map.json
-    participant Spec as spec/domains/*.md
-    participant Builder as build-skills.py
-    participant Output as output/
+graph LR
+    cron(Cron — Sundays 3am) --> scrape
 
-    Cron->>Scraper: Trigger (Sundays 3am)
-
-    rect rgb(240, 245, 250)
-    Note over Scraper,Differ: Scrape & Diff Phase
-    Scraper->>Scraper: Crawl 12 sources (tiered)
-    Scraper->>Differ: Updated manifest.json
-    Differ->>Differ: Compare hashes, classify changes
-    Differ-->>Map: Change report (new/updated/removed)
+    subgraph Scrape & Diff
+        scrape[scrape.py<br/>Crawl 12 sources] --> manifest[(manifest.json)]
+        manifest --> diff[diff-content.py<br/>Compare hashes]
     end
 
-    rect rgb(250, 245, 240)
-    Note over Map,Spec: Domain Mapping Phase
-    Map->>Spec: Identify affected domains
-    Note right of Spec: AI synthesis required<br/>for spec updates
+    subgraph Map & Synthesize
+        diff --> cmap[(content-map.json)]
+        cmap --> domains[spec/domains/*.md<br/>19 domain files]
+        domains -->|AI synthesis| skills[skills-src/<br/>SKILL.md x 21]
     end
 
-    rect rgb(240, 250, 240)
-    Note over Builder,Output: Build Phase
-    Builder->>Output: Rebuild all 6 tool outputs
-    Note right of Output: claude-code, cursor,<br/>windsurf, gemini,<br/>codex, aider
+    subgraph Build & Ship
+        skills --> builder[build-skills.py]
+        builder --> out1[Claude Code]
+        builder --> out2[Cursor]
+        builder --> out3[Windsurf]
+        builder --> out4[+ 6 more]
     end
 ```
 
