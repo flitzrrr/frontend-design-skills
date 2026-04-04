@@ -1,0 +1,38 @@
+# Frontend Design Skills — Windsurf Rules
+# 21 opinionated web design skills from 12 curated sources.
+# For detailed skill usage, see individual SKILL.md files in skills-src/.
+
+## Available Skills (21)
+
+### Meta
+- Use `skills-src/webdesign-review/SKILL.md` for comprehensive design reviews
+
+### Core Design
+- Use `skills-src/ui-design/SKILL.md` for layout, grids, visual hierarchy, components
+- Use `skills-src/ux-design/SKILL.md` for user research, IA, interaction patterns
+
+### Detail
+- Use `skills-src/web-typography/SKILL.md` for font selection, pairing, fluid type
+- Use `skills-src/color-theory/SKILL.md` for color schemes, contrast, dark mode
+- Use `skills-src/accessibility/SKILL.md` for WCAG, BFSG, ARIA, keyboard nav
+
+### Implementation
+- Use `skills-src/usability/SKILL.md` for heuristic evaluation, forms, conversion
+- Use `skills-src/responsive-design/SKILL.md` for mobile-first, breakpoints, fluid grids
+- Use `skills-src/navigation-design/SKILL.md` for menu patterns, breadcrumbs, IA
+- Use `skills-src/images-media/SKILL.md` for image optimization, SVG, lazy loading
+- Use `skills-src/branding-identity/SKILL.md` for brand strategy, corporate design
+
+### Strategy
+- Use `skills-src/customer-journey/SKILL.md` for personas, touchpoints, onboarding
+- Use `skills-src/design-process/SKILL.md` for briefing, wireframing, prototyping
+- Use `skills-src/ai-design-workflow/SKILL.md` for AI/KI integration in design
+- Use `skills-src/landing-pages/SKILL.md` for conversion structure, CTAs, A/B testing
+- Use `skills-src/website-audit/SKILL.md` for site analysis, relaunch planning
+
+### Trends & Patterns
+- Use `skills-src/design-trends/SKILL.md` for current award-winning patterns
+- Use `skills-src/ui-patterns/SKILL.md` for hero, cards, navigation, pricing patterns
+- Use `skills-src/visual-direction/SKILL.md` for color/typography/layout trends
+- Use `skills-src/component-patterns/SKILL.md` for compound components, tokens, theming
+- Use `skills-src/agent-ui-design/SKILL.md` for chat UI, streaming, agent UX
