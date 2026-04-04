@@ -105,7 +105,7 @@ if (
     [/\d+ Domain Specs/, `${domains} Domain Specs`],
   ])
 ) {
-  changes.push("bin/cli.js");
+  changes.push("README.md");
 }
 
 if (changes.length === 0) {
