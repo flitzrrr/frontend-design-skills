@@ -81,22 +81,14 @@ console.log(`Skills: ${skills}, Domains: ${domains}, Sources: ${sources}, Platfo
 
 const changes = [];
 
-// README.md
+// README.md — only badges and internal references (descriptions are static)
 if (
   updateFile(path.join(ROOT, "README.md"), [
     [/skills-\d+-blue/g, `skills-${skills}-blue`],
     [/domains-\d+-green/g, `domains-${domains}-green`],
     [/platforms-\d+-orange/g, `platforms-${platforms}-orange`],
     [/sources-\d+-purple/g, `sources-${sources}-purple`],
-    [
-      /\*\*\d+ opinionated web design skills\*\*/,
-      `**${skills} opinionated web design skills**`,
-    ],
-    [
-      /\*\*\d+ curated sources\*\*/,
-      `**${sources} curated sources**`,
-    ],
-    [/SK\[\d+ SKILL\.md/, `SK[${skills} SKILL.md`],
+    [/SKILL\.md x \d+/g, `SKILL.md x ${skills}`],
     [
       /skills-src\/\s+\d+ canonical skills/,
       `skills-src/               ${skills} canonical skills`,
@@ -109,98 +101,8 @@ if (
       /Validates all \d+ skills/,
       `Validates all ${skills} skills`,
     ],
-  ])
-) {
-  changes.push("README.md");
-}
-
-// .cursorrules
-if (
-  updateFile(path.join(ROOT, ".cursorrules"), [
-    [
-      /Available Skills \(\d+ total from \d+ sources\)/,
-      `Available Skills (${skills} total from ${sources} sources)`,
-    ],
-  ])
-) {
-  changes.push(".cursorrules");
-}
-
-// .windsurfrules
-if (
-  updateFile(path.join(ROOT, ".windsurfrules"), [
-    [
-      /Available Skills \(\d+ total from \d+ sources\)/,
-      `Available Skills (${skills} total from ${sources} sources)`,
-    ],
-  ])
-) {
-  changes.push(".windsurfrules");
-}
-
-// .lovable
-if (
-  updateFile(path.join(ROOT, ".lovable"), [
-    [
-      /contains \d+ opinionated web design skills from \d+ curated sources/,
-      `contains ${skills} opinionated web design skills from ${sources} curated sources`,
-    ],
-  ])
-) {
-  changes.push(".lovable");
-}
-
-// .aider/conventions.md
-if (
-  updateFile(path.join(ROOT, ".aider", "conventions.md"), [
-    [
-      /contains \d+ opinionated web design skills from \d+ curated sources/,
-      `contains ${skills} opinionated web design skills from ${sources} curated sources`,
-    ],
-  ])
-) {
-  changes.push(".aider/conventions.md");
-}
-
-// .github/copilot-instructions.md
-if (
-  updateFile(path.join(ROOT, ".github", "copilot-instructions.md"), [
-    [
-      /contains \d+ opinionated web design skills from \d+ sources/,
-      `contains ${skills} opinionated web design skills from ${sources} sources`,
-    ],
-  ])
-) {
-  changes.push(".github/copilot-instructions.md");
-}
-
-// package.json — update description
-if (
-  updateFile(path.join(ROOT, "package.json"), [
-    [
-      /"\d+ opinionated web design skills from \d+ curated sources/,
-      `"${skills} opinionated web design skills from ${sources} curated sources`,
-    ],
-  ])
-) {
-  changes.push("package.json");
-}
-
-// bin/cli.js — update display strings
-if (
-  updateFile(path.join(ROOT, "bin", "cli.js"), [
-    [
-      /Frontend Design Skills — \d+ Skills/g,
-      `Frontend Design Skills — ${skills} Skills`,
-    ],
-    [
-      /Total: \d+ skills from \d+ sources/,
-      `Total: ${skills} skills from ${sources} sources`,
-    ],
-    [
-      /Frontend Design Skills — \d+ web design skills/,
-      `Frontend Design Skills — ${skills} web design skills`,
-    ],
+    [/\d+ domain files/, `${domains} domain files`],
+    [/\d+ Domain Specs/, `${domains} Domain Specs`],
   ])
 ) {
   changes.push("bin/cli.js");

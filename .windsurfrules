@@ -2,7 +2,7 @@
 # This file makes skills discoverable in Windsurf.
 # For detailed skill usage, see individual SKILL.md files.
 
-## Available Skills (21 total from 12 sources)
+## Available Skills
 
 ### Core Design
 - Use `skills-src/ui-design/SKILL.md` for layout, grids, visual hierarchy, components, whitespace

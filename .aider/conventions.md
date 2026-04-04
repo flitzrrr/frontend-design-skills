@@ -1,6 +1,6 @@
 # Frontend Design Skills — Aider Conventions
 
-This repository contains 21 opinionated web design skills from 12 curated sources.
+This repository contains opinionated web design skills from curated sources.
 Each skill is a self-contained folder under `skills-src/` containing a `SKILL.md` file.
 
 ## How to Use

@@ -7,7 +7,7 @@
 [![Sources](https://img.shields.io/badge/sources-12-purple?style=flat-square)](scripts/config.yaml)
 [![License: MIT](https://img.shields.io/badge/license-MIT-blue?style=flat-square)](LICENSE)
 
-**21 opinionated web design skills** distilled from **12 curated sources** (809 pages, 8.1 MB). One build, every major AI coding tool.
+**Opinionated web design skills** distilled from **curated sources**. One install, every major AI coding tool.
 
 ---
 

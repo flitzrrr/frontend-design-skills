@@ -1,7 +1,7 @@
 {
   "name": "@flitzrrr/frontend-design-skills",
   "version": "1.0.0",
-  "description": "21 opinionated web design skills from 12 curated sources — one install, every major AI coding tool.",
+  "description": "Opinionated web design skills from curated sources — one install, every major AI coding tool.",
   "scripts": {
     "test": "node bin/test-cli.js",
     "build": "python3 scripts/build-skills.py",
