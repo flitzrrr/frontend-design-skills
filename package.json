@@ -1,6 +1,6 @@
 {
   "name": "@flitzrrr/frontend-design-skills",
-  "version": "1.0.0",
+  "version": "1.1.0",
   "description": "Opinionated web design skills from curated sources — one install, every major AI coding tool.",
   "scripts": {
     "test": "node bin/test-cli.js",
