@@ -131,7 +131,7 @@ def main():
                 manifest = json.loads(text)
         n = len(manifest)
         print(f"  [dry-run] Current manifest has {n} entries")
-        print(f"  [dry-run] Would run diff-content.py to detect changes")
+        print("  [dry-run] Would run diff-content.py to detect changes")
         report = {"new": [], "updated": [], "removed": [], "unchanged": n, "date": "dry-run"}
     else:
         result = run_script(DIFF_SCRIPT, capture=True)

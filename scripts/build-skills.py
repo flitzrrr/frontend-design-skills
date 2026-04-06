@@ -1,5 +1,4 @@
 #!/usr/bin/env python3
-from __future__ import annotations
 """Build all tool-specific skill outputs from canonical skills-src/.
 
 Usage:
@@ -7,6 +6,8 @@ Usage:
     python3 scripts/build-skills.py --tool cursor # build single tool
     python3 scripts/build-skills.py --clean       # remove output/ first
 """
+from __future__ import annotations
+
 import argparse
 import shutil
 import sys
@@ -18,8 +19,8 @@ OUTPUT_DIR = PROJECT_ROOT / "output"
 
 sys.path.insert(0, str(PROJECT_ROOT))
 
-from tools.adapters.common import discover_skills, parse_skill_md
-from tools.adapters import claude_code, gemini, cursor, windsurf, codex, aider
+from tools.adapters.common import discover_skills, parse_skill_md  # noqa: E402
+from tools.adapters import claude_code, gemini, cursor, windsurf, codex, aider  # noqa: E402
 
 ADAPTERS = {
     "claude-code": claude_code,

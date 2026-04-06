@@ -1,7 +1,6 @@
 """Common utilities for skill adapters."""
 from __future__ import annotations
 import re
-import shutil
 from pathlib import Path
 
 
