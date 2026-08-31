@@ -1,3 +1,5 @@
+
+
 # Frontend Design Skills
 
 [![npm version](https://img.shields.io/npm/v/@flitzrrr/frontend-design-skills?style=flat-square&color=cb3837)](https://www.npmjs.com/package/@flitzrrr/frontend-design-skills)
@@ -48,7 +50,7 @@ ln -sf $(pwd)/skills-src/* ~/.config/opencode/skills/   # OpenCode
 | --- | --- |
 | `npx @flitzrrr/frontend-design-skills install` | Install for all detected platforms |
 | `npx @flitzrrr/frontend-design-skills install <platform>` | Install for a single platform |
-| `npx @flitzrrr/frontend-design-skills update` | Pull latest skills |
+| `npx @flitzrrr/frontend-design-skills update` | Pull latest skills (requires a prior `install`) |
 | `npx @flitzrrr/frontend-design-skills list` | List all available skills |
 
 </details>
